@@ -10,7 +10,7 @@ inherit distutils-r1
 
 DESCRIPTION="Tools for development with classic Amiga m68k systems"
 HOMEPAGE="https://github.com/AmigaPorts/amitools https://pypi.org/project/amitools/"
-SRC_URI="https://files.pythonhosted.org/packages/bc/15/7b93329a86880c73709f746fe5701d0116c6c5ee73bead802c7747e17e7c/${P}.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/98/13/77cca7a74f8c1f503bcab2f20e1b0cbdbcc5aae013869934a7abda219d0e/${P}.tar.gz"
 
 LICENSE="GPL-2+"
 SLOT="0"

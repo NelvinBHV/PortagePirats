@@ -10,7 +10,7 @@ DESCRIPTION="Performance Co-Pilot, system performance and analysis framework"
 HOMEPAGE="https://pcp.io"
 
 KEYWORDS="amd64"
-SRC_URI="https://github.com/performancecopilot/pcp/archive/7.2.2.tar.gz -> pcp-7.2.2.tar.gz"
+SRC_URI="https://github.com/performancecopilot/pcp/archive/7.2.3.tar.gz -> pcp-7.2.3.tar.gz"
 
 LICENSE="LGPL-2.1+"
 SLOT="0"
@@ -165,4 +165,4 @@ pkg_postinst() {
 	elog ""
 }
 
-S="${WORKDIR}/pcp-7.2.2"
+S="${WORKDIR}/pcp-7.2.3"

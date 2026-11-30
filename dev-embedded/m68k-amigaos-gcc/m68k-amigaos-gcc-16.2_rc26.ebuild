@@ -14,12 +14,12 @@ SRC_URI="
 	${AMIGAPORTS}/binutils-gdb/archive/51050a779a5bf87b05a83326782fd4d7f87aec48.tar.gz -> ${PN}-${PV}-binutils-51050a779a5bf87b05a83326782fd4d7f87aec48.tar.gz
 	${AMIGAPORTS}/clib2/archive/159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz -> ${PN}-${PV}-clib2-159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
-	${AMIGAPORTS}/gcc/archive/50f9bae9dadfdc0375e4249d316a271abd8e1457.tar.gz -> ${PN}-${PV}-gcc-50f9bae9dadfdc0375e4249d316a271abd8e1457.tar.gz
+	${AMIGAPORTS}/gcc/archive/672c14f237ebe4c3b16626fc678664c27bbc6c51.tar.gz -> ${PN}-${PV}-gcc-672c14f237ebe4c3b16626fc678664c27bbc6c51.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
 	${AMIGAPORTS}/libdebug/archive/76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz -> ${PN}-${PV}-libdebug-76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz
-	${AMIGAPORTS}/libnix/archive/290c5e0b733a63c239d835504ba2d4a699337d4c.tar.gz -> ${PN}-${PV}-libnix-290c5e0b733a63c239d835504ba2d4a699337d4c.tar.gz
+	${AMIGAPORTS}/libnix/archive/87b289fb47f3df6c9a003191e0634ee6606aa41f.tar.gz -> ${PN}-${PV}-libnix-87b289fb47f3df6c9a003191e0634ee6606aa41f.tar.gz
 	${AMIGAPORTS}/newlib-cygwin/archive/f9f4e4b9df2a12361a751d2b0a1e269eccfb27b6.tar.gz -> ${PN}-${PV}-newlib-cygwin-f9f4e4b9df2a12361a751d2b0a1e269eccfb27b6.tar.gz
 	${AMIGAPORTS}/sfdc/archive/928c5b03b222a5169cff3fc56b97a7e032ddd88a.tar.gz -> ${PN}-${PV}-sfdc-928c5b03b222a5169cff3fc56b97a7e032ddd88a.tar.gz
 	${AMIGAPORTS}/vasm/archive/de93f7dd067001532cff663730133601edb274cb.tar.gz -> ${PN}-${PV}-vasm-de93f7dd067001532cff663730133601edb274cb.tar.gz
@@ -76,12 +76,12 @@ MODULE_SOURCES=(
 	"binutils|binutils-gdb|51050a779a5bf87b05a83326782fd4d7f87aec48"
 	"clib2|clib2|159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
-	"gcc|gcc|50f9bae9dadfdc0375e4249d316a271abd8e1457"
+	"gcc|gcc|672c14f237ebe4c3b16626fc678664c27bbc6c51"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"
 	"libdebug|libdebug|76c7dbfeaac79516117dc810e3ba9b34d5f54a69"
-	"libnix|libnix|290c5e0b733a63c239d835504ba2d4a699337d4c"
+	"libnix|libnix|87b289fb47f3df6c9a003191e0634ee6606aa41f"
 	"newlib-cygwin|newlib-cygwin|f9f4e4b9df2a12361a751d2b0a1e269eccfb27b6"
 	"sfdc|sfdc|928c5b03b222a5169cff3fc56b97a7e032ddd88a"
 	"vasm|vasm|de93f7dd067001532cff663730133601edb274cb"

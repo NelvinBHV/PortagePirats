@@ -11,10 +11,10 @@ HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
 	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-be1ea9cd0fac0470cf9eb41748dde6ddce07692b.tar.gz
 	${AMIGAPORTS}/amiga-netinclude/archive/459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz -> ${PN}-${PV}-amiga-netinclude-459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz
-	${AMIGAPORTS}/binutils-gdb/archive/51050a779a5bf87b05a83326782fd4d7f87aec48.tar.gz -> ${PN}-${PV}-binutils-51050a779a5bf87b05a83326782fd4d7f87aec48.tar.gz
+	${AMIGAPORTS}/binutils-gdb/archive/078ab4b888c4898460fcd7b245185a3d7951d0cc.tar.gz -> ${PN}-${PV}-binutils-078ab4b888c4898460fcd7b245185a3d7951d0cc.tar.gz
 	${AMIGAPORTS}/clib2/archive/159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz -> ${PN}-${PV}-clib2-159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
-	${AMIGAPORTS}/gcc/archive/672c14f237ebe4c3b16626fc678664c27bbc6c51.tar.gz -> ${PN}-${PV}-gcc-672c14f237ebe4c3b16626fc678664c27bbc6c51.tar.gz
+	${AMIGAPORTS}/gcc/archive/7f42205c79e1c9eda272418f127d992102b81004.tar.gz -> ${PN}-${PV}-gcc-7f42205c79e1c9eda272418f127d992102b81004.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
@@ -73,10 +73,10 @@ BDEPEND="
 
 MODULE_SOURCES=(
 	"amiga-netinclude|amiga-netinclude|459f2e17ce90b2967e4ff44115fd6b9405e9aa14"
-	"binutils|binutils-gdb|51050a779a5bf87b05a83326782fd4d7f87aec48"
+	"binutils|binutils-gdb|078ab4b888c4898460fcd7b245185a3d7951d0cc"
 	"clib2|clib2|159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
-	"gcc|gcc|672c14f237ebe4c3b16626fc678664c27bbc6c51"
+	"gcc|gcc|7f42205c79e1c9eda272418f127d992102b81004"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"

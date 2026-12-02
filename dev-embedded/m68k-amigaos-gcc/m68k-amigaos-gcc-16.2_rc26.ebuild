@@ -11,7 +11,7 @@ HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
 	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-be1ea9cd0fac0470cf9eb41748dde6ddce07692b.tar.gz
 	${AMIGAPORTS}/amiga-netinclude/archive/459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz -> ${PN}-${PV}-amiga-netinclude-459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz
-	${AMIGAPORTS}/binutils-gdb/archive/078ab4b888c4898460fcd7b245185a3d7951d0cc.tar.gz -> ${PN}-${PV}-binutils-078ab4b888c4898460fcd7b245185a3d7951d0cc.tar.gz
+	${AMIGAPORTS}/binutils-gdb/archive/214c8f2561dfa8ff6a53507df31d780b5498cfdc.tar.gz -> ${PN}-${PV}-binutils-214c8f2561dfa8ff6a53507df31d780b5498cfdc.tar.gz
 	${AMIGAPORTS}/clib2/archive/159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz -> ${PN}-${PV}-clib2-159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
 	${AMIGAPORTS}/gcc/archive/7f42205c79e1c9eda272418f127d992102b81004.tar.gz -> ${PN}-${PV}-gcc-7f42205c79e1c9eda272418f127d992102b81004.tar.gz
@@ -73,7 +73,7 @@ BDEPEND="
 
 MODULE_SOURCES=(
 	"amiga-netinclude|amiga-netinclude|459f2e17ce90b2967e4ff44115fd6b9405e9aa14"
-	"binutils|binutils-gdb|078ab4b888c4898460fcd7b245185a3d7951d0cc"
+	"binutils|binutils-gdb|214c8f2561dfa8ff6a53507df31d780b5498cfdc"
 	"clib2|clib2|159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
 	"gcc|gcc|7f42205c79e1c9eda272418f127d992102b81004"

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person"><email>ingo.bowe@wg-zuhause.de</email><name>Ingo Bowe</name></maintainer>
+  <use><flag name="spell">Install a system Hunspell dictionary for spell checking</flag></use>
+  <upstream><remote-id type="github">NelvinBHV/CommSCraft</remote-id></upstream>
+</pkgmetadata>

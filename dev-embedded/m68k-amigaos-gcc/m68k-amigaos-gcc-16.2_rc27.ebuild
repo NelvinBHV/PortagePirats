@@ -3,24 +3,25 @@
 
 EAPI=8
 
-TOP_COMMIT="be1ea9cd0fac0470cf9eb41748dde6ddce07692b"
+TOP_COMMIT="49b4fced528fdf1412ff10d0ca01be9928bdf5d5"
 AMIGAPORTS="https://github.com/AmigaPorts"
 
 DESCRIPTION="Complete GCC cross-development toolchain for classic m68k AmigaOS"
 HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
-	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-be1ea9cd0fac0470cf9eb41748dde6ddce07692b.tar.gz
+	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-49b4fced528fdf1412ff10d0ca01be9928bdf5d5.tar.gz
 	${AMIGAPORTS}/amiga-netinclude/archive/459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz -> ${PN}-${PV}-amiga-netinclude-459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz
 	${AMIGAPORTS}/binutils-gdb/archive/214c8f2561dfa8ff6a53507df31d780b5498cfdc.tar.gz -> ${PN}-${PV}-binutils-214c8f2561dfa8ff6a53507df31d780b5498cfdc.tar.gz
 	${AMIGAPORTS}/clib2/archive/159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz -> ${PN}-${PV}-clib2-159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
-	${AMIGAPORTS}/gcc/archive/7f42205c79e1c9eda272418f127d992102b81004.tar.gz -> ${PN}-${PV}-gcc-7f42205c79e1c9eda272418f127d992102b81004.tar.gz
+	${AMIGAPORTS}/flexcat/archive/ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz -> ${PN}-${PV}-flexcat-ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz
+	${AMIGAPORTS}/gcc/archive/4f24dc2f0dd657f076f2acf489484a209203f353.tar.gz -> ${PN}-${PV}-gcc-4f24dc2f0dd657f076f2acf489484a209203f353.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
 	${AMIGAPORTS}/libdebug/archive/76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz -> ${PN}-${PV}-libdebug-76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz
-	${AMIGAPORTS}/libnix/archive/87b289fb47f3df6c9a003191e0634ee6606aa41f.tar.gz -> ${PN}-${PV}-libnix-87b289fb47f3df6c9a003191e0634ee6606aa41f.tar.gz
-	${AMIGAPORTS}/newlib-cygwin/archive/f9f4e4b9df2a12361a751d2b0a1e269eccfb27b6.tar.gz -> ${PN}-${PV}-newlib-cygwin-f9f4e4b9df2a12361a751d2b0a1e269eccfb27b6.tar.gz
+	${AMIGAPORTS}/libnix/archive/380f42f56c6f14a5fe74f5f02e27de9b4b4b5773.tar.gz -> ${PN}-${PV}-libnix-380f42f56c6f14a5fe74f5f02e27de9b4b4b5773.tar.gz
+	${AMIGAPORTS}/newlib-cygwin/archive/c65ead63379551e66afe0d7ef6e61f6487168315.tar.gz -> ${PN}-${PV}-newlib-cygwin-c65ead63379551e66afe0d7ef6e61f6487168315.tar.gz
 	${AMIGAPORTS}/sfdc/archive/928c5b03b222a5169cff3fc56b97a7e032ddd88a.tar.gz -> ${PN}-${PV}-sfdc-928c5b03b222a5169cff3fc56b97a7e032ddd88a.tar.gz
 	${AMIGAPORTS}/vasm/archive/de93f7dd067001532cff663730133601edb274cb.tar.gz -> ${PN}-${PV}-vasm-de93f7dd067001532cff663730133601edb274cb.tar.gz
 	${AMIGAPORTS}/vbcc/archive/37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz -> ${PN}-${PV}-vbcc-37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz
@@ -76,13 +77,14 @@ MODULE_SOURCES=(
 	"binutils|binutils-gdb|214c8f2561dfa8ff6a53507df31d780b5498cfdc"
 	"clib2|clib2|159c2f9fa1fa996770bfdfb4e8d98d9ed3126a48"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
-	"gcc|gcc|7f42205c79e1c9eda272418f127d992102b81004"
+	"flexcat|flexcat|ef1598d734fe73bc4e1d8be6b273263567b1b33c"
+	"gcc|gcc|4f24dc2f0dd657f076f2acf489484a209203f353"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"
 	"libdebug|libdebug|76c7dbfeaac79516117dc810e3ba9b34d5f54a69"
-	"libnix|libnix|87b289fb47f3df6c9a003191e0634ee6606aa41f"
-	"newlib-cygwin|newlib-cygwin|f9f4e4b9df2a12361a751d2b0a1e269eccfb27b6"
+	"libnix|libnix|380f42f56c6f14a5fe74f5f02e27de9b4b4b5773"
+	"newlib-cygwin|newlib-cygwin|c65ead63379551e66afe0d7ef6e61f6487168315"
 	"sfdc|sfdc|928c5b03b222a5169cff3fc56b97a7e032ddd88a"
 	"vasm|vasm|de93f7dd067001532cff663730133601edb274cb"
 	"vbcc|vbcc|37301d148f6e34526b08855f5665d9dc1df4089e"

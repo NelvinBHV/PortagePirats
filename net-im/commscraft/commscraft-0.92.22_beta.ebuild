@@ -25,7 +25,6 @@ CRATES="
 	arboard@3.7.0
 	arrayref@0.3.9
 	arrayvec@0.7.8
-	as-raw-xcb-connection@1.0.1
 	ashpd@0.14.3
 	asn1-rs-derive@0.6.0
 	asn1-rs-impl@0.2.0
@@ -195,7 +194,6 @@ CRATES="
 	glutin-winit@0.5.0
 	glutin@0.32.3
 	glutin_egl_sys@0.7.1
-	glutin_glx_sys@0.6.1
 	glutin_wgl_sys@0.6.1
 	guillotiere@0.7.0
 	half@2.7.1
@@ -337,7 +335,7 @@ CRATES="
 	percent-encoding@2.3.2
 	petgraph@0.8.3
 	pin-project-internal@1.1.13
-	pin-project-lite@0.2.17
+	pin-project-lite@0.2.19
 	pin-project@1.1.13
 	piper@0.2.5
 	pipewire-sys@0.10.1
@@ -578,7 +576,6 @@ CRATES="
 	wit-bindgen@0.57.1
 	wl-clipboard-rs@0.9.5
 	wyz@0.5.1
-	x11-dl@2.21.0
 	x11rb-protocol@0.13.2
 	x11rb@0.13.2
 	x509-cert@0.3.0
@@ -613,12 +610,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="ca785b5b89ed603b7474d477c8aadc8a56c130d4"
+COMMSCRAFT_COMMIT="b4299124ee9410c625ba1c9fe0c77cac926faca4"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-ca785b5b89ed603b7474d477c8aadc8a56c130d4"
+S="${WORKDIR}/CommSCraft-b4299124ee9410c625ba1c9fe0c77cac926faca4"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -686,4 +683,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: ab50eaffa0706aeec0220d66adf5fe51b20dae7d130c8ec2488b09f5ea69ac78
+# Generator-identity: 91b082696589370aa93df0187004ef046cb741017c8746fc7fde82614c6ded97

@@ -818,9 +818,9 @@ CRATES="
 	zvariant_derive@5.15.1
 	zvariant_utils@4.2.0
 "
-CRAFT_LIBS_COMMIT="149eb2fabd1c73d17ed78f399439f9d2ea2a0380"
+CRAFT_LIBS_COMMIT="052344f6f86bbcbf44d97259a5720bf7049b2637"
 CRAFT_LIBS_URI="https://github.com/storytold/craft-libs"
-EGUI_COMMIT="14c39fed181756be6f357c284354e0ab55b64443"
+EGUI_COMMIT="8358d9ab9e0313462ffdb5bdc6980014c65d2a10"
 EGUI_URI="https://github.com/storytold/egui"
 VECTORCRAFT_COMMIT="6b3a6b8788ebcb420d69449199cbdf323888d27e"
 VECTORCRAFT_URI="https://github.com/storytold/vectorcraft"
@@ -945,11 +945,11 @@ FONTS_COMMIT="b076417b5880bd4154bd22f00695b1d28c6bea83"
 DESCRIPTION="Native vector graphics editor with SVG and PDF support"
 HOMEPAGE="https://github.com/storytold/vectorcraft"
 SRC_URI="
-	https://github.com/storytold/${PN}/archive/89be1ce0f3f7a5c8bda5c024457295dd5c496261.tar.gz -> ${P}.tar.gz
+	https://github.com/storytold/${PN}/archive/b8e28a9f71e78638233896dab6fd709b423c83e5.tar.gz -> ${P}.tar.gz
 	https://github.com/storytold/craft-fonts/archive/${FONTS_COMMIT}.tar.gz -> craft-fonts-${FONTS_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-89be1ce0f3f7a5c8bda5c024457295dd5c496261"
+S="${WORKDIR}/${PN}-b8e28a9f71e78638233896dab6fd709b423c83e5"
 
 LICENSE="
 	Apache-2.0
@@ -1001,27 +1001,27 @@ src_prepare() {
 	# Override registry-to-Git patches directly for offline preparation.
 	cat >> "${CARGO_HOME}/config.toml" <<-EOF || die
 [patch.crates-io]
-ecolor = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/ecolor" }
-eframe = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/eframe" }
-egui = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui" }
-egui-wgpu = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui-wgpu" }
-egui-winit = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui-winit" }
-egui_demo_lib = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui_demo_lib" }
-egui_extras = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui_extras" }
-egui_glow = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui_glow" }
-egui_inspection = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui_inspection" }
-egui_kittest = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui_kittest" }
-egui_system_font_provider = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/egui_system_font_provider" }
-emath = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/emath" }
-epaint = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/epaint" }
-epaint_default_fonts = { path = "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/epaint_default_fonts" }
-hayro-cmap = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/hayro-cmap" }
-hayro-interpret = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/hayro-interpret" }
-hayro-jbig2 = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/hayro-jbig2" }
-hayro-postscript = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/hayro-postscript" }
-hayro-syntax = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/hayro-syntax" }
-krilla = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/krilla" }
-linesweeper = { path = "${WORKDIR}/craft-libs-149eb2fabd1c73d17ed78f399439f9d2ea2a0380/vendor/linesweeper" }
+ecolor = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/ecolor" }
+eframe = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/eframe" }
+egui = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui" }
+egui-wgpu = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui-wgpu" }
+egui-winit = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui-winit" }
+egui_demo_lib = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui_demo_lib" }
+egui_extras = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui_extras" }
+egui_glow = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui_glow" }
+egui_inspection = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui_inspection" }
+egui_kittest = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui_kittest" }
+egui_system_font_provider = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/egui_system_font_provider" }
+emath = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/emath" }
+epaint = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/epaint" }
+epaint_default_fonts = { path = "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/epaint_default_fonts" }
+hayro-cmap = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/hayro-cmap" }
+hayro-interpret = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/hayro-interpret" }
+hayro-jbig2 = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/hayro-jbig2" }
+hayro-postscript = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/hayro-postscript" }
+hayro-syntax = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/hayro-syntax" }
+krilla = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/krilla" }
+linesweeper = { path = "${WORKDIR}/craft-libs-052344f6f86bbcbf44d97259a5720bf7049b2637/vendor/linesweeper" }
 winit = { path = "${WORKDIR}/winit-a517b3846ee8457d84ee4975110bfda6797c44dc/." }
 EOF
 	# Refresh only the source identities replaced by the local Git patches.
@@ -1031,8 +1031,8 @@ EOF
 src_configure() {
 	export CRAFT_FONTS_DIR="${WORKDIR}/craft-fonts-${FONTS_COMMIT}"
 	export CRAFT_FONTS_REQUIRED=1
-	export VECTORCRAFT_BUILD_SHA="89be1ce0f3f7a5c8bda5c024457295dd5c496261"
-	export VECTORCRAFT_BUILD_DATE="2026-11-30"
+	export VECTORCRAFT_BUILD_SHA="b8e28a9f71e78638233896dab6fd709b423c83e5"
+	export VECTORCRAFT_BUILD_DATE="2026-12-03"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli
 }
 
@@ -1044,7 +1044,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/ai.storyteller.${PN}.mime.xml ai.storyteller.${PN}.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-11-30/g" \
+	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-03/g" \
 		packaging/linux/ai.storyteller.${PN}.metainfo.xml.in \
 		> "${T}/ai.storyteller.${PN}.metainfo.xml" || die
 	doins "${T}/ai.storyteller.${PN}.metainfo.xml"
@@ -1073,7 +1073,7 @@ src_install() {
 		newdoc "${CRAFT_FONTS_DIR}/${license}" "OFL-$(basename "$(dirname "${license}")").txt"
 	done
 	docinto egui-fonts
-	dodoc "${WORKDIR}/egui-14c39fed181756be6f357c284354e0ab55b64443/crates/epaint_default_fonts/fonts/"*.txt
+	dodoc "${WORKDIR}/egui-8358d9ab9e0313462ffdb5bdc6980014c65d2a10/crates/epaint_default_fonts/fonts/"*.txt
 	docinto git-dependencies
 	newdoc "${WORKDIR}/craft-libs-${CRAFT_LIBS_COMMIT}/LICENSE-MIT" craft-libs-LICENSE-MIT
 	newdoc "${WORKDIR}/craft-libs-${CRAFT_LIBS_COMMIT}/LICENSE-APACHE" craft-libs-LICENSE-APACHE

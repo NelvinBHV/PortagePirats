@@ -6,7 +6,7 @@ EAPI=8
 DESCRIPTION="This is the Cockpit user interface for virtual machines"
 HOMEPAGE="https://cockpit-project.org/"
 KEYWORDS="amd64"
-SRC_URI="https://github.com/cockpit-project/cockpit-machines/releases/download/360/cockpit-machines-360.tar.xz -> cockpit-machines-360.tar.xz"
+SRC_URI="https://github.com/cockpit-project/cockpit-machines/releases/download/361/cockpit-machines-361.tar.xz -> cockpit-machines-361.tar.xz"
 
 S="${WORKDIR}/cockpit-machines"
 LICENSE="LGPL-2.1"

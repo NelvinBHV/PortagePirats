@@ -3,20 +3,19 @@
 
 EAPI=8
 
-DESCRIPTION="This is the Cockpit user interface for podman containers"
+DESCRIPTION="A filesystem browser for Cockpit"
 HOMEPAGE="https://cockpit-project.org/"
 KEYWORDS="amd64"
-SRC_URI="https://github.com/cockpit-project/cockpit-podman/releases/download/133/cockpit-podman-133.tar.xz -> cockpit-podman-133.tar.xz"
+SRC_URI="https://github.com/cockpit-project/cockpit-files/releases/download/48/cockpit-files-48.tar.xz -> cockpit-files-48.tar.xz"
 
-S="${WORKDIR}/cockpit-podman"
+S="${WORKDIR}/cockpit-files"
 LICENSE="LGPL-2.1"
 SLOT="0"
 
 BDEPEND="sys-devel/gettext"
 
-RDEPEND="${DEPEND}
-	app-admin/cockpit
-	app-containers/podman
+RDEPEND="
+	>=app-admin/cockpit-318
 "
 
 src_install() {

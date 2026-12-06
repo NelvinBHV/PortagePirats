@@ -9,4 +9,5 @@
 		<remote-id type="github">AmigaPorts/m68k-amigaos-gcc</remote-id>
 		<remote-id type="sourceforge">libpng</remote-id>
 	</upstream>
+  <use><flag name="threads">Build the GCC native AmigaOS thread model; disable for the single-task model</flag></use>
 </pkgmetadata>

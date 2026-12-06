@@ -18,6 +18,7 @@ CRATES="
 	alsa@0.9.1
 	android-activity@0.6.1
 	android-properties@0.2.2
+	android_system_properties@0.1.7
 	annotate-snippets@0.11.5
 	anstyle@1.0.14
 	anyhow@1.0.105
@@ -25,6 +26,7 @@ CRATES="
 	arboard@3.7.0
 	arrayref@0.3.9
 	arrayvec@0.7.8
+	ash@0.38.0+1.3.281
 	ashpd@0.14.3
 	asn1-rs-derive@0.6.0
 	asn1-rs-impl@0.2.0
@@ -195,6 +197,7 @@ CRATES="
 	glutin@0.32.3
 	glutin_egl_sys@0.7.1
 	glutin_wgl_sys@0.6.1
+	gpu-allocator@0.28.0
 	guillotiere@0.7.0
 	half@2.7.1
 	harfrust@0.12.0
@@ -309,7 +312,9 @@ CRATES="
 	objc2-io-surface@0.3.2
 	objc2-link-presentation@0.2.2
 	objc2-metal@0.2.2
+	objc2-metal@0.3.2
 	objc2-quartz-core@0.2.2
+	objc2-quartz-core@0.3.2
 	objc2-symbols@0.2.2
 	objc2-ui-kit@0.2.2
 	objc2-ui-kit@0.3.2
@@ -323,6 +328,7 @@ CRATES="
 	openssl-probe@0.2.1
 	option-ext@0.2.0
 	orbclient@0.3.55
+	ordered-float@5.5.1
 	ordered-stream@0.2.0
 	os_pipe@1.2.3
 	parking@2.2.1
@@ -348,11 +354,13 @@ CRATES="
 	plain@0.2.3
 	png@0.18.1
 	polling@3.11.0
+	pollster@0.4.0
 	polycool@0.4.0
 	portable-atomic-util@0.2.8
 	portable-atomic@1.15.0
 	powerfmt@0.2.1
 	ppv-lite86@0.2.21
+	presser@0.3.1
 	prettyplease@0.2.37
 	primal-check@0.3.4
 	proc-macro-crate@3.5.0
@@ -375,6 +383,7 @@ CRATES="
 	rand_distr@0.6.0
 	rapidhash@4.5.1
 	raw-window-handle@0.6.2
+	raw-window-metal@1.1.0
 	rawpointer@0.2.1
 	rayon-core@1.13.0
 	rayon@1.12.0
@@ -449,6 +458,7 @@ CRATES="
 	sonora-ns@0.3.0
 	sonora-simd@0.3.0
 	sonora@0.3.0
+	spirv@0.4.0+sdk-1.4.341.0
 	spki@0.7.3
 	spki@0.8.1
 	static_assertions@1.1.0
@@ -549,12 +559,22 @@ CRATES="
 	winapi-util@0.1.11
 	winapi-x86_64-pc-windows-gnu@0.4.0
 	winapi@0.3.9
+	windows-collections@0.3.2
+	windows-core@0.62.2
+	windows-future@0.3.2
+	windows-implement@0.60.2
+	windows-interface@0.59.3
 	windows-link@0.2.1
+	windows-numerics@0.3.1
+	windows-result@0.4.1
+	windows-strings@0.5.1
 	windows-sys@0.48.0
 	windows-sys@0.52.0
 	windows-sys@0.61.2
 	windows-targets@0.48.5
 	windows-targets@0.52.6
+	windows-threading@0.2.1
+	windows@0.62.2
 	windows_aarch64_gnullvm@0.48.5
 	windows_aarch64_gnullvm@0.52.6
 	windows_aarch64_msvc@0.48.5
@@ -610,12 +630,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="d67e315c6f903ad73c86fd63be8d799abf4f9ef6"
+COMMSCRAFT_COMMIT="c720db17e7bd54655f1225f24f33c8d1f7142f25"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-d67e315c6f903ad73c86fd63be8d799abf4f9ef6"
+S="${WORKDIR}/CommSCraft-c720db17e7bd54655f1225f24f33c8d1f7142f25"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -683,4 +703,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: aab679706ad27805b5bfe455b63c97a8037045fe2ac07033f49696941e1402b4
+# Generator-identity: 9ee671b169732a78adcf38d71c8e3530791ca54a88361ebf97117d8a4c6bc46a

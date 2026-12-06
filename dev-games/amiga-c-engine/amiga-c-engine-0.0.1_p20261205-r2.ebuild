@@ -5,7 +5,7 @@ EAPI=8
 
 inherit cmake flag-o-matic
 
-COMMIT="103d8a3c3281ba2ea0cc9fcf82f21e9ecc23459c"
+COMMIT="9dbe71dbdb0b7aebade1a16e55256cce8998490b"
 
 DESCRIPTION="C game engine and hardware abstraction layer for classic Amiga"
 HOMEPAGE="https://github.com/AmigaPorts/ACE"

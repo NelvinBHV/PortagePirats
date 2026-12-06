@@ -11,17 +11,17 @@ HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
 	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-49b4fced528fdf1412ff10d0ca01be9928bdf5d5.tar.gz
 	${AMIGAPORTS}/amiga-netinclude/archive/459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz -> ${PN}-${PV}-amiga-netinclude-459f2e17ce90b2967e4ff44115fd6b9405e9aa14.tar.gz
-	${AMIGAPORTS}/binutils-gdb/archive/b50d749db76e5d7b55243c8a814897c7eb0b4437.tar.gz -> ${PN}-${PV}-binutils-b50d749db76e5d7b55243c8a814897c7eb0b4437.tar.gz
+	${AMIGAPORTS}/binutils-gdb/archive/aa875d54ec5b0c2313c21bfb38f4a66530f5e8fb.tar.gz -> ${PN}-${PV}-binutils-aa875d54ec5b0c2313c21bfb38f4a66530f5e8fb.tar.gz
 	${AMIGAPORTS}/clib2/archive/13b5f0281138093fb37bcf3347e604085e30cd27.tar.gz -> ${PN}-${PV}-clib2-13b5f0281138093fb37bcf3347e604085e30cd27.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
 	${AMIGAPORTS}/flexcat/archive/ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz -> ${PN}-${PV}-flexcat-ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz
-	${AMIGAPORTS}/gcc/archive/08ece30462cdca691ee0639dec160de933f2eeb2.tar.gz -> ${PN}-${PV}-gcc-08ece30462cdca691ee0639dec160de933f2eeb2.tar.gz
+	${AMIGAPORTS}/gcc/archive/b2d8158862b381b2cec6ac238845560b30bb6b78.tar.gz -> ${PN}-${PV}-gcc-b2d8158862b381b2cec6ac238845560b30bb6b78.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
 	${AMIGAPORTS}/libdebug/archive/76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz -> ${PN}-${PV}-libdebug-76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz
 	${AMIGAPORTS}/libnix/archive/857d679d328c4098266129abfa24fb465bf32053.tar.gz -> ${PN}-${PV}-libnix-857d679d328c4098266129abfa24fb465bf32053.tar.gz
-	${AMIGAPORTS}/newlib-cygwin/archive/8dfdf93ee86fbcdcd6d02ae47590c4ef8aa046e6.tar.gz -> ${PN}-${PV}-newlib-cygwin-8dfdf93ee86fbcdcd6d02ae47590c4ef8aa046e6.tar.gz
+	${AMIGAPORTS}/newlib-cygwin/archive/2aee85c84f7ac3a591727b4ede343555c4143e3d.tar.gz -> ${PN}-${PV}-newlib-cygwin-2aee85c84f7ac3a591727b4ede343555c4143e3d.tar.gz
 	${AMIGAPORTS}/sfdc/archive/928c5b03b222a5169cff3fc56b97a7e032ddd88a.tar.gz -> ${PN}-${PV}-sfdc-928c5b03b222a5169cff3fc56b97a7e032ddd88a.tar.gz
 	${AMIGAPORTS}/vasm/archive/de93f7dd067001532cff663730133601edb274cb.tar.gz -> ${PN}-${PV}-vasm-de93f7dd067001532cff663730133601edb274cb.tar.gz
 	${AMIGAPORTS}/vbcc/archive/37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz -> ${PN}-${PV}-vbcc-37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz
@@ -46,6 +46,7 @@ S="${WORKDIR}/m68k-amigaos-gcc-${TOP_COMMIT}"
 LICENSE="GPL-2+ LGPL-2+ MPL-2.0 MIT BSD public-domain"
 SLOT="0"
 KEYWORDS="amd64"
+IUSE="+threads"
 RESTRICT="mirror strip test"
 
 RDEPEND="
@@ -74,17 +75,17 @@ BDEPEND="
 
 MODULE_SOURCES=(
 	"amiga-netinclude|amiga-netinclude|459f2e17ce90b2967e4ff44115fd6b9405e9aa14"
-	"binutils|binutils-gdb|b50d749db76e5d7b55243c8a814897c7eb0b4437"
+	"binutils|binutils-gdb|aa875d54ec5b0c2313c21bfb38f4a66530f5e8fb"
 	"clib2|clib2|13b5f0281138093fb37bcf3347e604085e30cd27"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
 	"flexcat|flexcat|ef1598d734fe73bc4e1d8be6b273263567b1b33c"
-	"gcc|gcc|08ece30462cdca691ee0639dec160de933f2eeb2"
+	"gcc|gcc|b2d8158862b381b2cec6ac238845560b30bb6b78"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"
 	"libdebug|libdebug|76c7dbfeaac79516117dc810e3ba9b34d5f54a69"
 	"libnix|libnix|857d679d328c4098266129abfa24fb465bf32053"
-	"newlib-cygwin|newlib-cygwin|8dfdf93ee86fbcdcd6d02ae47590c4ef8aa046e6"
+	"newlib-cygwin|newlib-cygwin|2aee85c84f7ac3a591727b4ede343555c4143e3d"
 	"sfdc|sfdc|928c5b03b222a5169cff3fc56b97a7e032ddd88a"
 	"vasm|vasm|de93f7dd067001532cff663730133601edb274cb"
 	"vbcc|vbcc|37301d148f6e34526b08855f5665d9dc1df4089e"
@@ -98,12 +99,13 @@ src_unpack() {
 	# Archives have no Git metadata. Supply upstream's supported manifest input.
 	printf '# m68k-amigaos-gcc %s %s\n' "${AMIGAPORTS}/m68k-amigaos-gcc" "${TOP_COMMIT}" > "${S}/portage-source-manifest" || die
 
-	local entry module repository revision
-	for entry in "${MODULE_SOURCES[@]}"; do
-		IFS='|' read -r module repository revision <<< "${entry}"
-		unpack "${PN}-${PV}-${module}-${revision}.tar.gz"
-		mv "${WORKDIR}/${repository}-${revision}" "${S}/projects/${module}" || die
-		printf '%s %s %s\n' "${module}" "${AMIGAPORTS}/${repository}" "${revision}" >> "${S}/portage-source-manifest" || die
+	local ENTRY MODULE MODULE_REPOSITORY MODULE_COMMIT
+	for ENTRY in "${MODULE_SOURCES[@]}"; do
+		IFS='|' read -r MODULE MODULE_REPOSITORY MODULE_COMMIT <<< "${ENTRY}" || die "Invalid module source entry"
+		[[ ${MODULE_COMMIT} =~ ^[0-9a-f]{40}$ ]] || die "Invalid module commit"
+		unpack "${PN}-${PV}-${MODULE}-${MODULE_COMMIT}.tar.gz"
+		mv "${WORKDIR}/${MODULE_REPOSITORY}-${MODULE_COMMIT}" "${S}/projects/${MODULE}" || die
+		printf '%s %s %s\n' "${MODULE}" "${AMIGAPORTS}/${MODULE_REPOSITORY}" "${MODULE_COMMIT}" >> "${S}/portage-source-manifest" || die
 	done
 
 	cp "${DISTDIR}/${PN}-${PV}-gmp-6.2.1.tar.bz2" "${S}/download/gmp-6.2.1.tar.bz2" || die
@@ -139,14 +141,15 @@ src_prepare() {
 
 	# These patches are normally applied by upstream's clone recipes. Since
 	# Portage already supplied every source tree, apply them explicitly.
-	local entry module repository revision patch_file relative
-	for entry in "${MODULE_SOURCES[@]}"; do
-		IFS='|' read -r module repository revision <<< "${entry}"
-		[[ -d patches/${module} ]] || continue
-		while IFS= read -r -d '' patch_file; do
-			relative=${patch_file#patches/}
-			patch -N "projects/${relative%.diff}" "${patch_file}" || die
-		done < <(find "patches/${module}" -type f -name '*.diff' -print0)
+	local ENTRY MODULE MODULE_REPOSITORY MODULE_COMMIT PATCH_FILE RELATIVE
+	for ENTRY in "${MODULE_SOURCES[@]}"; do
+		IFS='|' read -r MODULE MODULE_REPOSITORY MODULE_COMMIT <<< "${ENTRY}" || die "Invalid module source entry"
+		[[ ${MODULE_COMMIT} =~ ^[0-9a-f]{40}$ ]] || die "Invalid module commit"
+		[[ -d patches/${MODULE} ]] || continue
+		while IFS= read -r -d '' PATCH_FILE; do
+			RELATIVE=${PATCH_FILE#patches/}
+			patch -N "projects/${RELATIVE%.diff}" "${PATCH_FILE}" || die
+		done < <(find "patches/${MODULE}" -type f -name '*.diff' -print0)
 	done
 
 	# libpthread is target code. Pass target flags through the environment so
@@ -157,7 +160,7 @@ src_prepare() {
 }
 
 src_compile() {
-	local prefix="${WORKDIR}/amiga-prefix"
+	local BUILD_PREFIX="${WORKDIR}/amiga-prefix"
 
 	# LHA is upstream's installation target, not the host unpacker. Keep its
 	# default below PREFIX; use Gentoo's lha for extraction and suppress only
@@ -167,26 +170,27 @@ src_compile() {
 	# into the upstream build.
 	unset ABI
 	emake \
-		PREFIX="${prefix}" \
+		PREFIX="${BUILD_PREFIX}" \
 		MANIFEST="${S}/portage-source-manifest" \
 		LHA_PREREQ= \
 		LHA_FOR_BUILD=/usr/bin/lha \
-		THREADS=posix \
+		THREADS="$(usex threads amigaos no)" \
+		PACKAGE_VERSION="${PV/_/-}" \
 		VERBOSE=1 \
 		all
 }
 
 src_install() {
-	local prefix="${WORKDIR}/amiga-prefix"
+	local BUILD_PREFIX="${WORKDIR}/amiga-prefix"
 
 	dodir /opt
-	cp -a "${prefix}" "${ED}/opt/amiga" || die
+	cp -a "${BUILD_PREFIX}" "${ED}/opt/amiga" || die
 
 	# GCC is relocatable when its internal directory layout stays intact. Fix
 	# generated text configuration files that still contain the staging path.
-	while IFS= read -r -d '' file; do
-		sed -i "s|${prefix}|/opt/amiga|g" "${file}" || die
-	done < <(grep -IlRZ -- "${prefix}" "${ED}/opt/amiga" || true)
+	while IFS= read -r -d '' BUILD_FILE; do
+		sed -i "s|${BUILD_PREFIX}|/opt/amiga|g" "${BUILD_FILE}" || die
+	done < <(grep -IlRZ -- "${BUILD_PREFIX}" "${ED}/opt/amiga" || true)
 
 	newenvd - 60m68k-amigaos-gcc <<-EOF
 		PATH=/opt/amiga/bin

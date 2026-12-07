@@ -322,6 +322,8 @@ CRATES="
 	imagesize@0.13.0
 	imagesize@0.15.0
 	indexmap@2.14.2
+	inotify-sys@0.1.8
+	inotify@0.11.5
 	inout@0.1.4
 	inventory@0.3.25
 	io-extras@0.19.0
@@ -360,6 +362,8 @@ CRATES="
 	khronos-egl@6.0.0
 	khronos_api@3.1.0
 	kittest@0.5.0
+	kqueue-sys@1.1.2
+	kqueue@1.2.1
 	kurbo@0.11.3
 	kurbo@0.13.1
 	lazy_static@1.5.1
@@ -408,10 +412,13 @@ CRATES="
 	ndk-sys@0.6.0+11769913
 	ndk@0.9.0
 	nix@0.31.3
+	nix@0.32.0
 	nohash-hasher@0.2.0
 	nom@7.1.3
 	nom@8.0.0
 	nom_locate@5.0.0
+	notify-types@2.3.1
+	notify@9.0.0
 	ntapi@0.4.3
 	num-complex@0.4.6
 	num-conv@0.2.2
@@ -437,6 +444,7 @@ CRATES="
 	objc2-core-image@0.3.2
 	objc2-core-location@0.2.2
 	objc2-core-media@0.3.2
+	objc2-core-services@0.3.2
 	objc2-core-text@0.3.2
 	objc2-core-video@0.3.2
 	objc2-encode@4.1.0
@@ -519,6 +527,7 @@ CRATES="
 	proc-macro-error-attr@1.0.4
 	proc-macro-error@1.0.4
 	proc-macro2@1.0.107
+	process-wrap@11.0.0
 	profiling@1.0.18
 	proptest@1.12.0
 	pxfm@0.1.30
@@ -874,6 +883,7 @@ CRATES="
 	xml-rs@0.8.29
 	xml@1.4.0
 	xmlwriter@0.1.0
+	xxhash-rust@0.8.21
 	yeslogic-fontconfig-sys@6.0.1
 	yoke-derive@0.8.4
 	yoke@0.8.4
@@ -906,12 +916,10 @@ CRATES="
 "
 CRAFT_AI_INTEGRATIONS_COMMIT="d94a3593adcff504eaaad9e5aee4c84fd2f07a72"
 CRAFT_AI_INTEGRATIONS_URI="https://github.com/storytold/craft-ai-integrations"
-CRAFT_LIBS_COMMIT="c42183229348285eb1e4e735e84fd5315fc3708e"
+CRAFT_LIBS_COMMIT="fa00c191092c35b8ce355801a48cdc611d02e817"
 CRAFT_LIBS_URI="https://github.com/storytold/craft-libs"
-EGUI_COMMIT="399fc6e0ea65059e37de680f11ebbd177bf7d4ff"
+EGUI_COMMIT="079906a4e03f06680c1e971808416a25827c6685"
 EGUI_URI="https://github.com/storytold/egui"
-VECTORCRAFT_COMMIT="6b3a6b8788ebcb420d69449199cbdf323888d27e"
-VECTORCRAFT_URI="https://github.com/storytold/vectorcraft"
 WINIT_COMMIT="3fd7ae64762f82a73b78bd24f453f82c4291067d"
 WINIT_URI="https://github.com/storytold/winit"
 WINPRINT_RS_64E7AFD4D1483512385012C340ECAAAF0F3BEB7F_COMMIT="64e7afd4d1483512385012c340ecaaaf0f3beb7f"
@@ -934,6 +942,7 @@ declare -A GIT_CRATES=(
 	[craft-color]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/color"
 	[craft-control-protocol]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/control-protocol"
 	[craft-control]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/control"
+	[craft-crop-geom]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/crop-geom"
 	[craft-crs]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/crs"
 	[craft-crw]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/crw"
 	[craft-dds]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/dds"
@@ -969,6 +978,7 @@ declare -A GIT_CRATES=(
 	[craft-ora]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/ora"
 	[craft-pages]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/pages"
 	[craft-palette]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/palette"
+	[craft-pathops]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/pathops"
 	[craft-pcraft-bundle]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/pcraft-bundle"
 	[craft-pcraft-format]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/pcraft-format"
 	[craft-pdf]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/pdf"
@@ -1031,8 +1041,6 @@ declare -A GIT_CRATES=(
 	[hayro]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/hayro"
 	[krilla]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/krilla"
 	[linesweeper]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/linesweeper"
-	[vectorcraft-geom]="${VECTORCRAFT_URI};${VECTORCRAFT_COMMIT};vectorcraft-%commit%/crates/geom"
-	[vectorcraft-pathops]="${VECTORCRAFT_URI};${VECTORCRAFT_COMMIT};vectorcraft-%commit%/crates/pathops"
 	[vello_common]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/vello_common"
 	[vello_cpu]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/vello_cpu"
 	[winit]="${WINIT_URI};${WINIT_COMMIT};winit-%commit%/."
@@ -1047,11 +1055,11 @@ FONTS_COMMIT="cc9269cd8d8258785dac603fba3122e5d2556795"
 DESCRIPTION="Native image editor with layered PSD support"
 HOMEPAGE="https://github.com/storytold/photocraft"
 SRC_URI="
-	https://github.com/storytold/${PN}/archive/f5957d6ba1d83a3e340bc9696df325e22876cf2d.tar.gz -> ${P}.tar.gz
+	https://github.com/storytold/${PN}/archive/bdc42775ff6d07b65929c3e9bd56efa6c64fc5dc.tar.gz -> ${P}.tar.gz
 	https://github.com/storytold/craft-fonts/archive/${FONTS_COMMIT}.tar.gz -> craft-fonts-${FONTS_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-f5957d6ba1d83a3e340bc9696df325e22876cf2d"
+S="${WORKDIR}/${PN}-bdc42775ff6d07b65929c3e9bd56efa6c64fc5dc"
 
 LICENSE="
 	Apache-2.0
@@ -1060,6 +1068,7 @@ LICENSE="
 	BSD-2
 	BitstreamVera
 	Boost-1.0
+	CC0-1.0
 	CDLA-Permissive-2.0
 	IJG
 	ISC
@@ -1103,30 +1112,30 @@ src_prepare() {
 	# Override registry-to-Git patches directly for offline preparation.
 	cat >> "${CARGO_HOME}/config.toml" <<-EOF || die
 [patch.crates-io]
-ecolor = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/ecolor" }
-eframe = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/eframe" }
-egui = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui" }
-egui-wgpu = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui-wgpu" }
-egui-winit = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui-winit" }
-egui_demo_lib = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui_demo_lib" }
-egui_extras = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui_extras" }
-egui_glow = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui_glow" }
-egui_inspection = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui_inspection" }
-egui_kittest = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui_kittest" }
-egui_system_font_provider = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/egui_system_font_provider" }
-emath = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/emath" }
-epaint = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/epaint" }
-epaint_default_fonts = { path = "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/epaint_default_fonts" }
-hayro = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/hayro" }
-hayro-cmap = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/hayro-cmap" }
-hayro-interpret = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/hayro-interpret" }
-hayro-jbig2 = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/hayro-jbig2" }
-hayro-postscript = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/hayro-postscript" }
-hayro-syntax = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/hayro-syntax" }
-krilla = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/krilla" }
-linesweeper = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/linesweeper" }
-vello_common = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/vello_common" }
-vello_cpu = { path = "${WORKDIR}/craft-libs-c42183229348285eb1e4e735e84fd5315fc3708e/vendor/vello_cpu" }
+ecolor = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/ecolor" }
+eframe = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/eframe" }
+egui = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui" }
+egui-wgpu = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui-wgpu" }
+egui-winit = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui-winit" }
+egui_demo_lib = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui_demo_lib" }
+egui_extras = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui_extras" }
+egui_glow = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui_glow" }
+egui_inspection = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui_inspection" }
+egui_kittest = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui_kittest" }
+egui_system_font_provider = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/egui_system_font_provider" }
+emath = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/emath" }
+epaint = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/epaint" }
+epaint_default_fonts = { path = "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/epaint_default_fonts" }
+hayro = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/hayro" }
+hayro-cmap = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/hayro-cmap" }
+hayro-interpret = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/hayro-interpret" }
+hayro-jbig2 = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/hayro-jbig2" }
+hayro-postscript = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/hayro-postscript" }
+hayro-syntax = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/hayro-syntax" }
+krilla = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/krilla" }
+linesweeper = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/linesweeper" }
+vello_common = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/vello_common" }
+vello_cpu = { path = "${WORKDIR}/craft-libs-fa00c191092c35b8ce355801a48cdc611d02e817/vendor/vello_cpu" }
 winit = { path = "${WORKDIR}/winit-3fd7ae64762f82a73b78bd24f453f82c4291067d/." }
 EOF
 	# Refresh only the source identities replaced by the local Git patches.
@@ -1136,8 +1145,8 @@ EOF
 src_configure() {
 	export CRAFT_FONTS_DIR="${WORKDIR}/craft-fonts-${FONTS_COMMIT}"
 	export CRAFT_FONTS_REQUIRED=1
-	export PHOTOCRAFT_BUILD_SHA="f5957d6ba1d83a3e340bc9696df325e22876cf2d"
-	export PHOTOCRAFT_BUILD_DATE="2026-12-05"
+	export PHOTOCRAFT_BUILD_SHA="bdc42775ff6d07b65929c3e9bd56efa6c64fc5dc"
+	export PHOTOCRAFT_BUILD_DATE="2026-12-06"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli --features heif
 }
 
@@ -1149,7 +1158,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/ai.storyteller.${PN}.mime.xml ai.storyteller.${PN}.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-05/g" \
+	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-06/g" \
 		packaging/linux/ai.storyteller.${PN}.metainfo.xml.in \
 		> "${T}/ai.storyteller.${PN}.metainfo.xml" || die
 	doins "${T}/ai.storyteller.${PN}.metainfo.xml"
@@ -1186,7 +1195,7 @@ src_install() {
 		newdoc "${CRAFT_FONTS_DIR}/${license}" "OFL-$(basename "$(dirname "${license}")").txt"
 	done
 	docinto egui-fonts
-	dodoc "${WORKDIR}/egui-399fc6e0ea65059e37de680f11ebbd177bf7d4ff/crates/epaint_default_fonts/fonts/"*.txt
+	dodoc "${WORKDIR}/egui-079906a4e03f06680c1e971808416a25827c6685/crates/epaint_default_fonts/fonts/"*.txt
 	docinto git-dependencies
 	newdoc "${WORKDIR}/craft-ai-integrations-${CRAFT_AI_INTEGRATIONS_COMMIT}/LICENSE-MIT" craft-ai-integrations-LICENSE-MIT
 	newdoc "${WORKDIR}/craft-ai-integrations-${CRAFT_AI_INTEGRATIONS_COMMIT}/LICENSE-APACHE" craft-ai-integrations-LICENSE-APACHE
@@ -1195,9 +1204,6 @@ src_install() {
 	newdoc "${WORKDIR}/craft-libs-${CRAFT_LIBS_COMMIT}/NOTICE" craft-libs-NOTICE
 	newdoc "${WORKDIR}/egui-${EGUI_COMMIT}/LICENSE-MIT" egui-LICENSE-MIT
 	newdoc "${WORKDIR}/egui-${EGUI_COMMIT}/LICENSE-APACHE" egui-LICENSE-APACHE
-	newdoc "${WORKDIR}/vectorcraft-${VECTORCRAFT_COMMIT}/LICENSE-MIT" vectorcraft-LICENSE-MIT
-	newdoc "${WORKDIR}/vectorcraft-${VECTORCRAFT_COMMIT}/LICENSE-APACHE" vectorcraft-LICENSE-APACHE
-	newdoc "${WORKDIR}/vectorcraft-${VECTORCRAFT_COMMIT}/NOTICE" vectorcraft-NOTICE
 	newdoc "${WORKDIR}/winit-${WINIT_COMMIT}/LICENSE" winit-LICENSE
 	newdoc "${WORKDIR}/winprint.rs-${WINPRINT_RS_64E7AFD4D1483512385012C340ECAAAF0F3BEB7F_COMMIT}/LICENSE.md" winprint-rs-64e7afd4d1483512385012c340ecaaaf0f3beb7f-LICENSE.md
 	newdoc "${WORKDIR}/winprint.rs-${WINPRINT_RS_8AE097EF941B432B0E7671B1EC3A506800E65E57_COMMIT}/LICENSE.md" winprint-rs-8ae097ef941b432b0e7671b1ec3a506800e65e57-LICENSE.md

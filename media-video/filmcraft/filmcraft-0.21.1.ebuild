@@ -917,11 +917,11 @@ FONTS_COMMIT="b076417b5880bd4154bd22f00695b1d28c6bea83"
 DESCRIPTION="Native video editor with timeline, rendering and command-line tools"
 HOMEPAGE="https://github.com/storytold/filmcraft"
 SRC_URI="
-	https://github.com/storytold/${PN}/archive/1d72183dba1a424c16404741982472f98e294253.tar.gz -> ${P}.tar.gz
+	https://github.com/storytold/${PN}/archive/b2853f13f27f3bafdaf96666f9c5f121bf98f7df.tar.gz -> ${P}.tar.gz
 	https://github.com/storytold/craft-fonts/archive/${FONTS_COMMIT}.tar.gz -> craft-fonts-${FONTS_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-1d72183dba1a424c16404741982472f98e294253"
+S="${WORKDIR}/${PN}-b2853f13f27f3bafdaf96666f9c5f121bf98f7df"
 
 LICENSE="
 	Apache-2.0
@@ -996,8 +996,8 @@ EOF
 src_configure() {
 	export CRAFT_FONTS_DIR="${WORKDIR}/craft-fonts-${FONTS_COMMIT}"
 	export CRAFT_FONTS_REQUIRED=1
-	export FILMCRAFT_BUILD_SHA="1d72183dba1a424c16404741982472f98e294253"
-	export FILMCRAFT_BUILD_DATE="2026-11-28"
+	export FILMCRAFT_BUILD_SHA="b2853f13f27f3bafdaf96666f9c5f121bf98f7df"
+	export FILMCRAFT_BUILD_DATE="2026-12-07"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli
 }
 
@@ -1009,7 +1009,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/ai.storyteller.${PN}.mime.xml ai.storyteller.${PN}.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-11-28/g" \
+	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-07/g" \
 		packaging/linux/ai.storyteller.${PN}.metainfo.xml.in \
 		> "${T}/ai.storyteller.${PN}.metainfo.xml" || die
 	doins "${T}/ai.storyteller.${PN}.metainfo.xml"

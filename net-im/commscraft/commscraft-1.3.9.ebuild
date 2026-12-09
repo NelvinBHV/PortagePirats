@@ -137,7 +137,6 @@ CRATES="
 	dyn-clone@1.0.20
 	dyn-hash@1.0.0
 	ecolor@0.37.0
-	eframe@0.37.0
 	egui-wgpu@0.37.0
 	egui-winit@0.37.0
 	egui@0.37.0
@@ -630,12 +629,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="939167575b20789c4194c2c015bb1d153c00450e"
+COMMSCRAFT_COMMIT="e3a6fca449ff47e0adf752c1f1455f433d821f54"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-939167575b20789c4194c2c015bb1d153c00450e"
+S="${WORKDIR}/CommSCraft-e3a6fca449ff47e0adf752c1f1455f433d821f54"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -703,4 +702,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: c895322ce246bfd461e6b721ce97565ef39898b71f2d43954bf3f31c945dc20f
+# Generator-identity: 9ba54beccd5b768bf2bb8c2ef747531f2fbd354666ec77704673690d5cf8169b

@@ -14,6 +14,7 @@ CRATES="
 	accesskit_winit@0.34.2
 	adler2@2.0.1
 	aes@0.8.4
+	aes@0.9.4
 	ahash@0.8.12
 	aho-corasick@1.1.5
 	alloc-no-stdlib@2.0.4
@@ -108,6 +109,7 @@ CRATES="
 	ciborium-ll@0.2.2
 	ciborium@0.2.2
 	cipher@0.4.4
+	cipher@0.5.2
 	clang-sys@1.9.1
 	clap@4.6.7
 	clap_builder@4.6.7
@@ -137,6 +139,7 @@ CRATES="
 	core-graphics@0.23.2
 	core_detect@1.0.0
 	core_maths@0.1.1
+	cpubits@0.1.1
 	cpufeatures@0.2.17
 	cpufeatures@0.3.1
 	crc32fast@1.5.5
@@ -276,7 +279,6 @@ CRATES="
 	http@1.5.0
 	httparse@1.10.1
 	hybrid-array@0.4.15
-	hypher@0.1.8
 	iana-time-zone-haiku@0.1.2
 	iana-time-zone@0.1.65
 	icu_calendar@2.3.0
@@ -310,6 +312,7 @@ CRATES="
 	inotify-sys@0.1.8
 	inotify@0.11.5
 	inout@0.1.4
+	inout@0.2.6
 	inventory@0.3.25
 	io-extras@0.19.0
 	io-lifetimes@2.0.4
@@ -375,6 +378,7 @@ CRATES="
 	lz4_flex@0.11.6
 	maybe-owned@0.3.4
 	md-5@0.10.6
+	md-5@0.11.0
 	memchr@2.8.3
 	memmap2@0.9.12
 	memoffset@0.9.1
@@ -639,6 +643,7 @@ CRATES="
 	syn@3.0.10
 	synstructure@0.14.0
 	sys-locale@0.3.2
+	sysinfo@0.39.6
 	sysinfo@0.40.1
 	system-deps@7.0.8
 	tar@0.4.46
@@ -864,21 +869,22 @@ CRATES="
 "
 CRAFT_AI_INTEGRATIONS_COMMIT="d94a3593adcff504eaaad9e5aee4c84fd2f07a72"
 CRAFT_AI_INTEGRATIONS_URI="https://github.com/storytold/craft-ai-integrations"
-CRAFT_LIBS_COMMIT="a7ad9b7039edd9fdde0fe497af2b24a513a431ac"
+CRAFT_LIBS_COMMIT="bf148459cffbad3554fd174ab1f4e1dc55c9604c"
 CRAFT_LIBS_URI="https://github.com/storytold/craft-libs"
-EGUI_COMMIT="6efc317490d9aaac118cd7a2bc9471b0a2eca96d"
+EGUI_COMMIT="c4550042e06a4bb43b2c453464b21e247e295dff"
 EGUI_URI="https://github.com/storytold/egui"
 WINIT_COMMIT="3fd7ae64762f82a73b78bd24f453f82c4291067d"
 WINIT_URI="https://github.com/storytold/winit"
-WINPRINT_RS_148D4A68AC16B2E8CFAE21621CE71163D4747550_COMMIT="148d4a68ac16b2e8cfae21621ce71163d4747550"
-WINPRINT_RS_148D4A68AC16B2E8CFAE21621CE71163D4747550_URI="https://github.com/storytold/winprint.rs"
 WINPRINT_RS_64E7AFD4D1483512385012C340ECAAAF0F3BEB7F_COMMIT="64e7afd4d1483512385012c340ecaaaf0f3beb7f"
 WINPRINT_RS_64E7AFD4D1483512385012C340ECAAAF0F3BEB7F_URI="https://github.com/storytold/winprint.rs"
+WINPRINT_RS_96E4A323C54622A05E907C27CB90FEB36FB380C7_COMMIT="96e4a323c54622a05e907c27cb90feb36fb380c7"
+WINPRINT_RS_96E4A323C54622A05E907C27CB90FEB36FB380C7_URI="https://github.com/storytold/winprint.rs"
 declare -A GIT_CRATES=(
 	[craft-affinity]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/affinity"
 	[craft-ai-agents]="${CRAFT_AI_INTEGRATIONS_URI};${CRAFT_AI_INTEGRATIONS_COMMIT};craft-ai-integrations-%commit%/crates/app/ai-agents"
 	[craft-appkit]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/appkit"
 	[craft-atomic]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/atomic"
+	[craft-audio]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/audio"
 	[craft-automation]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/automation"
 	[craft-behavior]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/behavior"
 	[craft-browse]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/browse"
@@ -920,6 +926,7 @@ declare -A GIT_CRATES=(
 	[craft-keymap]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/keymap"
 	[craft-kra]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/kra"
 	[craft-layers]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/layers"
+	[craft-media]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/media"
 	[craft-menu]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/menu"
 	[craft-metadata]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/metadata"
 	[craft-nightly]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/nightly"
@@ -939,6 +946,7 @@ declare -A GIT_CRATES=(
 	[craft-raw]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/raw"
 	[craft-review]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/review"
 	[craft-settings]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/settings"
+	[craft-stream-codecs]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/stream-codecs"
 	[craft-svg]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/svg"
 	[craft-table]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/table"
 	[craft-testkit]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/testkit"
@@ -992,7 +1000,7 @@ declare -A GIT_CRATES=(
 	[vello_common]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/vello_common"
 	[vello_cpu]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/vendor/vello_cpu"
 	[winit]="${WINIT_URI};${WINIT_COMMIT};winit-%commit%/."
-	[winprint]="${WINPRINT_RS_148D4A68AC16B2E8CFAE21621CE71163D4747550_URI};${WINPRINT_RS_148D4A68AC16B2E8CFAE21621CE71163D4747550_COMMIT};winprint.rs-%commit%/."
+	[winprint]="${WINPRINT_RS_96E4A323C54622A05E907C27CB90FEB36FB380C7_URI};${WINPRINT_RS_96E4A323C54622A05E907C27CB90FEB36FB380C7_COMMIT};winprint.rs-%commit%/."
 )
 RUST_MIN_VER="1.95"
 
@@ -1003,11 +1011,11 @@ FONTS_COMMIT="cc9269cd8d8258785dac603fba3122e5d2556795"
 DESCRIPTION="Native image editor with layered PSD support"
 HOMEPAGE="https://github.com/storytold/photocraft"
 SRC_URI="
-	https://github.com/storytold/${PN}/archive/618d1b93812fb266ce4be52c345dc55b2d26bccd.tar.gz -> ${P}.tar.gz
+	https://github.com/storytold/${PN}/archive/62a9c809db93892fd8307ff9d35264e18452db34.tar.gz -> ${P}.tar.gz
 	https://github.com/storytold/craft-fonts/archive/${FONTS_COMMIT}.tar.gz -> craft-fonts-${FONTS_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-618d1b93812fb266ce4be52c345dc55b2d26bccd"
+S="${WORKDIR}/${PN}-62a9c809db93892fd8307ff9d35264e18452db34"
 
 LICENSE="
 	Apache-2.0
@@ -1060,30 +1068,30 @@ src_prepare() {
 	# Override registry-to-Git patches directly for offline preparation.
 	cat >> "${CARGO_HOME}/config.toml" <<-EOF || die
 [patch.crates-io]
-ecolor = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/ecolor" }
-eframe = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/eframe" }
-egui = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui" }
-egui-wgpu = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui-wgpu" }
-egui-winit = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui-winit" }
-egui_demo_lib = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui_demo_lib" }
-egui_extras = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui_extras" }
-egui_glow = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui_glow" }
-egui_inspection = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui_inspection" }
-egui_kittest = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui_kittest" }
-egui_system_font_provider = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/egui_system_font_provider" }
-emath = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/emath" }
-epaint = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/epaint" }
-epaint_default_fonts = { path = "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/epaint_default_fonts" }
-hayro = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/hayro" }
-hayro-cmap = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/hayro-cmap" }
-hayro-interpret = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/hayro-interpret" }
-hayro-jbig2 = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/hayro-jbig2" }
-hayro-postscript = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/hayro-postscript" }
-hayro-syntax = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/hayro-syntax" }
-krilla = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/krilla" }
-linesweeper = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/linesweeper" }
-vello_common = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/vello_common" }
-vello_cpu = { path = "${WORKDIR}/craft-libs-a7ad9b7039edd9fdde0fe497af2b24a513a431ac/vendor/vello_cpu" }
+ecolor = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/ecolor" }
+eframe = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/eframe" }
+egui = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui" }
+egui-wgpu = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui-wgpu" }
+egui-winit = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui-winit" }
+egui_demo_lib = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui_demo_lib" }
+egui_extras = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui_extras" }
+egui_glow = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui_glow" }
+egui_inspection = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui_inspection" }
+egui_kittest = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui_kittest" }
+egui_system_font_provider = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/egui_system_font_provider" }
+emath = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/emath" }
+epaint = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/epaint" }
+epaint_default_fonts = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/epaint_default_fonts" }
+hayro = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro" }
+hayro-cmap = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-cmap" }
+hayro-interpret = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-interpret" }
+hayro-jbig2 = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-jbig2" }
+hayro-postscript = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-postscript" }
+hayro-syntax = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-syntax" }
+krilla = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/krilla" }
+linesweeper = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/linesweeper" }
+vello_common = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/vello_common" }
+vello_cpu = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/vello_cpu" }
 winit = { path = "${WORKDIR}/winit-3fd7ae64762f82a73b78bd24f453f82c4291067d/." }
 EOF
 	# Refresh only the source identities replaced by the local Git patches.
@@ -1093,8 +1101,8 @@ EOF
 src_configure() {
 	export CRAFT_FONTS_DIR="${WORKDIR}/craft-fonts-${FONTS_COMMIT}"
 	export CRAFT_FONTS_REQUIRED=1
-	export PHOTOCRAFT_BUILD_SHA="618d1b93812fb266ce4be52c345dc55b2d26bccd"
-	export PHOTOCRAFT_BUILD_DATE="2026-12-07"
+	export PHOTOCRAFT_BUILD_SHA="62a9c809db93892fd8307ff9d35264e18452db34"
+	export PHOTOCRAFT_BUILD_DATE="2026-12-09"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli --features heif
 }
 
@@ -1106,7 +1114,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/ai.storyteller.${PN}.mime.xml ai.storyteller.${PN}.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-07/g" \
+	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-09/g" \
 		packaging/linux/ai.storyteller.${PN}.metainfo.xml.in \
 		> "${T}/ai.storyteller.${PN}.metainfo.xml" || die
 	doins "${T}/ai.storyteller.${PN}.metainfo.xml"
@@ -1143,7 +1151,7 @@ src_install() {
 		newdoc "${CRAFT_FONTS_DIR}/${license}" "OFL-$(basename "$(dirname "${license}")").txt"
 	done
 	docinto egui-fonts
-	dodoc "${WORKDIR}/egui-6efc317490d9aaac118cd7a2bc9471b0a2eca96d/crates/epaint_default_fonts/fonts/"*.txt
+	dodoc "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/epaint_default_fonts/fonts/"*.txt
 	docinto git-dependencies
 	newdoc "${WORKDIR}/craft-ai-integrations-${CRAFT_AI_INTEGRATIONS_COMMIT}/LICENSE-MIT" craft-ai-integrations-LICENSE-MIT
 	newdoc "${WORKDIR}/craft-ai-integrations-${CRAFT_AI_INTEGRATIONS_COMMIT}/LICENSE-APACHE" craft-ai-integrations-LICENSE-APACHE
@@ -1153,8 +1161,8 @@ src_install() {
 	newdoc "${WORKDIR}/egui-${EGUI_COMMIT}/LICENSE-MIT" egui-LICENSE-MIT
 	newdoc "${WORKDIR}/egui-${EGUI_COMMIT}/LICENSE-APACHE" egui-LICENSE-APACHE
 	newdoc "${WORKDIR}/winit-${WINIT_COMMIT}/LICENSE" winit-LICENSE
-	newdoc "${WORKDIR}/winprint.rs-${WINPRINT_RS_148D4A68AC16B2E8CFAE21621CE71163D4747550_COMMIT}/LICENSE.md" winprint-rs-148d4a68ac16b2e8cfae21621ce71163d4747550-LICENSE.md
 	newdoc "${WORKDIR}/winprint.rs-${WINPRINT_RS_64E7AFD4D1483512385012C340ECAAAF0F3BEB7F_COMMIT}/LICENSE.md" winprint-rs-64e7afd4d1483512385012c340ecaaaf0f3beb7f-LICENSE.md
+	newdoc "${WORKDIR}/winprint.rs-${WINPRINT_RS_96E4A323C54622A05E907C27CB90FEB36FB380C7_COMMIT}/LICENSE.md" winprint-rs-96e4a323c54622a05e907c27cb90feb36fb380c7-LICENSE.md
 }
 
 pkg_postinst() {

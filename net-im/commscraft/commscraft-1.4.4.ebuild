@@ -422,10 +422,10 @@ CRATES="
 	self_cell@1.3.0
 	semver@1.0.28
 	send_wrapper@0.6.0
-	serde@1.0.229
+	serde@1.0.230
 	serde_bytes@0.11.19
-	serde_core@1.0.229
-	serde_derive@1.0.229
+	serde_core@1.0.230
+	serde_derive@1.0.230
 	serde_json@1.0.157
 	serde_repr@0.1.21
 	serde_spanned@1.1.3
@@ -629,12 +629,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="e3a6fca449ff47e0adf752c1f1455f433d821f54"
+COMMSCRAFT_COMMIT="acadf45fc4885a3f5775f6e03cdac1b11a793adf"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-e3a6fca449ff47e0adf752c1f1455f433d821f54"
+S="${WORKDIR}/CommSCraft-acadf45fc4885a3f5775f6e03cdac1b11a793adf"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -702,4 +702,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: 9ba54beccd5b768bf2bb8c2ef747531f2fbd354666ec77704673690d5cf8169b
+# Generator-identity: a0ccdfb05c78760d9f69594ec7721aec6a05f9beb8bfd72d77cf36199c67d4b9

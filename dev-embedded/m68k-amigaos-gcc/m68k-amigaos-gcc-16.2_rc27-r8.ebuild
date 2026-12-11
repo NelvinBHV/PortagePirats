@@ -10,23 +10,23 @@ DESCRIPTION="Complete GCC cross-development toolchain for classic m68k AmigaOS"
 HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
 	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-49b4fced528fdf1412ff10d0ca01be9928bdf5d5.tar.gz
-	${AMIGAPORTS}/amiga-netinclude/archive/fe9d48fe4a32f58cefb947ac753b80d1582d8b0e.tar.gz -> ${PN}-${PV}-amiga-netinclude-fe9d48fe4a32f58cefb947ac753b80d1582d8b0e.tar.gz
+	${AMIGAPORTS}/amiga-netinclude/archive/bb339145e16ead6aa2e5a02a0919ee08ec644295.tar.gz -> ${PN}-${PV}-amiga-netinclude-bb339145e16ead6aa2e5a02a0919ee08ec644295.tar.gz
 	${AMIGAPORTS}/binutils-gdb/archive/aa875d54ec5b0c2313c21bfb38f4a66530f5e8fb.tar.gz -> ${PN}-${PV}-binutils-aa875d54ec5b0c2313c21bfb38f4a66530f5e8fb.tar.gz
-	${AMIGAPORTS}/clib2/archive/13b5f0281138093fb37bcf3347e604085e30cd27.tar.gz -> ${PN}-${PV}-clib2-13b5f0281138093fb37bcf3347e604085e30cd27.tar.gz
+	${AMIGAPORTS}/clib2/archive/62d7f06e04e49640057f4fbe1171bfdbacc11c5a.tar.gz -> ${PN}-${PV}-clib2-62d7f06e04e49640057f4fbe1171bfdbacc11c5a.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
 	${AMIGAPORTS}/flexcat/archive/ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz -> ${PN}-${PV}-flexcat-ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz
-	${AMIGAPORTS}/gcc/archive/f58a839f614ebbb65025f4fd32da68569908e083.tar.gz -> ${PN}-${PV}-gcc-f58a839f614ebbb65025f4fd32da68569908e083.tar.gz
+	${AMIGAPORTS}/gcc/archive/fcc34a9b46b200feac3c4c2934a7980975c2bfc1.tar.gz -> ${PN}-${PV}-gcc-fcc34a9b46b200feac3c4c2934a7980975c2bfc1.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
 	${AMIGAPORTS}/libdebug/archive/76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz -> ${PN}-${PV}-libdebug-76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz
-	${AMIGAPORTS}/libnix/archive/26939de075b711aaf93d7150da93e4d7cbb67e0e.tar.gz -> ${PN}-${PV}-libnix-26939de075b711aaf93d7150da93e4d7cbb67e0e.tar.gz
-	${AMIGAPORTS}/newlib-cygwin/archive/0222a61b03ad9dbd300d8398813fc9a408161aff.tar.gz -> ${PN}-${PV}-newlib-cygwin-0222a61b03ad9dbd300d8398813fc9a408161aff.tar.gz
+	${AMIGAPORTS}/libnix/archive/09a1faac64dd86f8620f184c86e1aca88170e9e9.tar.gz -> ${PN}-${PV}-libnix-09a1faac64dd86f8620f184c86e1aca88170e9e9.tar.gz
+	${AMIGAPORTS}/newlib-cygwin/archive/c3004a685ca189fcf71ca9d42ce784316030f6c3.tar.gz -> ${PN}-${PV}-newlib-cygwin-c3004a685ca189fcf71ca9d42ce784316030f6c3.tar.gz
 	${AMIGAPORTS}/sfdc/archive/c209da196bfa98c9829effdd90b7d22f896094cf.tar.gz -> ${PN}-${PV}-sfdc-c209da196bfa98c9829effdd90b7d22f896094cf.tar.gz
 	${AMIGAPORTS}/vasm/archive/de93f7dd067001532cff663730133601edb274cb.tar.gz -> ${PN}-${PV}-vasm-de93f7dd067001532cff663730133601edb274cb.tar.gz
 	${AMIGAPORTS}/vbcc/archive/37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz -> ${PN}-${PV}-vbcc-37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz
 	${AMIGAPORTS}/vlink/archive/ce46ccfda0e30eda5b12b9a5d0259d8eaefdefe9.tar.gz -> ${PN}-${PV}-vlink-ce46ccfda0e30eda5b12b9a5d0259d8eaefdefe9.tar.gz
-	${AMIGAPORTS}/aros-stuff/archive/21840582da681ccc163b1b19b74638141980618e.tar.gz -> ${PN}-${PV}-aros-stuff-21840582da681ccc163b1b19b74638141980618e.tar.gz
+	${AMIGAPORTS}/aros-stuff/archive/622d69af242de28fcb840d3bd0caf44b0e01b5f6.tar.gz -> ${PN}-${PV}-aros-stuff-622d69af242de28fcb840d3bd0caf44b0e01b5f6.tar.gz
 	https://gcc.gnu.org/pub/gcc/infrastructure/gmp-6.2.1.tar.bz2 -> ${PN}-${PV}-gmp-6.2.1.tar.bz2
 	https://gcc.gnu.org/pub/gcc/infrastructure/mpc-1.2.1.tar.gz -> ${PN}-${PV}-mpc-1.2.1.tar.gz
 	https://gcc.gnu.org/pub/gcc/infrastructure/mpfr-4.1.0.tar.bz2 -> ${PN}-${PV}-mpfr-4.1.0.tar.bz2
@@ -74,23 +74,23 @@ BDEPEND="
 "
 
 MODULE_SOURCES=(
-	"amiga-netinclude|amiga-netinclude|fe9d48fe4a32f58cefb947ac753b80d1582d8b0e"
+	"amiga-netinclude|amiga-netinclude|bb339145e16ead6aa2e5a02a0919ee08ec644295"
 	"binutils|binutils-gdb|aa875d54ec5b0c2313c21bfb38f4a66530f5e8fb"
-	"clib2|clib2|13b5f0281138093fb37bcf3347e604085e30cd27"
+	"clib2|clib2|62d7f06e04e49640057f4fbe1171bfdbacc11c5a"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
 	"flexcat|flexcat|ef1598d734fe73bc4e1d8be6b273263567b1b33c"
-	"gcc|gcc|f58a839f614ebbb65025f4fd32da68569908e083"
+	"gcc|gcc|fcc34a9b46b200feac3c4c2934a7980975c2bfc1"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"
 	"libdebug|libdebug|76c7dbfeaac79516117dc810e3ba9b34d5f54a69"
-	"libnix|libnix|26939de075b711aaf93d7150da93e4d7cbb67e0e"
-	"newlib-cygwin|newlib-cygwin|0222a61b03ad9dbd300d8398813fc9a408161aff"
+	"libnix|libnix|09a1faac64dd86f8620f184c86e1aca88170e9e9"
+	"newlib-cygwin|newlib-cygwin|c3004a685ca189fcf71ca9d42ce784316030f6c3"
 	"sfdc|sfdc|c209da196bfa98c9829effdd90b7d22f896094cf"
 	"vasm|vasm|de93f7dd067001532cff663730133601edb274cb"
 	"vbcc|vbcc|37301d148f6e34526b08855f5665d9dc1df4089e"
 	"vlink|vlink|ce46ccfda0e30eda5b12b9a5d0259d8eaefdefe9"
-	"aros-stuff|aros-stuff|21840582da681ccc163b1b19b74638141980618e"
+	"aros-stuff|aros-stuff|622d69af242de28fcb840d3bd0caf44b0e01b5f6"
 )
 
 src_unpack() {

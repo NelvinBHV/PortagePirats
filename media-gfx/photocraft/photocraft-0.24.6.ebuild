@@ -127,7 +127,6 @@ CRATES="
 	combine@4.6.9
 	concurrent-queue@2.5.0
 	const-oid@0.10.3
-	const-oid@0.9.6
 	constant_time_eq@0.4.2
 	constant_time_eq@0.6.1
 	cookie-factory@0.3.3
@@ -154,12 +153,12 @@ CRATES="
 	crypto-common@0.2.2
 	cursor-icon@1.2.0
 	curve25519-dalek-derive@0.1.1
-	curve25519-dalek@4.1.3
+	curve25519-dalek@5.1.0
 	darling@0.24.1
 	darling_core@0.24.1
 	darling_macro@0.24.1
 	data-url@0.3.2
-	der@0.7.10
+	der@0.8.3
 	deranged@0.5.9
 	dify@0.8.0
 	digest@0.10.7
@@ -181,8 +180,8 @@ CRATES="
 	dunce@1.0.5
 	dyn-clone@1.0.20
 	ecb@0.1.2
-	ed25519-dalek@2.2.0
-	ed25519@2.2.3
+	ed25519-dalek@3.0.0
+	ed25519@3.0.0
 	either@1.19.0
 	embedded-io@0.4.0
 	embedded-io@0.6.1
@@ -206,7 +205,7 @@ CRATES="
 	fax@0.2.7
 	fdeflate@0.3.7
 	fearless_simd@0.4.1
-	fiat-crypto@0.2.9
+	fiat-crypto@0.3.0
 	filetime@0.2.29
 	find-msvc-tools@0.1.15
 	fixed_decimal@0.7.3
@@ -324,6 +323,9 @@ CRATES="
 	itertools@0.13.0
 	itertools@0.15.0
 	itoa@1.0.19
+	jiff-core@1.1.1
+	jiff-static@1.1.1
+	jiff@1.1.1
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
 	jni-sys@0.3.1
@@ -471,7 +473,7 @@ CRATES="
 	parley@0.11.1
 	parley_data@0.11.1
 	pastey@0.2.3
-	pem-rfc7468@0.7.0
+	pem-rfc7468@1.0.0
 	peniko@0.6.1
 	percent-encoding@2.3.2
 	petgraph@0.8.3
@@ -491,7 +493,7 @@ CRATES="
 	piper@0.2.5
 	pipewire-sys@0.10.1
 	pipewire@0.10.1
-	pkcs8@0.10.2
+	pkcs8@0.11.0
 	pkg-config@0.3.34
 	plain@0.2.3
 	plist@1.10.3
@@ -529,7 +531,6 @@ CRATES="
 	rand@0.9.5
 	rand_chacha@0.9.0
 	rand_core@0.10.1
-	rand_core@0.6.4
 	rand_core@0.9.5
 	rand_xorshift@0.5.0
 	range-alloc@0.1.5
@@ -606,7 +607,7 @@ CRATES="
 	shlex@1.3.0
 	shlex@2.0.1
 	signal-hook-registry@1.4.8
-	signature@2.2.0
+	signature@3.0.0
 	simd-adler32@0.3.10
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
@@ -625,7 +626,7 @@ CRATES="
 	socket2@0.6.5
 	spin@0.9.9
 	spirv@0.4.0+sdk-1.4.341.0
-	spki@0.7.3
+	spki@0.8.1
 	stable_deref_trait@1.2.1
 	static_assertions@1.1.0
 	strength_reduce@0.2.4
@@ -679,6 +680,7 @@ CRATES="
 	tracing-core@0.1.36
 	tracing@0.1.44
 	transpose@0.2.3
+	trash@5.4.0
 	tree_magic_mini@3.2.2
 	ttf-parser@0.25.1
 	twox-hash@2.1.5
@@ -703,6 +705,7 @@ CRATES="
 	ureq-proto@0.7.1
 	ureq@3.5.1
 	url@2.5.8
+	urlencoding@2.1.3
 	usvg@0.45.1
 	usvg@0.48.1
 	utf16_iter@1.1.0
@@ -869,7 +872,7 @@ CRATES="
 "
 CRAFT_AI_INTEGRATIONS_COMMIT="d94a3593adcff504eaaad9e5aee4c84fd2f07a72"
 CRAFT_AI_INTEGRATIONS_URI="https://github.com/storytold/craft-ai-integrations"
-CRAFT_LIBS_COMMIT="bf148459cffbad3554fd174ab1f4e1dc55c9604c"
+CRAFT_LIBS_COMMIT="5645472602bd6021c93542c3706c83d58ee1795d"
 CRAFT_LIBS_URI="https://github.com/storytold/craft-libs"
 EGUI_COMMIT="c4550042e06a4bb43b2c453464b21e247e295dff"
 EGUI_URI="https://github.com/storytold/egui"
@@ -929,6 +932,7 @@ declare -A GIT_CRATES=(
 	[craft-media]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/media"
 	[craft-menu]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/menu"
 	[craft-metadata]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/metadata"
+	[craft-naming]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/naming"
 	[craft-nightly]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/nightly"
 	[craft-ora]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/ora"
 	[craft-pages]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/pages"
@@ -949,6 +953,7 @@ declare -A GIT_CRATES=(
 	[craft-stream-codecs]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/stream-codecs"
 	[craft-svg]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/svg"
 	[craft-table]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/table"
+	[craft-tablet]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/tablet"
 	[craft-testkit]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/testkit"
 	[craft-text]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/text"
 	[craft-theme-editor]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/theme-editor"
@@ -967,6 +972,7 @@ declare -A GIT_CRATES=(
 	[craft-ui-widgets]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/ui-widgets"
 	[craft-ui]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/ui"
 	[craft-update]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/update"
+	[craft-wayland]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/wayland"
 	[craft-webp]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/webp"
 	[craft-win32]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/win32"
 	[craft-window]="${CRAFT_LIBS_URI};${CRAFT_LIBS_COMMIT};craft-libs-%commit%/crates/window"
@@ -1011,11 +1017,11 @@ FONTS_COMMIT="cc9269cd8d8258785dac603fba3122e5d2556795"
 DESCRIPTION="Native image editor with layered PSD support"
 HOMEPAGE="https://github.com/storytold/photocraft"
 SRC_URI="
-	https://github.com/storytold/${PN}/archive/62a9c809db93892fd8307ff9d35264e18452db34.tar.gz -> ${P}.tar.gz
+	https://github.com/storytold/${PN}/archive/3d66f4ef4448acd3ff969884df052d4b8cacf2f7.tar.gz -> ${P}.tar.gz
 	https://github.com/storytold/craft-fonts/archive/${FONTS_COMMIT}.tar.gz -> craft-fonts-${FONTS_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-62a9c809db93892fd8307ff9d35264e18452db34"
+S="${WORKDIR}/${PN}-3d66f4ef4448acd3ff969884df052d4b8cacf2f7"
 
 LICENSE="
 	Apache-2.0
@@ -1082,16 +1088,16 @@ egui_system_font_provider = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464
 emath = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/emath" }
 epaint = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/epaint" }
 epaint_default_fonts = { path = "${WORKDIR}/egui-c4550042e06a4bb43b2c453464b21e247e295dff/crates/epaint_default_fonts" }
-hayro = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro" }
-hayro-cmap = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-cmap" }
-hayro-interpret = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-interpret" }
-hayro-jbig2 = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-jbig2" }
-hayro-postscript = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-postscript" }
-hayro-syntax = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/hayro-syntax" }
-krilla = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/krilla" }
-linesweeper = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/linesweeper" }
-vello_common = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/vello_common" }
-vello_cpu = { path = "${WORKDIR}/craft-libs-bf148459cffbad3554fd174ab1f4e1dc55c9604c/vendor/vello_cpu" }
+hayro = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/hayro" }
+hayro-cmap = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/hayro-cmap" }
+hayro-interpret = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/hayro-interpret" }
+hayro-jbig2 = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/hayro-jbig2" }
+hayro-postscript = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/hayro-postscript" }
+hayro-syntax = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/hayro-syntax" }
+krilla = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/krilla" }
+linesweeper = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/linesweeper" }
+vello_common = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/vello_common" }
+vello_cpu = { path = "${WORKDIR}/craft-libs-5645472602bd6021c93542c3706c83d58ee1795d/vendor/vello_cpu" }
 winit = { path = "${WORKDIR}/winit-3fd7ae64762f82a73b78bd24f453f82c4291067d/." }
 EOF
 	# Refresh only the source identities replaced by the local Git patches.
@@ -1101,8 +1107,8 @@ EOF
 src_configure() {
 	export CRAFT_FONTS_DIR="${WORKDIR}/craft-fonts-${FONTS_COMMIT}"
 	export CRAFT_FONTS_REQUIRED=1
-	export PHOTOCRAFT_BUILD_SHA="62a9c809db93892fd8307ff9d35264e18452db34"
-	export PHOTOCRAFT_BUILD_DATE="2026-12-09"
+	export PHOTOCRAFT_BUILD_SHA="3d66f4ef4448acd3ff969884df052d4b8cacf2f7"
+	export PHOTOCRAFT_BUILD_DATE="2026-12-10"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli --features heif
 }
 
@@ -1114,7 +1120,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/ai.storyteller.${PN}.mime.xml ai.storyteller.${PN}.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-09/g" \
+	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-10/g" \
 		packaging/linux/ai.storyteller.${PN}.metainfo.xml.in \
 		> "${T}/ai.storyteller.${PN}.metainfo.xml" || die
 	doins "${T}/ai.storyteller.${PN}.metainfo.xml"

@@ -7,15 +7,21 @@ LLVM_COMPAT=( {20..24} )
 RUST_MIN_VER="1.95"
 CRATES="
 	accesskit@0.25.2
-	accesskit_consumer@0.39.2
+	accesskit_atspi_common@0.21.2
+	accesskit_consumer@0.39.3
+	accesskit_ios@0.2.2
+	accesskit_macos@0.27.2
+	accesskit_unix@0.24.2
+	accesskit_windows@0.35.2
+	accesskit_winit@0.34.2
 	adler2@2.0.1
 	aes@0.8.4
 	aes@0.9.4
 	ahash@0.8.12
 	aho-corasick@1.1.5
 	allocator-api2@0.2.21
-	alsa-sys@0.3.1
-	alsa@0.9.1
+	alsa-sys@0.6.1
+	alsa@0.12.2
 	android-activity@0.6.1
 	android-properties@0.2.2
 	android_system_properties@0.1.7
@@ -31,13 +37,21 @@ CRATES="
 	asn1-rs-derive@0.6.0
 	asn1-rs-impl@0.2.0
 	asn1-rs@0.7.2
+	async-broadcast@0.7.2
 	async-channel@2.5.0
+	async-executor@1.14.1
 	async-fs@2.2.0
 	async-io@2.6.0
 	async-lock@3.5.0
+	async-process@2.5.0
+	async-recursion@1.2.0
+	async-signal@0.2.14
 	async-task@4.7.1
 	async-trait@0.1.92
 	atomic-waker@1.1.2
+	atspi-common@0.13.0
+	atspi-proxies@0.13.0
+	atspi@0.29.0
 	autocfg@1.5.1
 	base16ct@1.0.0
 	base64ct@1.8.3
@@ -138,7 +152,6 @@ CRATES="
 	dyn-hash@1.0.0
 	ecolor@0.37.0
 	egui-wgpu@0.37.0
-	egui-winit@0.37.0
 	egui@0.37.0
 	egui_glow@0.37.0
 	egui_kittest@0.37.0
@@ -179,7 +192,7 @@ CRATES="
 	funty@2.0.0
 	futures-core@0.3.34
 	futures-io@0.3.34
-	futures-lite@2.6.1
+	futures-lite@2.7.0
 	futures-macro@0.3.34
 	futures-task@0.3.34
 	futures-util@0.3.34
@@ -241,7 +254,7 @@ CRATES="
 	khronos_api@3.1.0
 	kittest@0.5.0
 	kurbo@0.13.1
-	landlock@0.4.7
+	landlock@0.4.8
 	lazy_static@1.5.1
 	libc@0.2.191
 	libgssapi-sys@0.3.4
@@ -323,7 +336,7 @@ CRATES="
 	objc2@0.6.5
 	oid-registry@0.8.1
 	once_cell@1.21.4
-	oo7@0.7.1
+	oo7@0.7.3
 	openssl-probe@0.2.1
 	option-ext@0.2.0
 	orbclient@0.3.55
@@ -339,6 +352,10 @@ CRATES="
 	peniko@0.6.1
 	percent-encoding@2.3.2
 	petgraph@0.8.3
+	phf@0.14.0
+	phf_generator@0.14.0
+	phf_macros@0.14.0
+	phf_shared@0.14.0
 	pin-project-internal@1.1.13
 	pin-project-lite@0.2.19
 	pin-project@1.1.13
@@ -386,15 +403,15 @@ CRATES="
 	rawpointer@0.2.1
 	rayon-core@1.13.0
 	rayon@1.12.0
-	rcgen@0.14.10
+	rcgen@0.14.12
 	read-fonts@0.41.0
 	redox_syscall@0.4.1
 	redox_syscall@0.5.18
 	redox_syscall@0.9.5
 	redox_users@0.4.6
-	regex-automata@0.4.18
-	regex-syntax@0.8.11
-	regex@1.13.1
+	regex-automata@0.4.19
+	regex-syntax@0.8.12
+	regex@1.13.2
 	renderdoc-sys@1.1.0
 	ring@0.17.14
 	rsa@0.10.0
@@ -405,10 +422,10 @@ CRATES="
 	rusticata-macros@4.1.0
 	rustix@0.38.44
 	rustix@1.1.6
-	rustls-native-certs@0.8.4
+	rustls-native-certs@0.8.5
 	rustls-pki-types@1.15.1
 	rustls-webpki@0.103.16
-	rustls@0.23.46
+	rustls@0.23.49
 	rustversion@1.0.23
 	safe_arch@0.7.4
 	same-file@1.0.6
@@ -441,6 +458,7 @@ CRATES="
 	simd-adler32@0.3.10
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
+	siphasher@1.0.5
 	skrifa@0.44.0
 	slab@0.4.12
 	slotmap@1.1.1
@@ -608,13 +626,19 @@ CRATES="
 	yasna@0.6.0
 	yeslogic-fontconfig-sys@5.0.0
 	yuv@0.8.20
-	zbus@6.3.0
-	zbus_macros@6.3.0
+	zbus-lockstep-macros@0.5.2
+	zbus-lockstep@0.5.2
+	zbus@5.19.0
+	zbus@6.5.0
+	zbus_macros@5.19.0
+	zbus_macros@6.6.0
+	zbus_names@4.3.5
 	zbus_utils@6.1.0
-	zcheapstr@1.2.0
+	zbus_xml@5.2.1
+	zcheapstr@1.4.0
 	zerocopy-derive@0.8.63
 	zerocopy@0.8.63
-	zeroize@1.9.1
+	zeroize@1.9.2
 	zeroize_derive@1.5.0
 	zgvariant@2.0.0
 	zgvariant_derive@2.0.0
@@ -624,17 +648,20 @@ CRATES="
 	zspell@0.5.5
 	zune-core@0.5.3
 	zune-jpeg@0.5.15
+	zvariant@5.15.1
+	zvariant_derive@5.15.1
+	zvariant_utils@4.2.0
 "
 inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="bda1a54a9299ffa827f9568d37e03140276b0284"
+COMMSCRAFT_COMMIT="8001fe6dcf8b9c020d38fcca92e244d736a35d9a"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-bda1a54a9299ffa827f9568d37e03140276b0284"
+S="${WORKDIR}/CommSCraft-8001fe6dcf8b9c020d38fcca92e244d736a35d9a"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -702,4 +729,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: adaeec2c51c3dc38941ed3857ba1dcae5da34016f1328809c0afc8a7f4f9d852
+# Generator-identity: bf7a8affe9631fe299ce32f2243355548224b19d356168f79431db5eb088950f

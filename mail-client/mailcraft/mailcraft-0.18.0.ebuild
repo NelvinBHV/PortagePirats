@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 # Generator recipe: 1d411b1d7efcfd71161f9f2101b739248863b93132c83d6856ab24e4a5cbb120
-# Release commit: 6fb3439400eccf50ff2627dd4f4383fc1e433c46
+# Release commit: b7136c823e071d14ec82e07ce69a17a5c9c366a6
 
 EAPI=8
 CRATES="
@@ -293,6 +293,8 @@ CRATES="
 	hkdf@0.13.0
 	hmac@0.12.1
 	hmac@0.13.0
+	hybrid-array@0.2.3
+	hybrid-array@0.3.1
 	hybrid-array@0.4.15
 	idea@0.5.1
 	ident_case@1.0.1
@@ -320,6 +322,7 @@ CRATES="
 	js-sys@0.3.106
 	k256@0.13.4
 	keccak@0.1.6
+	kem@0.3.0-pre.0
 	keyboard-types@0.8.3
 	keyring-core@1.1.0
 	khronos-egl@6.0.0
@@ -348,6 +351,8 @@ CRATES="
 	minimal-lexical@0.2.1
 	miniz_oxide@0.8.9
 	miniz_oxide@0.9.1
+	ml-dsa@0.0.4
+	ml-kem@0.2.3
 	moxcms@0.8.1
 	muda@0.22.0
 	multiversion_no_op@1.0.0
@@ -574,6 +579,7 @@ CRATES="
 	skrifa@0.44.0
 	skrifa@0.50.0
 	slab@0.4.12
+	slh-dsa@0.0.3
 	slotmap@1.1.1
 	smallvec@1.16.3
 	smithay-client-toolkit@0.19.2
@@ -779,7 +785,9 @@ CRATES="
 	zbus_names@4.3.4
 	zbus_xml@5.2.1
 	zcheapstr@1.1.0
+	zerocopy-derive@0.7.35
 	zerocopy-derive@0.8.62
+	zerocopy@0.7.35
 	zerocopy@0.8.62
 	zerofrom-derive@0.1.8
 	zerofrom@0.1.8
@@ -806,11 +814,11 @@ inherit cargo desktop xdg
 DESCRIPTION="Native mail and calendar client with IMAP and Microsoft 365 support"
 HOMEPAGE="https://github.com/UCSLabs/mailcraft"
 SRC_URI="
-	https://github.com/UCSLabs/${PN}/archive/6fb3439400eccf50ff2627dd4f4383fc1e433c46.tar.gz -> ${P}.tar.gz
+	https://github.com/UCSLabs/${PN}/archive/b7136c823e071d14ec82e07ce69a17a5c9c366a6.tar.gz -> ${P}.tar.gz
 
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-6fb3439400eccf50ff2627dd4f4383fc1e433c46"
+S="${WORKDIR}/${PN}-b7136c823e071d14ec82e07ce69a17a5c9c366a6"
 
 LICENSE="MIT Apache-2.0 OFL-1.1 BitstreamVera UbuntuFontLicense-1.0"
 # Dependent crate licenses
@@ -866,8 +874,8 @@ src_configure() {
 	RUSTFLAGS+=" -C no-vectorize-slp"
 
 	export MAILCRAFT_MS_CLIENT_ID="6e83816e-f26c-455a-9253-494b784e61fa"
-	export MAILCRAFT_BUILD_SHA="6fb3439400eccf50ff2627dd4f4383fc1e433c46"
-	export MAILCRAFT_BUILD_DATE="2026-12-11"
+	export MAILCRAFT_BUILD_SHA="b7136c823e071d14ec82e07ce69a17a5c9c366a6"
+	export MAILCRAFT_BUILD_DATE="2026-12-14"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli
 }
 
@@ -879,7 +887,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/io.github.billsecond.mailcraft.mime.xml io.github.billsecond.mailcraft.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-11/g" \
+	sed -e "s/@VERSION@/${PV}/g" -e "s/@DATE@/2026-12-14/g" \
 		packaging/linux/io.github.billsecond.mailcraft.metainfo.xml.in \
 		> "${T}/io.github.billsecond.mailcraft.metainfo.xml" || die
 	doins "${T}/io.github.billsecond.mailcraft.metainfo.xml"

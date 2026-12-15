@@ -15,7 +15,6 @@ CRATES="
 	accesskit_windows@0.35.2
 	accesskit_winit@0.34.2
 	adler2@2.0.1
-	aes@0.8.4
 	aes@0.9.4
 	ahash@0.8.12
 	aho-corasick@1.1.5
@@ -92,7 +91,6 @@ CRATES="
 	cfg_aliases@0.2.2
 	cgl@0.3.2
 	chacha20@0.10.2
-	cipher@0.4.4
 	cipher@0.5.2
 	clang-sys@1.9.1
 	clipboard-win@5.4.3
@@ -111,7 +109,6 @@ CRATES="
 	core-graphics@0.23.2
 	core-text@20.1.0
 	cpubits@0.1.1
-	cpufeatures@0.2.17
 	cpufeatures@0.3.1
 	crc32fast@1.5.5
 	crossbeam-deque@0.8.8
@@ -150,18 +147,18 @@ CRATES="
 	dwrote@0.11.5
 	dyn-clone@1.0.20
 	dyn-hash@1.0.0
-	ecolor@0.37.0
-	egui-wgpu@0.37.0
-	egui@0.37.0
-	egui_glow@0.37.0
-	egui_kittest@0.37.0
+	ecolor@0.38.0
+	egui-wgpu@0.38.0
+	egui@0.38.0
+	egui_glow@0.38.0
+	egui_kittest@0.38.0
 	either@1.19.0
-	emath@0.37.0
+	emath@0.38.0
 	endi@1.1.1
 	enumflags2@0.7.12
 	enumflags2_derive@0.7.12
-	epaint@0.37.0
-	epaint_default_fonts@0.37.0
+	epaint@0.38.0
+	epaint_default_fonts@0.38.0
 	equivalent@1.0.3
 	erased-serde@0.4.11
 	errno@0.3.14
@@ -172,7 +169,8 @@ CRATES="
 	fastrand@2.5.0
 	fax@0.2.7
 	fdeflate@0.3.7
-	fearless_simd@0.4.1
+	fearless_simd@1.3.0
+	fearless_simd_macros@0.1.0
 	ffmpeg-next@9.1.0
 	ffmpeg-sys-next@9.1.1
 	filetime@0.2.30
@@ -200,9 +198,9 @@ CRATES="
 	gethostname@1.1.0
 	getrandom@0.2.17
 	getrandom@0.3.4
-	getrandom@0.4.3
+	getrandom@0.4.4
 	gl_generator@0.14.0
-	glifo@0.3.0
+	glifo@0.5.0
 	glob@0.3.4
 	glow@0.17.0
 	glutin-winit@0.5.0
@@ -212,7 +210,7 @@ CRATES="
 	gpu-allocator@0.28.0
 	guillotiere@0.7.0
 	half@2.7.1
-	harfrust@0.12.0
+	harfrust@0.15.0
 	hashbrown@0.14.5
 	hashbrown@0.15.5
 	hashbrown@0.16.1
@@ -227,7 +225,6 @@ CRATES="
 	image@0.25.10
 	indexmap@2.14.2
 	indoc@2.0.8
-	inout@0.1.4
 	inout@0.2.6
 	inventory@0.3.25
 	ironrdp-bulk@0.2.0
@@ -270,11 +267,13 @@ CRATES="
 	litrs@1.0.1
 	lock_api@0.4.14
 	log@0.4.35
+	macro_rules_attribute-proc_macro@0.2.3
+	macro_rules_attribute@0.2.3
 	maplit@1.0.2
 	matrixmultiply@0.3.11
 	md-5@0.10.6
 	md-5@0.11.0
-	md4@0.10.2
+	md4@0.11.0
 	memchr@2.8.3
 	memmap2@0.9.12
 	memoffset@0.9.1
@@ -286,7 +285,9 @@ CRATES="
 	mio@1.2.5
 	moxcms@0.8.1
 	naga-types@30.0.2
+	naga-types@31.0.1
 	naga@30.0.2
+	naga@31.0.1
 	ndarray@0.17.2
 	ndk-context@0.1.1
 	ndk-sys@0.6.0+11769913
@@ -370,7 +371,7 @@ CRATES="
 	plain@0.2.3
 	png@0.18.1
 	polling@3.11.0
-	pollster@0.4.0
+	pollster@1.0.3
 	polycool@0.4.0
 	portable-atomic-util@0.2.8
 	portable-atomic@1.15.0
@@ -389,7 +390,7 @@ CRATES="
 	quick-xml@0.41.0
 	quote@1.0.47
 	r-efi@5.3.0
-	r-efi@6.0.0
+	r-efi@7.2.0
 	radium@0.7.0
 	rand@0.10.4
 	rand@0.9.5
@@ -404,7 +405,7 @@ CRATES="
 	rayon-core@1.13.0
 	rayon@1.12.0
 	rcgen@0.14.12
-	read-fonts@0.41.0
+	read-fonts@0.46.0
 	redox_syscall@0.4.1
 	redox_syscall@0.5.18
 	redox_syscall@0.9.5
@@ -447,10 +448,8 @@ CRATES="
 	serde_repr@0.1.21
 	serde_spanned@1.1.3
 	serdect@0.4.3
-	sha1@0.10.7
 	sha1@0.11.0
-	sha2@0.10.9
-	sha2@0.11.1
+	sha2@0.11.3
 	shlex@1.3.0
 	shlex@2.0.1
 	signal-hook-registry@1.4.8
@@ -459,7 +458,7 @@ CRATES="
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
 	siphasher@1.0.5
-	skrifa@0.44.0
+	skrifa@0.49.0
 	slab@0.4.12
 	slotmap@1.1.1
 	smallvec@1.16.5
@@ -478,6 +477,7 @@ CRATES="
 	spirv@0.4.0+sdk-1.4.341.0
 	spki@0.7.3
 	spki@0.8.1
+	stable_deref_trait@1.2.1
 	static_assertions@1.1.0
 	strength_reduce@0.2.4
 	strict-num@0.1.1
@@ -487,6 +487,7 @@ CRATES="
 	syn@2.0.119
 	syn@3.0.9
 	synstructure@0.13.2
+	synstructure@0.14.0
 	sys-locale@0.3.2
 	system-deps@7.0.8
 	tap@1.0.1
@@ -538,8 +539,8 @@ CRATES="
 	untrusted@0.9.0
 	uuid@1.29.2
 	vcpkg@0.2.15
-	vello_common@0.2.0
-	vello_cpu@0.2.0
+	vello_common@0.4.0
+	vello_cpu@0.4.0
 	version-compare@0.2.1
 	version_check@0.9.5
 	visibility@0.1.1
@@ -565,12 +566,20 @@ CRATES="
 	web-sys@0.3.107
 	web-time@1.1.0
 	weezl@0.1.12
+	wgpu-core-deps-linux-android-bsd@31.0.1
 	wgpu-core-deps-windows-linux-android@30.0.2
+	wgpu-core-deps-windows@31.0.1
 	wgpu-core@30.0.2
+	wgpu-core@31.0.1
 	wgpu-hal@30.0.2
+	wgpu-hal@31.0.1
 	wgpu-naga-bridge@30.0.2
+	wgpu-naga-bridge@31.0.1
+	wgpu-sync@31.0.1
 	wgpu-types@30.0.2
+	wgpu-types@31.0.1
 	wgpu@30.0.2
+	wgpu@31.0.1
 	wide@0.7.33
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-util@0.1.11
@@ -625,19 +634,23 @@ CRATES="
 	xxhash-rust@0.8.21
 	yasna@0.6.0
 	yeslogic-fontconfig-sys@5.0.0
+	yoke-derive@0.8.4
+	yoke@0.8.4
 	yuv@0.8.20
 	zbus-lockstep-macros@0.5.2
 	zbus-lockstep@0.5.2
 	zbus@5.19.0
-	zbus@6.5.0
+	zbus@6.6.0
 	zbus_macros@5.19.0
 	zbus_macros@6.6.0
 	zbus_names@4.3.5
-	zbus_utils@6.1.0
+	zbus_utils@6.2.0
 	zbus_xml@5.2.1
 	zcheapstr@1.4.0
 	zerocopy-derive@0.8.63
 	zerocopy@0.8.63
+	zerofrom-derive@0.1.8
+	zerofrom@0.1.8
 	zeroize@1.9.2
 	zeroize_derive@1.5.0
 	zgvariant@2.0.0
@@ -656,12 +669,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="8001fe6dcf8b9c020d38fcca92e244d736a35d9a"
+COMMSCRAFT_COMMIT="fde3590fddd4000ad6abea453e67c1176c7aceea"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-8001fe6dcf8b9c020d38fcca92e244d736a35d9a"
+S="${WORKDIR}/CommSCraft-fde3590fddd4000ad6abea453e67c1176c7aceea"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -729,4 +742,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: bf7a8affe9631fe299ce32f2243355548224b19d356168f79431db5eb088950f
+# Generator-identity: e4253c145b14534db681d56b6c9f50c42b6786400b82d7aff4c6984ad6a4228d

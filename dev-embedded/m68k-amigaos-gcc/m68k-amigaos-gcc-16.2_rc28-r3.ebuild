@@ -11,11 +11,11 @@ HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
 	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-e25e3fa31a7d08693ca1e6b087f60ef77732b86a.tar.gz
 	${AMIGAPORTS}/amiga-netinclude/archive/0d69ed68706c477726ca9c1a18f18779070fb4a8.tar.gz -> ${PN}-${PV}-amiga-netinclude-0d69ed68706c477726ca9c1a18f18779070fb4a8.tar.gz
-	${AMIGAPORTS}/binutils-gdb/archive/00dad943e92b05484ef3e6159cb5bafc319a5368.tar.gz -> ${PN}-${PV}-binutils-00dad943e92b05484ef3e6159cb5bafc319a5368.tar.gz
-	${AMIGAPORTS}/clib2/archive/2a82de40502a1c97d85cd28dd0f117a8732a3483.tar.gz -> ${PN}-${PV}-clib2-2a82de40502a1c97d85cd28dd0f117a8732a3483.tar.gz
+	${AMIGAPORTS}/binutils-gdb/archive/f4b54ca46a1f3cd5f348fc85b10578159c8a942b.tar.gz -> ${PN}-${PV}-binutils-f4b54ca46a1f3cd5f348fc85b10578159c8a942b.tar.gz
+	${AMIGAPORTS}/clib2/archive/359aa4d2c2e58c0c1ac370efd56852b4241314b7.tar.gz -> ${PN}-${PV}-clib2-359aa4d2c2e58c0c1ac370efd56852b4241314b7.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
 	${AMIGAPORTS}/flexcat/archive/ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz -> ${PN}-${PV}-flexcat-ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz
-	${AMIGAPORTS}/gcc/archive/bbd5d95f96707e42a34b6c10fbeac16e65dd07d6.tar.gz -> ${PN}-${PV}-gcc-bbd5d95f96707e42a34b6c10fbeac16e65dd07d6.tar.gz
+	${AMIGAPORTS}/gcc/archive/4cded16cf69dc8e42815b4d170d6395df439ed80.tar.gz -> ${PN}-${PV}-gcc-4cded16cf69dc8e42815b4d170d6395df439ed80.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
@@ -75,11 +75,11 @@ BDEPEND="
 
 MODULE_SOURCES=(
 	"amiga-netinclude|amiga-netinclude|0d69ed68706c477726ca9c1a18f18779070fb4a8"
-	"binutils|binutils-gdb|00dad943e92b05484ef3e6159cb5bafc319a5368"
-	"clib2|clib2|2a82de40502a1c97d85cd28dd0f117a8732a3483"
+	"binutils|binutils-gdb|f4b54ca46a1f3cd5f348fc85b10578159c8a942b"
+	"clib2|clib2|359aa4d2c2e58c0c1ac370efd56852b4241314b7"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
 	"flexcat|flexcat|ef1598d734fe73bc4e1d8be6b273263567b1b33c"
-	"gcc|gcc|bbd5d95f96707e42a34b6c10fbeac16e65dd07d6"
+	"gcc|gcc|4cded16cf69dc8e42815b4d170d6395df439ed80"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"

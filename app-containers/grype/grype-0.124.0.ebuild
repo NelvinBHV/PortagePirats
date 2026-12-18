@@ -3,15 +3,15 @@ inherit go-env go-module
 
 DESCRIPTION="Scanner for vulnerabilities and misconfigurations"
 HOMEPAGE="https://github.com/anchore/grype"
-GRYPE_COMMIT="8f3ddeddc4a4ed6314248aaf0a7c510f98db8882"
+GRYPE_COMMIT="f28c64817b91de352e6ecc6e90303b644c627b70"
 GRYPE_GO_PROXY="https://proxy.golang.org"
 SRC_URI="
 	https://codeload.github.com/anchore/grype/tar.gz/${GRYPE_COMMIT}
 		-> ${P}-${GRYPE_COMMIT}.tar.gz
-	${GRYPE_GO_PROXY}/cel.dev/expr/@v/v0.25.2.mod
-		-> grype-go-cel.dev%2Fexpr%2F@v%2Fv0.25.2.mod
-	${GRYPE_GO_PROXY}/cel.dev/expr/@v/v0.25.2.zip
-		-> grype-go-cel.dev%2Fexpr%2F@v%2Fv0.25.2.zip
+	${GRYPE_GO_PROXY}/cel.dev/expr/@v/v0.25.3.mod
+		-> grype-go-cel.dev%2Fexpr%2F@v%2Fv0.25.3.mod
+	${GRYPE_GO_PROXY}/cel.dev/expr/@v/v0.25.3.zip
+		-> grype-go-cel.dev%2Fexpr%2F@v%2Fv0.25.3.zip
 	${GRYPE_GO_PROXY}/cloud.google.com/go/@v/v0.123.0.mod
 		-> grype-go-cloud.google.com%2Fgo%2F@v%2Fv0.123.0.mod
 	${GRYPE_GO_PROXY}/cloud.google.com/go/@v/v0.123.0.zip
@@ -60,10 +60,10 @@ SRC_URI="
 		-> grype-go-github.com%2F!data!dog%2Fzstd%2F@v%2Fv1.5.7.mod
 	${GRYPE_GO_PROXY}/github.com/!data!dog/zstd/@v/v1.5.7.zip
 		-> grype-go-github.com%2F!data!dog%2Fzstd%2F@v%2Fv1.5.7.zip
-	${GRYPE_GO_PROXY}/github.com/!google!cloud!platform/opentelemetry-operations-go/detectors/gcp/@v/v1.34.0.mod
-		-> grype-go-github.com%2F!google!cloud!platform%2Fopentelemetry-operations-go%2Fdetectors%2Fgcp%2F@v%2Fv1.34.0.mod
-	${GRYPE_GO_PROXY}/github.com/!google!cloud!platform/opentelemetry-operations-go/detectors/gcp/@v/v1.34.0.zip
-		-> grype-go-github.com%2F!google!cloud!platform%2Fopentelemetry-operations-go%2Fdetectors%2Fgcp%2F@v%2Fv1.34.0.zip
+	${GRYPE_GO_PROXY}/github.com/!google!cloud!platform/opentelemetry-operations-go/detectors/gcp/@v/v1.35.0.mod
+		-> grype-go-github.com%2F!google!cloud!platform%2Fopentelemetry-operations-go%2Fdetectors%2Fgcp%2F@v%2Fv1.35.0.mod
+	${GRYPE_GO_PROXY}/github.com/!google!cloud!platform/opentelemetry-operations-go/detectors/gcp/@v/v1.35.0.zip
+		-> grype-go-github.com%2F!google!cloud!platform%2Fopentelemetry-operations-go%2Fdetectors%2Fgcp%2F@v%2Fv1.35.0.zip
 	${GRYPE_GO_PROXY}/github.com/!google!cloud!platform/opentelemetry-operations-go/exporter/metric/@v/v0.57.0.mod
 		-> grype-go-github.com%2F!google!cloud!platform%2Fopentelemetry-operations-go%2Fexporter%2Fmetric%2F@v%2Fv0.57.0.mod
 	${GRYPE_GO_PROXY}/github.com/!google!cloud!platform/opentelemetry-operations-go/exporter/metric/@v/v0.57.0.zip
@@ -132,6 +132,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fagext%2Flevenshtein%2F@v%2Fv1.2.3.mod
 	${GRYPE_GO_PROXY}/github.com/agext/levenshtein/@v/v1.2.3.zip
 		-> grype-go-github.com%2Fagext%2Flevenshtein%2F@v%2Fv1.2.3.zip
+	${GRYPE_GO_PROXY}/github.com/anchore/ar/@v/v0.1.0.mod
+		-> grype-go-github.com%2Fanchore%2Far%2F@v%2Fv0.1.0.mod
+	${GRYPE_GO_PROXY}/github.com/anchore/ar/@v/v0.1.0.zip
+		-> grype-go-github.com%2Fanchore%2Far%2F@v%2Fv0.1.0.zip
 	${GRYPE_GO_PROXY}/github.com/anchore/bubbly/@v/v0.2.2.mod
 		-> grype-go-github.com%2Fanchore%2Fbubbly%2F@v%2Fv0.2.2.mod
 	${GRYPE_GO_PROXY}/github.com/anchore/bubbly/@v/v0.2.2.zip
@@ -184,14 +188,14 @@ SRC_URI="
 		-> grype-go-github.com%2Fanchore%2Fpackageurl-go%2F@v%2Fv0.2.0.mod
 	${GRYPE_GO_PROXY}/github.com/anchore/packageurl-go/@v/v0.2.0.zip
 		-> grype-go-github.com%2Fanchore%2Fpackageurl-go%2F@v%2Fv0.2.0.zip
-	${GRYPE_GO_PROXY}/github.com/anchore/stereoscope/@v/v0.4.2.mod
-		-> grype-go-github.com%2Fanchore%2Fstereoscope%2F@v%2Fv0.4.2.mod
-	${GRYPE_GO_PROXY}/github.com/anchore/stereoscope/@v/v0.4.2.zip
-		-> grype-go-github.com%2Fanchore%2Fstereoscope%2F@v%2Fv0.4.2.zip
-	${GRYPE_GO_PROXY}/github.com/anchore/syft/@v/v1.57.2.mod
-		-> grype-go-github.com%2Fanchore%2Fsyft%2F@v%2Fv1.57.2.mod
-	${GRYPE_GO_PROXY}/github.com/anchore/syft/@v/v1.57.2.zip
-		-> grype-go-github.com%2Fanchore%2Fsyft%2F@v%2Fv1.57.2.zip
+	${GRYPE_GO_PROXY}/github.com/anchore/stereoscope/@v/v0.4.3.mod
+		-> grype-go-github.com%2Fanchore%2Fstereoscope%2F@v%2Fv0.4.3.mod
+	${GRYPE_GO_PROXY}/github.com/anchore/stereoscope/@v/v0.4.3.zip
+		-> grype-go-github.com%2Fanchore%2Fstereoscope%2F@v%2Fv0.4.3.zip
+	${GRYPE_GO_PROXY}/github.com/anchore/syft/@v/v1.58.0.mod
+		-> grype-go-github.com%2Fanchore%2Fsyft%2F@v%2Fv1.58.0.mod
+	${GRYPE_GO_PROXY}/github.com/anchore/syft/@v/v1.58.0.zip
+		-> grype-go-github.com%2Fanchore%2Fsyft%2F@v%2Fv1.58.0.zip
 	${GRYPE_GO_PROXY}/github.com/andybalholm/brotli/@v/v1.2.8.mod
 		-> grype-go-github.com%2Fandybalholm%2Fbrotli%2F@v%2Fv1.2.8.mod
 	${GRYPE_GO_PROXY}/github.com/andybalholm/brotli/@v/v1.2.8.zip
@@ -216,50 +220,50 @@ SRC_URI="
 		-> grype-go-github.com%2Faraddon%2Fdateparse%2F@v%2Fv0.0.0-20210429162001-6b43995a97de.mod
 	${GRYPE_GO_PROXY}/github.com/araddon/dateparse/@v/v0.0.0-20210429162001-6b43995a97de.zip
 		-> grype-go-github.com%2Faraddon%2Fdateparse%2F@v%2Fv0.0.0-20210429162001-6b43995a97de.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/@v/v1.47.1.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2F@v%2Fv1.47.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/@v/v1.47.1.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2F@v%2Fv1.47.1.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/@v/v1.48.0.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2F@v%2Fv1.48.0.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/@v/v1.48.0.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2F@v%2Fv1.48.0.zip
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream/@v/v1.7.20.mod
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Faws%2Fprotocol%2Feventstream%2F@v%2Fv1.7.20.mod
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream/@v/v1.7.20.zip
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Faws%2Fprotocol%2Feventstream%2F@v%2Fv1.7.20.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/config/@v/v1.33.6.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fconfig%2F@v%2Fv1.33.6.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/config/@v/v1.33.6.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fconfig%2F@v%2Fv1.33.6.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.20.6.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fcredentials%2F@v%2Fv1.20.6.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.20.6.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fcredentials%2F@v%2Fv1.20.6.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.20.1.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Ffeature%2Fec2%2Fimds%2F@v%2Fv1.20.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.20.1.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Ffeature%2Fec2%2Fimds%2F@v%2Fv1.20.1.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.5.4.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fconfigsources%2F@v%2Fv1.5.4.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.5.4.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fconfigsources%2F@v%2Fv1.5.4.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.8.4.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fendpoints%2Fv2%2F@v%2Fv2.8.4.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.8.4.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fendpoints%2Fv2%2F@v%2Fv2.8.4.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.5.4.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fv4a%2F@v%2Fv1.5.4.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.5.4.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fv4a%2F@v%2Fv1.5.4.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.19.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Faccept-encoding%2F@v%2Fv1.13.19.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.19.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Faccept-encoding%2F@v%2Fv1.13.19.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/config/@v/v1.33.18.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fconfig%2F@v%2Fv1.33.18.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/config/@v/v1.33.18.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fconfig%2F@v%2Fv1.33.18.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.21.0.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fcredentials%2F@v%2Fv1.21.0.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.21.0.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fcredentials%2F@v%2Fv1.21.0.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.20.9.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Ffeature%2Fec2%2Fimds%2F@v%2Fv1.20.9.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.20.9.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Ffeature%2Fec2%2Fimds%2F@v%2Fv1.20.9.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.5.12.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fconfigsources%2F@v%2Fv1.5.12.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.5.12.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fconfigsources%2F@v%2Fv1.5.12.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.8.12.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fendpoints%2Fv2%2F@v%2Fv2.8.12.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.8.12.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fendpoints%2Fv2%2F@v%2Fv2.8.12.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.5.12.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fv4a%2F@v%2Fv1.5.12.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.5.12.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Finternal%2Fv4a%2F@v%2Fv1.5.12.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.25.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Faccept-encoding%2F@v%2Fv1.13.25.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.25.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Faccept-encoding%2F@v%2Fv1.13.25.zip
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/checksum/@v/v1.11.5.mod
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fchecksum%2F@v%2Fv1.11.5.mod
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/checksum/@v/v1.11.5.zip
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fchecksum%2F@v%2Fv1.11.5.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.14.4.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fpresigned-url%2F@v%2Fv1.14.4.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.14.4.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fpresigned-url%2F@v%2Fv1.14.4.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.14.12.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fpresigned-url%2F@v%2Fv1.14.12.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.14.12.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fpresigned-url%2F@v%2Fv1.14.12.zip
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/s3shared/@v/v1.20.4.mod
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Finternal%2Fs3shared%2F@v%2Fv1.20.4.mod
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/internal/s3shared/@v/v1.20.4.zip
@@ -268,26 +272,26 @@ SRC_URI="
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fs3%2F@v%2Fv1.114.0.mod
 	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/s3/@v/v1.114.0.zip
 		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fs3%2F@v%2Fv1.114.0.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.10.1.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsignin%2F@v%2Fv1.10.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.10.1.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsignin%2F@v%2Fv1.10.1.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.38.1.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsso%2F@v%2Fv1.38.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.38.1.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsso%2F@v%2Fv1.38.1.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.43.1.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fssooidc%2F@v%2Fv1.43.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.43.1.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fssooidc%2F@v%2Fv1.43.1.zip
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.51.1.mod
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsts%2F@v%2Fv1.51.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.51.1.zip
-		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsts%2F@v%2Fv1.51.1.zip
-	${GRYPE_GO_PROXY}/github.com/aws/smithy-go/@v/v1.28.1.mod
-		-> grype-go-github.com%2Faws%2Fsmithy-go%2F@v%2Fv1.28.1.mod
-	${GRYPE_GO_PROXY}/github.com/aws/smithy-go/@v/v1.28.1.zip
-		-> grype-go-github.com%2Faws%2Fsmithy-go%2F@v%2Fv1.28.1.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.13.1.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsignin%2F@v%2Fv1.13.1.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.13.1.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsignin%2F@v%2Fv1.13.1.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.39.5.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsso%2F@v%2Fv1.39.5.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.39.5.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsso%2F@v%2Fv1.39.5.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.44.5.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fssooidc%2F@v%2Fv1.44.5.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.44.5.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fssooidc%2F@v%2Fv1.44.5.zip
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.52.0.mod
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsts%2F@v%2Fv1.52.0.mod
+	${GRYPE_GO_PROXY}/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.52.0.zip
+		-> grype-go-github.com%2Faws%2Faws-sdk-go-v2%2Fservice%2Fsts%2F@v%2Fv1.52.0.zip
+	${GRYPE_GO_PROXY}/github.com/aws/smithy-go/@v/v1.28.9.mod
+		-> grype-go-github.com%2Faws%2Fsmithy-go%2F@v%2Fv1.28.9.mod
+	${GRYPE_GO_PROXY}/github.com/aws/smithy-go/@v/v1.28.9.zip
+		-> grype-go-github.com%2Faws%2Fsmithy-go%2F@v%2Fv1.28.9.zip
 	${GRYPE_GO_PROXY}/github.com/aymanbagabas/go-osc52/v2/@v/v2.0.1.mod
 		-> grype-go-github.com%2Faymanbagabas%2Fgo-osc52%2Fv2%2F@v%2Fv2.0.1.mod
 	${GRYPE_GO_PROXY}/github.com/aymanbagabas/go-osc52/v2/@v/v2.0.1.zip
@@ -304,18 +308,14 @@ SRC_URI="
 		-> grype-go-github.com%2Fbitnami%2Fgo-version%2F@v%2Fv0.0.0-20250505154626-452e8c5ee607.mod
 	${GRYPE_GO_PROXY}/github.com/bitnami/go-version/@v/v0.0.0-20250505154626-452e8c5ee607.zip
 		-> grype-go-github.com%2Fbitnami%2Fgo-version%2F@v%2Fv0.0.0-20250505154626-452e8c5ee607.zip
-	${GRYPE_GO_PROXY}/github.com/blakesmith/ar/@v/v0.0.0-20190502131153-809d4375e1fb.mod
-		-> grype-go-github.com%2Fblakesmith%2Far%2F@v%2Fv0.0.0-20190502131153-809d4375e1fb.mod
-	${GRYPE_GO_PROXY}/github.com/blakesmith/ar/@v/v0.0.0-20190502131153-809d4375e1fb.zip
-		-> grype-go-github.com%2Fblakesmith%2Far%2F@v%2Fv0.0.0-20190502131153-809d4375e1fb.zip
 	${GRYPE_GO_PROXY}/github.com/bmatcuk/doublestar/v2/@v/v2.0.4.mod
 		-> grype-go-github.com%2Fbmatcuk%2Fdoublestar%2Fv2%2F@v%2Fv2.0.4.mod
 	${GRYPE_GO_PROXY}/github.com/bmatcuk/doublestar/v2/@v/v2.0.4.zip
 		-> grype-go-github.com%2Fbmatcuk%2Fdoublestar%2Fv2%2F@v%2Fv2.0.4.zip
-	${GRYPE_GO_PROXY}/github.com/bmatcuk/doublestar/v4/@v/v4.10.4.mod
-		-> grype-go-github.com%2Fbmatcuk%2Fdoublestar%2Fv4%2F@v%2Fv4.10.4.mod
-	${GRYPE_GO_PROXY}/github.com/bmatcuk/doublestar/v4/@v/v4.10.4.zip
-		-> grype-go-github.com%2Fbmatcuk%2Fdoublestar%2Fv4%2F@v%2Fv4.10.4.zip
+	${GRYPE_GO_PROXY}/github.com/bmatcuk/doublestar/v4/@v/v4.10.7.mod
+		-> grype-go-github.com%2Fbmatcuk%2Fdoublestar%2Fv4%2F@v%2Fv4.10.7.mod
+	${GRYPE_GO_PROXY}/github.com/bmatcuk/doublestar/v4/@v/v4.10.7.zip
+		-> grype-go-github.com%2Fbmatcuk%2Fdoublestar%2Fv4%2F@v%2Fv4.10.7.zip
 	${GRYPE_GO_PROXY}/github.com/bodgit/plumbing/@v/v1.3.0.mod
 		-> grype-go-github.com%2Fbodgit%2Fplumbing%2F@v%2Fv1.3.0.mod
 	${GRYPE_GO_PROXY}/github.com/bodgit/plumbing/@v/v1.3.0.zip
@@ -336,14 +336,14 @@ SRC_URI="
 		-> grype-go-github.com%2Fcespare%2Fxxhash%2Fv2%2F@v%2Fv2.3.0.mod
 	${GRYPE_GO_PROXY}/github.com/cespare/xxhash/v2/@v/v2.3.0.zip
 		-> grype-go-github.com%2Fcespare%2Fxxhash%2Fv2%2F@v%2Fv2.3.0.zip
-	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbles/@v/v1.0.0.mod
-		-> grype-go-github.com%2Fcharmbracelet%2Fbubbles%2F@v%2Fv1.0.0.mod
-	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbles/@v/v1.0.0.zip
-		-> grype-go-github.com%2Fcharmbracelet%2Fbubbles%2F@v%2Fv1.0.0.zip
-	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbletea/@v/v1.3.10.mod
-		-> grype-go-github.com%2Fcharmbracelet%2Fbubbletea%2F@v%2Fv1.3.10.mod
-	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbletea/@v/v1.3.10.zip
-		-> grype-go-github.com%2Fcharmbracelet%2Fbubbletea%2F@v%2Fv1.3.10.zip
+	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbles/@v/v1.0.1.mod
+		-> grype-go-github.com%2Fcharmbracelet%2Fbubbles%2F@v%2Fv1.0.1.mod
+	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbles/@v/v1.0.1.zip
+		-> grype-go-github.com%2Fcharmbracelet%2Fbubbles%2F@v%2Fv1.0.1.zip
+	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbletea/@v/v1.3.11.mod
+		-> grype-go-github.com%2Fcharmbracelet%2Fbubbletea%2F@v%2Fv1.3.11.mod
+	${GRYPE_GO_PROXY}/github.com/charmbracelet/bubbletea/@v/v1.3.11.zip
+		-> grype-go-github.com%2Fcharmbracelet%2Fbubbletea%2F@v%2Fv1.3.11.zip
 	${GRYPE_GO_PROXY}/github.com/charmbracelet/colorprofile/@v/v0.4.3.mod
 		-> grype-go-github.com%2Fcharmbracelet%2Fcolorprofile%2F@v%2Fv0.4.3.mod
 	${GRYPE_GO_PROXY}/github.com/charmbracelet/colorprofile/@v/v0.4.3.zip
@@ -352,10 +352,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fcharmbracelet%2Fharmonica%2F@v%2Fv0.2.0.mod
 	${GRYPE_GO_PROXY}/github.com/charmbracelet/harmonica/@v/v0.2.0.zip
 		-> grype-go-github.com%2Fcharmbracelet%2Fharmonica%2F@v%2Fv0.2.0.zip
-	${GRYPE_GO_PROXY}/github.com/charmbracelet/lipgloss/@v/v1.1.0.mod
-		-> grype-go-github.com%2Fcharmbracelet%2Flipgloss%2F@v%2Fv1.1.0.mod
-	${GRYPE_GO_PROXY}/github.com/charmbracelet/lipgloss/@v/v1.1.0.zip
-		-> grype-go-github.com%2Fcharmbracelet%2Flipgloss%2F@v%2Fv1.1.0.zip
+	${GRYPE_GO_PROXY}/github.com/charmbracelet/lipgloss/@v/v1.1.1.mod
+		-> grype-go-github.com%2Fcharmbracelet%2Flipgloss%2F@v%2Fv1.1.1.mod
+	${GRYPE_GO_PROXY}/github.com/charmbracelet/lipgloss/@v/v1.1.1.zip
+		-> grype-go-github.com%2Fcharmbracelet%2Flipgloss%2F@v%2Fv1.1.1.zip
 	${GRYPE_GO_PROXY}/github.com/charmbracelet/x/ansi/@v/v0.11.6.mod
 		-> grype-go-github.com%2Fcharmbracelet%2Fx%2Fansi%2F@v%2Fv0.11.6.mod
 	${GRYPE_GO_PROXY}/github.com/charmbracelet/x/ansi/@v/v0.11.6.zip
@@ -392,10 +392,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fcontainerd%2Fcontainerd%2Fapi%2F@v%2Fv1.12.0.mod
 	${GRYPE_GO_PROXY}/github.com/containerd/containerd/api/@v/v1.12.0.zip
 		-> grype-go-github.com%2Fcontainerd%2Fcontainerd%2Fapi%2F@v%2Fv1.12.0.zip
-	${GRYPE_GO_PROXY}/github.com/containerd/containerd/v2/@v/v2.4.2.mod
-		-> grype-go-github.com%2Fcontainerd%2Fcontainerd%2Fv2%2F@v%2Fv2.4.2.mod
-	${GRYPE_GO_PROXY}/github.com/containerd/containerd/v2/@v/v2.4.2.zip
-		-> grype-go-github.com%2Fcontainerd%2Fcontainerd%2Fv2%2F@v%2Fv2.4.2.zip
+	${GRYPE_GO_PROXY}/github.com/containerd/containerd/v2/@v/v2.4.3.mod
+		-> grype-go-github.com%2Fcontainerd%2Fcontainerd%2Fv2%2F@v%2Fv2.4.3.mod
+	${GRYPE_GO_PROXY}/github.com/containerd/containerd/v2/@v/v2.4.3.zip
+		-> grype-go-github.com%2Fcontainerd%2Fcontainerd%2Fv2%2F@v%2Fv2.4.3.zip
 	${GRYPE_GO_PROXY}/github.com/containerd/continuity/@v/v0.5.0.mod
 		-> grype-go-github.com%2Fcontainerd%2Fcontinuity%2F@v%2Fv0.5.0.mod
 	${GRYPE_GO_PROXY}/github.com/containerd/continuity/@v/v0.5.0.zip
@@ -472,14 +472,14 @@ SRC_URI="
 		-> grype-go-github.com%2Fdistribution%2Freference%2F@v%2Fv0.6.0.mod
 	${GRYPE_GO_PROXY}/github.com/distribution/reference/@v/v0.6.0.zip
 		-> grype-go-github.com%2Fdistribution%2Freference%2F@v%2Fv0.6.0.zip
-	${GRYPE_GO_PROXY}/github.com/docker/cli/@v/v29.9.3+incompatible.mod
-		-> grype-go-github.com%2Fdocker%2Fcli%2F@v%2Fv29.9.3+incompatible.mod
-	${GRYPE_GO_PROXY}/github.com/docker/cli/@v/v29.9.3+incompatible.zip
-		-> grype-go-github.com%2Fdocker%2Fcli%2F@v%2Fv29.9.3+incompatible.zip
-	${GRYPE_GO_PROXY}/github.com/docker/docker-credential-helpers/@v/v0.9.10.mod
-		-> grype-go-github.com%2Fdocker%2Fdocker-credential-helpers%2F@v%2Fv0.9.10.mod
-	${GRYPE_GO_PROXY}/github.com/docker/docker-credential-helpers/@v/v0.9.10.zip
-		-> grype-go-github.com%2Fdocker%2Fdocker-credential-helpers%2F@v%2Fv0.9.10.zip
+	${GRYPE_GO_PROXY}/github.com/docker/cli/@v/v29.10.1+incompatible.mod
+		-> grype-go-github.com%2Fdocker%2Fcli%2F@v%2Fv29.10.1+incompatible.mod
+	${GRYPE_GO_PROXY}/github.com/docker/cli/@v/v29.10.1+incompatible.zip
+		-> grype-go-github.com%2Fdocker%2Fcli%2F@v%2Fv29.10.1+incompatible.zip
+	${GRYPE_GO_PROXY}/github.com/docker/docker-credential-helpers/@v/v0.9.13.mod
+		-> grype-go-github.com%2Fdocker%2Fdocker-credential-helpers%2F@v%2Fv0.9.13.mod
+	${GRYPE_GO_PROXY}/github.com/docker/docker-credential-helpers/@v/v0.9.13.zip
+		-> grype-go-github.com%2Fdocker%2Fdocker-credential-helpers%2F@v%2Fv0.9.13.zip
 	${GRYPE_GO_PROXY}/github.com/docker/go-connections/@v/v0.8.2.mod
 		-> grype-go-github.com%2Fdocker%2Fgo-connections%2F@v%2Fv0.8.2.mod
 	${GRYPE_GO_PROXY}/github.com/docker/go-connections/@v/v0.8.2.zip
@@ -504,10 +504,10 @@ SRC_URI="
 		-> grype-go-github.com%2Femirpasic%2Fgods%2F@v%2Fv1.18.1.mod
 	${GRYPE_GO_PROXY}/github.com/emirpasic/gods/@v/v1.18.1.zip
 		-> grype-go-github.com%2Femirpasic%2Fgods%2F@v%2Fv1.18.1.zip
-	${GRYPE_GO_PROXY}/github.com/envoyproxy/go-control-plane/envoy/@v/v1.37.0.mod
-		-> grype-go-github.com%2Fenvoyproxy%2Fgo-control-plane%2Fenvoy%2F@v%2Fv1.37.0.mod
-	${GRYPE_GO_PROXY}/github.com/envoyproxy/go-control-plane/envoy/@v/v1.37.0.zip
-		-> grype-go-github.com%2Fenvoyproxy%2Fgo-control-plane%2Fenvoy%2F@v%2Fv1.37.0.zip
+	${GRYPE_GO_PROXY}/github.com/envoyproxy/go-control-plane/envoy/@v/v1.39.1-0.20260819172001-e6e3fd93e4be.mod
+		-> grype-go-github.com%2Fenvoyproxy%2Fgo-control-plane%2Fenvoy%2F@v%2Fv1.39.1-0.20260819172001-e6e3fd93e4be.mod
+	${GRYPE_GO_PROXY}/github.com/envoyproxy/go-control-plane/envoy/@v/v1.39.1-0.20260819172001-e6e3fd93e4be.zip
+		-> grype-go-github.com%2Fenvoyproxy%2Fgo-control-plane%2Fenvoy%2F@v%2Fv1.39.1-0.20260819172001-e6e3fd93e4be.zip
 	${GRYPE_GO_PROXY}/github.com/envoyproxy/protoc-gen-validate/@v/v1.3.3.mod
 		-> grype-go-github.com%2Fenvoyproxy%2Fprotoc-gen-validate%2F@v%2Fv1.3.3.mod
 	${GRYPE_GO_PROXY}/github.com/envoyproxy/protoc-gen-validate/@v/v1.3.3.zip
@@ -548,10 +548,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fgkampitakis%2Fciinfo%2F@v%2Fv0.3.4.mod
 	${GRYPE_GO_PROXY}/github.com/gkampitakis/ciinfo/@v/v0.3.4.zip
 		-> grype-go-github.com%2Fgkampitakis%2Fciinfo%2F@v%2Fv0.3.4.zip
-	${GRYPE_GO_PROXY}/github.com/gkampitakis/go-snaps/@v/v0.5.25.mod
-		-> grype-go-github.com%2Fgkampitakis%2Fgo-snaps%2F@v%2Fv0.5.25.mod
-	${GRYPE_GO_PROXY}/github.com/gkampitakis/go-snaps/@v/v0.5.25.zip
-		-> grype-go-github.com%2Fgkampitakis%2Fgo-snaps%2F@v%2Fv0.5.25.zip
+	${GRYPE_GO_PROXY}/github.com/gkampitakis/go-snaps/@v/v0.5.26.mod
+		-> grype-go-github.com%2Fgkampitakis%2Fgo-snaps%2F@v%2Fv0.5.26.mod
+	${GRYPE_GO_PROXY}/github.com/gkampitakis/go-snaps/@v/v0.5.26.zip
+		-> grype-go-github.com%2Fgkampitakis%2Fgo-snaps%2F@v%2Fv0.5.26.zip
 	${GRYPE_GO_PROXY}/github.com/glebarez/go-sqlite/@v/v1.23.0.mod
 		-> grype-go-github.com%2Fglebarez%2Fgo-sqlite%2F@v%2Fv1.23.0.mod
 	${GRYPE_GO_PROXY}/github.com/glebarez/go-sqlite/@v/v1.23.0.zip
@@ -572,10 +572,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fgo-git%2Fgo-git%2Fv5%2F@v%2Fv5.19.3.mod
 	${GRYPE_GO_PROXY}/github.com/go-git/go-git/v5/@v/v5.19.3.zip
 		-> grype-go-github.com%2Fgo-git%2Fgo-git%2Fv5%2F@v%2Fv5.19.3.zip
-	${GRYPE_GO_PROXY}/github.com/go-jose/go-jose/v4/@v/v4.1.6.mod
-		-> grype-go-github.com%2Fgo-jose%2Fgo-jose%2Fv4%2F@v%2Fv4.1.6.mod
-	${GRYPE_GO_PROXY}/github.com/go-jose/go-jose/v4/@v/v4.1.6.zip
-		-> grype-go-github.com%2Fgo-jose%2Fgo-jose%2Fv4%2F@v%2Fv4.1.6.zip
+	${GRYPE_GO_PROXY}/github.com/go-jose/go-jose/v4/@v/v4.1.7.mod
+		-> grype-go-github.com%2Fgo-jose%2Fgo-jose%2Fv4%2F@v%2Fv4.1.7.mod
+	${GRYPE_GO_PROXY}/github.com/go-jose/go-jose/v4/@v/v4.1.7.zip
+		-> grype-go-github.com%2Fgo-jose%2Fgo-jose%2Fv4%2F@v%2Fv4.1.7.zip
 	${GRYPE_GO_PROXY}/github.com/go-logr/logr/@v/v1.4.4.mod
 		-> grype-go-github.com%2Fgo-logr%2Flogr%2F@v%2Fv1.4.4.mod
 	${GRYPE_GO_PROXY}/github.com/go-logr/logr/@v/v1.4.4.zip
@@ -656,10 +656,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fgookit%2Fcolor%2F@v%2Fv1.6.3.mod
 	${GRYPE_GO_PROXY}/github.com/gookit/color/@v/v1.6.3.zip
 		-> grype-go-github.com%2Fgookit%2Fcolor%2F@v%2Fv1.6.3.zip
-	${GRYPE_GO_PROXY}/github.com/gpustack/gguf-parser-go/@v/v0.28.1.mod
-		-> grype-go-github.com%2Fgpustack%2Fgguf-parser-go%2F@v%2Fv0.28.1.mod
-	${GRYPE_GO_PROXY}/github.com/gpustack/gguf-parser-go/@v/v0.28.1.zip
-		-> grype-go-github.com%2Fgpustack%2Fgguf-parser-go%2F@v%2Fv0.28.1.zip
+	${GRYPE_GO_PROXY}/github.com/gpustack/gguf-parser-go/@v/v0.28.4.mod
+		-> grype-go-github.com%2Fgpustack%2Fgguf-parser-go%2F@v%2Fv0.28.4.mod
+	${GRYPE_GO_PROXY}/github.com/gpustack/gguf-parser-go/@v/v0.28.4.zip
+		-> grype-go-github.com%2Fgpustack%2Fgguf-parser-go%2F@v%2Fv0.28.4.zip
 	${GRYPE_GO_PROXY}/github.com/hako/durafmt/@v/v0.0.0-20210608085754-5c1018a4e16b.mod
 		-> grype-go-github.com%2Fhako%2Fdurafmt%2F@v%2Fv0.0.0-20210608085754-5c1018a4e16b.mod
 	${GRYPE_GO_PROXY}/github.com/hako/durafmt/@v/v0.0.0-20210608085754-5c1018a4e16b.zip
@@ -748,10 +748,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fkevinburke%2Fssh_config%2F@v%2Fv1.2.0.mod
 	${GRYPE_GO_PROXY}/github.com/kevinburke/ssh_config/@v/v1.2.0.zip
 		-> grype-go-github.com%2Fkevinburke%2Fssh_config%2F@v%2Fv1.2.0.zip
-	${GRYPE_GO_PROXY}/github.com/klauspost/compress/@v/v1.20.3.mod
-		-> grype-go-github.com%2Fklauspost%2Fcompress%2F@v%2Fv1.20.3.mod
-	${GRYPE_GO_PROXY}/github.com/klauspost/compress/@v/v1.20.3.zip
-		-> grype-go-github.com%2Fklauspost%2Fcompress%2F@v%2Fv1.20.3.zip
+	${GRYPE_GO_PROXY}/github.com/klauspost/compress/@v/v1.20.5.mod
+		-> grype-go-github.com%2Fklauspost%2Fcompress%2F@v%2Fv1.20.5.mod
+	${GRYPE_GO_PROXY}/github.com/klauspost/compress/@v/v1.20.5.zip
+		-> grype-go-github.com%2Fklauspost%2Fcompress%2F@v%2Fv1.20.5.zip
 	${GRYPE_GO_PROXY}/github.com/klauspost/pgzip/@v/v1.2.7.mod
 		-> grype-go-github.com%2Fklauspost%2Fpgzip%2F@v%2Fv1.2.7.mod
 	${GRYPE_GO_PROXY}/github.com/klauspost/pgzip/@v/v1.2.7.zip
@@ -852,14 +852,14 @@ SRC_URI="
 		-> grype-go-github.com%2Fmoby%2Flocker%2F@v%2Fv1.0.1.mod
 	${GRYPE_GO_PROXY}/github.com/moby/locker/@v/v1.0.1.zip
 		-> grype-go-github.com%2Fmoby%2Flocker%2F@v%2Fv1.0.1.zip
-	${GRYPE_GO_PROXY}/github.com/moby/moby/api/@v/v1.56.1.mod
-		-> grype-go-github.com%2Fmoby%2Fmoby%2Fapi%2F@v%2Fv1.56.1.mod
-	${GRYPE_GO_PROXY}/github.com/moby/moby/api/@v/v1.56.1.zip
-		-> grype-go-github.com%2Fmoby%2Fmoby%2Fapi%2F@v%2Fv1.56.1.zip
-	${GRYPE_GO_PROXY}/github.com/moby/moby/client/@v/v0.6.2.mod
-		-> grype-go-github.com%2Fmoby%2Fmoby%2Fclient%2F@v%2Fv0.6.2.mod
-	${GRYPE_GO_PROXY}/github.com/moby/moby/client/@v/v0.6.2.zip
-		-> grype-go-github.com%2Fmoby%2Fmoby%2Fclient%2F@v%2Fv0.6.2.zip
+	${GRYPE_GO_PROXY}/github.com/moby/moby/api/@v/v1.57.0.mod
+		-> grype-go-github.com%2Fmoby%2Fmoby%2Fapi%2F@v%2Fv1.57.0.mod
+	${GRYPE_GO_PROXY}/github.com/moby/moby/api/@v/v1.57.0.zip
+		-> grype-go-github.com%2Fmoby%2Fmoby%2Fapi%2F@v%2Fv1.57.0.zip
+	${GRYPE_GO_PROXY}/github.com/moby/moby/client/@v/v0.6.3.mod
+		-> grype-go-github.com%2Fmoby%2Fmoby%2Fclient%2F@v%2Fv0.6.3.mod
+	${GRYPE_GO_PROXY}/github.com/moby/moby/client/@v/v0.6.3.zip
+		-> grype-go-github.com%2Fmoby%2Fmoby%2Fclient%2F@v%2Fv0.6.3.zip
 	${GRYPE_GO_PROXY}/github.com/moby/sys/capability/@v/v0.4.0.mod
 		-> grype-go-github.com%2Fmoby%2Fsys%2Fcapability%2F@v%2Fv0.4.0.mod
 	${GRYPE_GO_PROXY}/github.com/moby/sys/capability/@v/v0.4.0.zip
@@ -872,10 +872,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fmoby%2Fsys%2Fsignal%2F@v%2Fv0.7.1.mod
 	${GRYPE_GO_PROXY}/github.com/moby/sys/signal/@v/v0.7.1.zip
 		-> grype-go-github.com%2Fmoby%2Fsys%2Fsignal%2F@v%2Fv0.7.1.zip
-	${GRYPE_GO_PROXY}/github.com/moby/sys/user/@v/v0.4.1.mod
-		-> grype-go-github.com%2Fmoby%2Fsys%2Fuser%2F@v%2Fv0.4.1.mod
-	${GRYPE_GO_PROXY}/github.com/moby/sys/user/@v/v0.4.1.zip
-		-> grype-go-github.com%2Fmoby%2Fsys%2Fuser%2F@v%2Fv0.4.1.zip
+	${GRYPE_GO_PROXY}/github.com/moby/sys/user/@v/v0.5.1.mod
+		-> grype-go-github.com%2Fmoby%2Fsys%2Fuser%2F@v%2Fv0.5.1.mod
+	${GRYPE_GO_PROXY}/github.com/moby/sys/user/@v/v0.5.1.zip
+		-> grype-go-github.com%2Fmoby%2Fsys%2Fuser%2F@v%2Fv0.5.1.zip
 	${GRYPE_GO_PROXY}/github.com/moby/sys/userns/@v/v0.2.1.mod
 		-> grype-go-github.com%2Fmoby%2Fsys%2Fuserns%2F@v%2Fv0.2.1.mod
 	${GRYPE_GO_PROXY}/github.com/moby/sys/userns/@v/v0.2.1.zip
@@ -1056,10 +1056,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fsecure-systems-lab%2Fgo-securesystemslib%2F@v%2Fv0.11.1.mod
 	${GRYPE_GO_PROXY}/github.com/secure-systems-lab/go-securesystemslib/@v/v0.11.1.zip
 		-> grype-go-github.com%2Fsecure-systems-lab%2Fgo-securesystemslib%2F@v%2Fv0.11.1.zip
-	${GRYPE_GO_PROXY}/github.com/sergi/go-diff/@v/v1.4.0.mod
-		-> grype-go-github.com%2Fsergi%2Fgo-diff%2F@v%2Fv1.4.0.mod
-	${GRYPE_GO_PROXY}/github.com/sergi/go-diff/@v/v1.4.0.zip
-		-> grype-go-github.com%2Fsergi%2Fgo-diff%2F@v%2Fv1.4.0.zip
+	${GRYPE_GO_PROXY}/github.com/sergi/go-diff/@v/v1.4.5.mod
+		-> grype-go-github.com%2Fsergi%2Fgo-diff%2F@v%2Fv1.4.5.mod
+	${GRYPE_GO_PROXY}/github.com/sergi/go-diff/@v/v1.4.5.zip
+		-> grype-go-github.com%2Fsergi%2Fgo-diff%2F@v%2Fv1.4.5.zip
 	${GRYPE_GO_PROXY}/github.com/shopspring/decimal/@v/v1.6.0.mod
 		-> grype-go-github.com%2Fshopspring%2Fdecimal%2F@v%2Fv1.6.0.mod
 	${GRYPE_GO_PROXY}/github.com/shopspring/decimal/@v/v1.6.0.zip
@@ -1108,10 +1108,10 @@ SRC_URI="
 		-> grype-go-github.com%2Fspdx%2Ftools-golang%2F@v%2Fv0.6.0-rc4.mod
 	${GRYPE_GO_PROXY}/github.com/spdx/tools-golang/@v/v0.6.0-rc4.zip
 		-> grype-go-github.com%2Fspdx%2Ftools-golang%2F@v%2Fv0.6.0-rc4.zip
-	${GRYPE_GO_PROXY}/github.com/spf13/afero/@v/v1.15.0.mod
-		-> grype-go-github.com%2Fspf13%2Fafero%2F@v%2Fv1.15.0.mod
-	${GRYPE_GO_PROXY}/github.com/spf13/afero/@v/v1.15.0.zip
-		-> grype-go-github.com%2Fspf13%2Fafero%2F@v%2Fv1.15.0.zip
+	${GRYPE_GO_PROXY}/github.com/spf13/afero/@v/v1.16.1.mod
+		-> grype-go-github.com%2Fspf13%2Fafero%2F@v%2Fv1.16.1.mod
+	${GRYPE_GO_PROXY}/github.com/spf13/afero/@v/v1.16.1.zip
+		-> grype-go-github.com%2Fspf13%2Fafero%2F@v%2Fv1.16.1.zip
 	${GRYPE_GO_PROXY}/github.com/spf13/cast/@v/v1.10.0.mod
 		-> grype-go-github.com%2Fspf13%2Fcast%2F@v%2Fv1.10.0.mod
 	${GRYPE_GO_PROXY}/github.com/spf13/cast/@v/v1.10.0.zip
@@ -1184,10 +1184,10 @@ SRC_URI="
 		-> grype-go-github.com%2Ftidwall%2Fsjson%2F@v%2Fv1.2.5.mod
 	${GRYPE_GO_PROXY}/github.com/tidwall/sjson/@v/v1.2.5.zip
 		-> grype-go-github.com%2Ftidwall%2Fsjson%2F@v%2Fv1.2.5.zip
-	${GRYPE_GO_PROXY}/github.com/ulikunitz/xz/@v/v0.5.17.mod
-		-> grype-go-github.com%2Fulikunitz%2Fxz%2F@v%2Fv0.5.17.mod
-	${GRYPE_GO_PROXY}/github.com/ulikunitz/xz/@v/v0.5.17.zip
-		-> grype-go-github.com%2Fulikunitz%2Fxz%2F@v%2Fv0.5.17.zip
+	${GRYPE_GO_PROXY}/github.com/ulikunitz/xz/@v/v0.5.18.mod
+		-> grype-go-github.com%2Fulikunitz%2Fxz%2F@v%2Fv0.5.18.mod
+	${GRYPE_GO_PROXY}/github.com/ulikunitz/xz/@v/v0.5.18.zip
+		-> grype-go-github.com%2Fulikunitz%2Fxz%2F@v%2Fv0.5.18.zip
 	${GRYPE_GO_PROXY}/github.com/umisama/go-cpe/@v/v0.0.0-20190323060751-cdd6c3c28a23.mod
 		-> grype-go-github.com%2Fumisama%2Fgo-cpe%2F@v%2Fv0.0.0-20190323060751-cdd6c3c28a23.mod
 	${GRYPE_GO_PROXY}/github.com/umisama/go-cpe/@v/v0.0.0-20190323060751-cdd6c3c28a23.zip
@@ -1260,18 +1260,18 @@ SRC_URI="
 		-> grype-go-go.opentelemetry.io%2Fauto%2Fsdk%2F@v%2Fv1.2.1.mod
 	${GRYPE_GO_PROXY}/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip
 		-> grype-go-go.opentelemetry.io%2Fauto%2Fsdk%2F@v%2Fv1.2.1.zip
-	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/detectors/gcp/@v/v1.44.0.mod
-		-> grype-go-go.opentelemetry.io%2Fcontrib%2Fdetectors%2Fgcp%2F@v%2Fv1.44.0.mod
-	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/detectors/gcp/@v/v1.44.0.zip
-		-> grype-go-go.opentelemetry.io%2Fcontrib%2Fdetectors%2Fgcp%2F@v%2Fv1.44.0.zip
-	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.71.0.mod
-		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fgoogle.golang.org%2Fgrpc%2Fotelgrpc%2F@v%2Fv0.71.0.mod
-	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.71.0.zip
-		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fgoogle.golang.org%2Fgrpc%2Fotelgrpc%2F@v%2Fv0.71.0.zip
-	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.71.0.mod
-		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fnet%2Fhttp%2Fotelhttp%2F@v%2Fv0.71.0.mod
-	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.71.0.zip
-		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fnet%2Fhttp%2Fotelhttp%2F@v%2Fv0.71.0.zip
+	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/detectors/gcp/@v/v1.45.0.mod
+		-> grype-go-go.opentelemetry.io%2Fcontrib%2Fdetectors%2Fgcp%2F@v%2Fv1.45.0.mod
+	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/detectors/gcp/@v/v1.45.0.zip
+		-> grype-go-go.opentelemetry.io%2Fcontrib%2Fdetectors%2Fgcp%2F@v%2Fv1.45.0.zip
+	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.72.0.mod
+		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fgoogle.golang.org%2Fgrpc%2Fotelgrpc%2F@v%2Fv0.72.0.mod
+	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.72.0.zip
+		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fgoogle.golang.org%2Fgrpc%2Fotelgrpc%2F@v%2Fv0.72.0.zip
+	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.72.0.mod
+		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fnet%2Fhttp%2Fotelhttp%2F@v%2Fv0.72.0.mod
+	${GRYPE_GO_PROXY}/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.72.0.zip
+		-> grype-go-go.opentelemetry.io%2Fcontrib%2Finstrumentation%2Fnet%2Fhttp%2Fotelhttp%2F@v%2Fv0.72.0.zip
 	${GRYPE_GO_PROXY}/go.opentelemetry.io/otel/@v/v1.47.0.mod
 		-> grype-go-go.opentelemetry.io%2Fotel%2F@v%2Fv1.47.0.mod
 	${GRYPE_GO_PROXY}/go.opentelemetry.io/otel/@v/v1.47.0.zip
@@ -1296,14 +1296,14 @@ SRC_URI="
 		-> grype-go-go.opentelemetry.io%2Fotel%2Ftrace%2F@v%2Fv1.47.0.mod
 	${GRYPE_GO_PROXY}/go.opentelemetry.io/otel/trace/@v/v1.47.0.zip
 		-> grype-go-go.opentelemetry.io%2Fotel%2Ftrace%2F@v%2Fv1.47.0.zip
-	${GRYPE_GO_PROXY}/go.podman.io/image/v5/@v/v5.42.0.mod
-		-> grype-go-go.podman.io%2Fimage%2Fv5%2F@v%2Fv5.42.0.mod
-	${GRYPE_GO_PROXY}/go.podman.io/image/v5/@v/v5.42.0.zip
-		-> grype-go-go.podman.io%2Fimage%2Fv5%2F@v%2Fv5.42.0.zip
-	${GRYPE_GO_PROXY}/go.podman.io/storage/@v/v1.65.0.mod
-		-> grype-go-go.podman.io%2Fstorage%2F@v%2Fv1.65.0.mod
-	${GRYPE_GO_PROXY}/go.podman.io/storage/@v/v1.65.0.zip
-		-> grype-go-go.podman.io%2Fstorage%2F@v%2Fv1.65.0.zip
+	${GRYPE_GO_PROXY}/go.podman.io/image/v5/@v/v5.42.1.mod
+		-> grype-go-go.podman.io%2Fimage%2Fv5%2F@v%2Fv5.42.1.mod
+	${GRYPE_GO_PROXY}/go.podman.io/image/v5/@v/v5.42.1.zip
+		-> grype-go-go.podman.io%2Fimage%2Fv5%2F@v%2Fv5.42.1.zip
+	${GRYPE_GO_PROXY}/go.podman.io/storage/@v/v1.65.1.mod
+		-> grype-go-go.podman.io%2Fstorage%2F@v%2Fv1.65.1.mod
+	${GRYPE_GO_PROXY}/go.podman.io/storage/@v/v1.65.1.zip
+		-> grype-go-go.podman.io%2Fstorage%2F@v%2Fv1.65.1.zip
 	${GRYPE_GO_PROXY}/go.yaml.in/yaml/v3/@v/v3.0.6.mod
 		-> grype-go-go.yaml.in%2Fyaml%2Fv3%2F@v%2Fv3.0.6.mod
 	${GRYPE_GO_PROXY}/go.yaml.in/yaml/v3/@v/v3.0.6.zip
@@ -1312,50 +1312,50 @@ SRC_URI="
 		-> grype-go-go4.org%2F@v%2Fv0.0.0-20230225012048-214862532bf5.mod
 	${GRYPE_GO_PROXY}/go4.org/@v/v0.0.0-20230225012048-214862532bf5.zip
 		-> grype-go-go4.org%2F@v%2Fv0.0.0-20230225012048-214862532bf5.zip
-	${GRYPE_GO_PROXY}/golang.org/x/crypto/@v/v0.58.0.mod
-		-> grype-go-golang.org%2Fx%2Fcrypto%2F@v%2Fv0.58.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/crypto/@v/v0.58.0.zip
-		-> grype-go-golang.org%2Fx%2Fcrypto%2F@v%2Fv0.58.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/crypto/@v/v0.59.0.mod
+		-> grype-go-golang.org%2Fx%2Fcrypto%2F@v%2Fv0.59.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/crypto/@v/v0.59.0.zip
+		-> grype-go-golang.org%2Fx%2Fcrypto%2F@v%2Fv0.59.0.zip
 	${GRYPE_GO_PROXY}/golang.org/x/exp/@v/v0.0.0-20260410095643-746e56fc9e2f.mod
 		-> grype-go-golang.org%2Fx%2Fexp%2F@v%2Fv0.0.0-20260410095643-746e56fc9e2f.mod
 	${GRYPE_GO_PROXY}/golang.org/x/exp/@v/v0.0.0-20260410095643-746e56fc9e2f.zip
 		-> grype-go-golang.org%2Fx%2Fexp%2F@v%2Fv0.0.0-20260410095643-746e56fc9e2f.zip
-	${GRYPE_GO_PROXY}/golang.org/x/mod/@v/v0.42.0.mod
-		-> grype-go-golang.org%2Fx%2Fmod%2F@v%2Fv0.42.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/mod/@v/v0.42.0.zip
-		-> grype-go-golang.org%2Fx%2Fmod%2F@v%2Fv0.42.0.zip
-	${GRYPE_GO_PROXY}/golang.org/x/net/@v/v0.62.0.mod
-		-> grype-go-golang.org%2Fx%2Fnet%2F@v%2Fv0.62.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/net/@v/v0.62.0.zip
-		-> grype-go-golang.org%2Fx%2Fnet%2F@v%2Fv0.62.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/mod/@v/v0.43.0.mod
+		-> grype-go-golang.org%2Fx%2Fmod%2F@v%2Fv0.43.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/mod/@v/v0.43.0.zip
+		-> grype-go-golang.org%2Fx%2Fmod%2F@v%2Fv0.43.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/net/@v/v0.63.0.mod
+		-> grype-go-golang.org%2Fx%2Fnet%2F@v%2Fv0.63.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/net/@v/v0.63.0.zip
+		-> grype-go-golang.org%2Fx%2Fnet%2F@v%2Fv0.63.0.zip
 	${GRYPE_GO_PROXY}/golang.org/x/oauth2/@v/v0.37.0.mod
 		-> grype-go-golang.org%2Fx%2Foauth2%2F@v%2Fv0.37.0.mod
 	${GRYPE_GO_PROXY}/golang.org/x/oauth2/@v/v0.37.0.zip
 		-> grype-go-golang.org%2Fx%2Foauth2%2F@v%2Fv0.37.0.zip
-	${GRYPE_GO_PROXY}/golang.org/x/sync/@v/v0.24.0.mod
-		-> grype-go-golang.org%2Fx%2Fsync%2F@v%2Fv0.24.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/sync/@v/v0.24.0.zip
-		-> grype-go-golang.org%2Fx%2Fsync%2F@v%2Fv0.24.0.zip
-	${GRYPE_GO_PROXY}/golang.org/x/sys/@v/v0.49.0.mod
-		-> grype-go-golang.org%2Fx%2Fsys%2F@v%2Fv0.49.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/sys/@v/v0.49.0.zip
-		-> grype-go-golang.org%2Fx%2Fsys%2F@v%2Fv0.49.0.zip
-	${GRYPE_GO_PROXY}/golang.org/x/term/@v/v0.47.0.mod
-		-> grype-go-golang.org%2Fx%2Fterm%2F@v%2Fv0.47.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/term/@v/v0.47.0.zip
-		-> grype-go-golang.org%2Fx%2Fterm%2F@v%2Fv0.47.0.zip
-	${GRYPE_GO_PROXY}/golang.org/x/text/@v/v0.43.0.mod
-		-> grype-go-golang.org%2Fx%2Ftext%2F@v%2Fv0.43.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/text/@v/v0.43.0.zip
-		-> grype-go-golang.org%2Fx%2Ftext%2F@v%2Fv0.43.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/sync/@v/v0.25.0.mod
+		-> grype-go-golang.org%2Fx%2Fsync%2F@v%2Fv0.25.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/sync/@v/v0.25.0.zip
+		-> grype-go-golang.org%2Fx%2Fsync%2F@v%2Fv0.25.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/sys/@v/v0.50.0.mod
+		-> grype-go-golang.org%2Fx%2Fsys%2F@v%2Fv0.50.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/sys/@v/v0.50.0.zip
+		-> grype-go-golang.org%2Fx%2Fsys%2F@v%2Fv0.50.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/term/@v/v0.48.0.mod
+		-> grype-go-golang.org%2Fx%2Fterm%2F@v%2Fv0.48.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/term/@v/v0.48.0.zip
+		-> grype-go-golang.org%2Fx%2Fterm%2F@v%2Fv0.48.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/text/@v/v0.44.0.mod
+		-> grype-go-golang.org%2Fx%2Ftext%2F@v%2Fv0.44.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/text/@v/v0.44.0.zip
+		-> grype-go-golang.org%2Fx%2Ftext%2F@v%2Fv0.44.0.zip
 	${GRYPE_GO_PROXY}/golang.org/x/time/@v/v0.16.0.mod
 		-> grype-go-golang.org%2Fx%2Ftime%2F@v%2Fv0.16.0.mod
 	${GRYPE_GO_PROXY}/golang.org/x/time/@v/v0.16.0.zip
 		-> grype-go-golang.org%2Fx%2Ftime%2F@v%2Fv0.16.0.zip
-	${GRYPE_GO_PROXY}/golang.org/x/tools/@v/v0.52.0.mod
-		-> grype-go-golang.org%2Fx%2Ftools%2F@v%2Fv0.52.0.mod
-	${GRYPE_GO_PROXY}/golang.org/x/tools/@v/v0.52.0.zip
-		-> grype-go-golang.org%2Fx%2Ftools%2F@v%2Fv0.52.0.zip
+	${GRYPE_GO_PROXY}/golang.org/x/tools/@v/v0.53.0.mod
+		-> grype-go-golang.org%2Fx%2Ftools%2F@v%2Fv0.53.0.mod
+	${GRYPE_GO_PROXY}/golang.org/x/tools/@v/v0.53.0.zip
+		-> grype-go-golang.org%2Fx%2Ftools%2F@v%2Fv0.53.0.zip
 	${GRYPE_GO_PROXY}/golang.org/x/xerrors/@v/v0.0.0-20240903120638-7835f813f4da.mod
 		-> grype-go-golang.org%2Fx%2Fxerrors%2F@v%2Fv0.0.0-20240903120638-7835f813f4da.mod
 	${GRYPE_GO_PROXY}/golang.org/x/xerrors/@v/v0.0.0-20240903120638-7835f813f4da.zip
@@ -1372,18 +1372,18 @@ SRC_URI="
 		-> grype-go-google.golang.org%2Fgenproto%2F@v%2Fv0.0.0-20260715232425-e75dac1f907d.mod
 	${GRYPE_GO_PROXY}/google.golang.org/genproto/@v/v0.0.0-20260715232425-e75dac1f907d.zip
 		-> grype-go-google.golang.org%2Fgenproto%2F@v%2Fv0.0.0-20260715232425-e75dac1f907d.zip
-	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260825221802-da73d73af1c5.mod
-		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Fapi%2F@v%2Fv0.0.0-20260825221802-da73d73af1c5.mod
-	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260825221802-da73d73af1c5.zip
-		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Fapi%2F@v%2Fv0.0.0-20260825221802-da73d73af1c5.zip
-	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260921155816-b14227669459.mod
-		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Frpc%2F@v%2Fv0.0.0-20260921155816-b14227669459.mod
-	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260921155816-b14227669459.zip
-		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Frpc%2F@v%2Fv0.0.0-20260921155816-b14227669459.zip
-	${GRYPE_GO_PROXY}/google.golang.org/grpc/@v/v1.84.0.mod
-		-> grype-go-google.golang.org%2Fgrpc%2F@v%2Fv1.84.0.mod
-	${GRYPE_GO_PROXY}/google.golang.org/grpc/@v/v1.84.0.zip
-		-> grype-go-google.golang.org%2Fgrpc%2F@v%2Fv1.84.0.zip
+	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260928230214-8a89bd6388cc.mod
+		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Fapi%2F@v%2Fv0.0.0-20260928230214-8a89bd6388cc.mod
+	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260928230214-8a89bd6388cc.zip
+		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Fapi%2F@v%2Fv0.0.0-20260928230214-8a89bd6388cc.zip
+	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260928230214-8a89bd6388cc.mod
+		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Frpc%2F@v%2Fv0.0.0-20260928230214-8a89bd6388cc.mod
+	${GRYPE_GO_PROXY}/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260928230214-8a89bd6388cc.zip
+		-> grype-go-google.golang.org%2Fgenproto%2Fgoogleapis%2Frpc%2F@v%2Fv0.0.0-20260928230214-8a89bd6388cc.zip
+	${GRYPE_GO_PROXY}/google.golang.org/grpc/@v/v1.85.0.mod
+		-> grype-go-google.golang.org%2Fgrpc%2F@v%2Fv1.85.0.mod
+	${GRYPE_GO_PROXY}/google.golang.org/grpc/@v/v1.85.0.zip
+		-> grype-go-google.golang.org%2Fgrpc%2F@v%2Fv1.85.0.zip
 	${GRYPE_GO_PROXY}/google.golang.org/protobuf/@v/v1.36.12.mod
 		-> grype-go-google.golang.org%2Fprotobuf%2F@v%2Fv1.36.12.mod
 	${GRYPE_GO_PROXY}/google.golang.org/protobuf/@v/v1.36.12.zip
@@ -1404,10 +1404,10 @@ SRC_URI="
 		-> grype-go-howett.net%2Fplist%2F@v%2Fv1.0.1.mod
 	${GRYPE_GO_PROXY}/howett.net/plist/@v/v1.0.1.zip
 		-> grype-go-howett.net%2Fplist%2F@v%2Fv1.0.1.zip
-	${GRYPE_GO_PROXY}/modernc.org/libc/@v/v1.79.0.mod
-		-> grype-go-modernc.org%2Flibc%2F@v%2Fv1.79.0.mod
-	${GRYPE_GO_PROXY}/modernc.org/libc/@v/v1.79.0.zip
-		-> grype-go-modernc.org%2Flibc%2F@v%2Fv1.79.0.zip
+	${GRYPE_GO_PROXY}/modernc.org/libc/@v/v1.80.1.mod
+		-> grype-go-modernc.org%2Flibc%2F@v%2Fv1.80.1.mod
+	${GRYPE_GO_PROXY}/modernc.org/libc/@v/v1.80.1.zip
+		-> grype-go-modernc.org%2Flibc%2F@v%2Fv1.80.1.zip
 	${GRYPE_GO_PROXY}/modernc.org/mathutil/@v/v1.7.1.mod
 		-> grype-go-modernc.org%2Fmathutil%2F@v%2Fv1.7.1.mod
 	${GRYPE_GO_PROXY}/modernc.org/mathutil/@v/v1.7.1.zip
@@ -1416,10 +1416,10 @@ SRC_URI="
 		-> grype-go-modernc.org%2Fmemory%2F@v%2Fv1.12.1.mod
 	${GRYPE_GO_PROXY}/modernc.org/memory/@v/v1.12.1.zip
 		-> grype-go-modernc.org%2Fmemory%2F@v%2Fv1.12.1.zip
-	${GRYPE_GO_PROXY}/modernc.org/sqlite/@v/v1.61.1.mod
-		-> grype-go-modernc.org%2Fsqlite%2F@v%2Fv1.61.1.mod
-	${GRYPE_GO_PROXY}/modernc.org/sqlite/@v/v1.61.1.zip
-		-> grype-go-modernc.org%2Fsqlite%2F@v%2Fv1.61.1.zip
+	${GRYPE_GO_PROXY}/modernc.org/sqlite/@v/v1.64.0.mod
+		-> grype-go-modernc.org%2Fsqlite%2F@v%2Fv1.64.0.mod
+	${GRYPE_GO_PROXY}/modernc.org/sqlite/@v/v1.64.0.zip
+		-> grype-go-modernc.org%2Fsqlite%2F@v%2Fv1.64.0.zip
 "
 S="${WORKDIR}/grype-${GRYPE_COMMIT}"
 
@@ -1466,4 +1466,4 @@ src_install() {
 	dobin "${T}/grype"
 	dodoc README.md
 }
-# Generator-identity: 49517d8bf87595a6c13a31a80404bf51823f2b9306d71be59cb777a02469074f
+# Generator-identity: 9905e86a7694e24b33c63dc28a4621c95b5d74da2b0978f9dda2fe1df4a58f41

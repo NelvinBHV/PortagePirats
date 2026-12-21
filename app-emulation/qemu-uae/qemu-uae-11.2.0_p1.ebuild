@@ -8,8 +8,8 @@ PYTHON_REQ_USE="ensurepip(-)"
 
 inherit ninja-utils python-any-r1 toolchain-funcs
 
-QEMU_VERSION="11.1.4"
-AMIBERRY_RELEASE="11.1.4-amiberry.2"
+QEMU_VERSION="11.2.0"
+AMIBERRY_RELEASE="11.2.0-amiberry.1"
 
 DESCRIPTION="QEMU-based PowerPC plugin for UAE-compatible Amiga emulators"
 HOMEPAGE="https://github.com/BlitterStudio/amiberry-qemu-uae https://www.qemu.org/"

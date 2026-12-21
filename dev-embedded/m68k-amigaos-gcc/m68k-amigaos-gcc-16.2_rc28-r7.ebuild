@@ -11,17 +11,17 @@ HOMEPAGE="https://github.com/AmigaPorts/m68k-amigaos-gcc"
 SRC_URI="
 	${AMIGAPORTS}/m68k-amigaos-gcc/archive/${TOP_COMMIT}.tar.gz -> ${PN}-${PV}-sources-e25e3fa31a7d08693ca1e6b087f60ef77732b86a.tar.gz
 	${AMIGAPORTS}/amiga-netinclude/archive/0d69ed68706c477726ca9c1a18f18779070fb4a8.tar.gz -> ${PN}-${PV}-amiga-netinclude-0d69ed68706c477726ca9c1a18f18779070fb4a8.tar.gz
-	${AMIGAPORTS}/binutils-gdb/archive/f4b54ca46a1f3cd5f348fc85b10578159c8a942b.tar.gz -> ${PN}-${PV}-binutils-f4b54ca46a1f3cd5f348fc85b10578159c8a942b.tar.gz
-	${AMIGAPORTS}/clib2/archive/d4ca790d4eba642bc02762ee460ae7f41cb7bded.tar.gz -> ${PN}-${PV}-clib2-d4ca790d4eba642bc02762ee460ae7f41cb7bded.tar.gz
+	${AMIGAPORTS}/binutils-gdb/archive/0f83cca59cfa3c82f19dfc48ca78c458ba57757d.tar.gz -> ${PN}-${PV}-binutils-0f83cca59cfa3c82f19dfc48ca78c458ba57757d.tar.gz
+	${AMIGAPORTS}/clib2/archive/1629b2fe7410d0a96bd561cd35193980772976cc.tar.gz -> ${PN}-${PV}-clib2-1629b2fe7410d0a96bd561cd35193980772976cc.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
 	${AMIGAPORTS}/flexcat/archive/ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz -> ${PN}-${PV}-flexcat-ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz
-	${AMIGAPORTS}/gcc/archive/0fa8177adfd4842a4f07884f693e034408ded0b5.tar.gz -> ${PN}-${PV}-gcc-0fa8177adfd4842a4f07884f693e034408ded0b5.tar.gz
+	${AMIGAPORTS}/gcc/archive/8205e8e304a61fecc7360625cedd7fc77a51ceb1.tar.gz -> ${PN}-${PV}-gcc-8205e8e304a61fecc7360625cedd7fc77a51ceb1.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
 	${AMIGAPORTS}/libdebug/archive/76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz -> ${PN}-${PV}-libdebug-76c7dbfeaac79516117dc810e3ba9b34d5f54a69.tar.gz
 	${AMIGAPORTS}/libnix/archive/5613d6ae23f3ad355c6a7788b0db4b98662d4d00.tar.gz -> ${PN}-${PV}-libnix-5613d6ae23f3ad355c6a7788b0db4b98662d4d00.tar.gz
-	${AMIGAPORTS}/newlib-cygwin/archive/00afc297d7a846aa4f443df5e2bd70c34b94ddf1.tar.gz -> ${PN}-${PV}-newlib-cygwin-00afc297d7a846aa4f443df5e2bd70c34b94ddf1.tar.gz
+	${AMIGAPORTS}/newlib-cygwin/archive/2fa03968945dfdcfbb2281df4a7b9cd5176c9353.tar.gz -> ${PN}-${PV}-newlib-cygwin-2fa03968945dfdcfbb2281df4a7b9cd5176c9353.tar.gz
 	${AMIGAPORTS}/sfdc/archive/c209da196bfa98c9829effdd90b7d22f896094cf.tar.gz -> ${PN}-${PV}-sfdc-c209da196bfa98c9829effdd90b7d22f896094cf.tar.gz
 	${AMIGAPORTS}/vasm/archive/de93f7dd067001532cff663730133601edb274cb.tar.gz -> ${PN}-${PV}-vasm-de93f7dd067001532cff663730133601edb274cb.tar.gz
 	${AMIGAPORTS}/vbcc/archive/37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz -> ${PN}-${PV}-vbcc-37301d148f6e34526b08855f5665d9dc1df4089e.tar.gz
@@ -75,17 +75,17 @@ BDEPEND="
 
 MODULE_SOURCES=(
 	"amiga-netinclude|amiga-netinclude|0d69ed68706c477726ca9c1a18f18779070fb4a8"
-	"binutils|binutils-gdb|f4b54ca46a1f3cd5f348fc85b10578159c8a942b"
-	"clib2|clib2|d4ca790d4eba642bc02762ee460ae7f41cb7bded"
+	"binutils|binutils-gdb|0f83cca59cfa3c82f19dfc48ca78c458ba57757d"
+	"clib2|clib2|1629b2fe7410d0a96bd561cd35193980772976cc"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
 	"flexcat|flexcat|ef1598d734fe73bc4e1d8be6b273263567b1b33c"
-	"gcc|gcc|0fa8177adfd4842a4f07884f693e034408ded0b5"
+	"gcc|gcc|8205e8e304a61fecc7360625cedd7fc77a51ceb1"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"
 	"libdebug|libdebug|76c7dbfeaac79516117dc810e3ba9b34d5f54a69"
 	"libnix|libnix|5613d6ae23f3ad355c6a7788b0db4b98662d4d00"
-	"newlib-cygwin|newlib-cygwin|00afc297d7a846aa4f443df5e2bd70c34b94ddf1"
+	"newlib-cygwin|newlib-cygwin|2fa03968945dfdcfbb2281df4a7b9cd5176c9353"
 	"sfdc|sfdc|c209da196bfa98c9829effdd90b7d22f896094cf"
 	"vasm|vasm|de93f7dd067001532cff663730133601edb274cb"
 	"vbcc|vbcc|37301d148f6e34526b08855f5665d9dc1df4089e"

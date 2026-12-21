@@ -15,6 +15,7 @@ CRATES="
 	accesskit_windows@0.35.2
 	accesskit_winit@0.34.2
 	adler2@2.0.1
+	aead@0.6.1
 	aes@0.9.4
 	ahash@0.8.12
 	aho-corasick@1.1.5
@@ -52,6 +53,8 @@ CRATES="
 	atspi-proxies@0.13.0
 	atspi@0.29.0
 	autocfg@1.5.1
+	aws-lc-rs@1.20.0
+	aws-lc-sys@0.48.0
 	base16ct@1.0.0
 	base64ct@1.8.3
 	bindgen@0.71.1
@@ -85,6 +88,7 @@ CRATES="
 	calloop@0.14.5
 	cbc@0.2.1
 	cc@1.12.0
+	ccm@0.6.1
 	cexpr@0.6.0
 	cfg-expr@0.20.11
 	cfg-if@1.0.5
@@ -94,6 +98,7 @@ CRATES="
 	cipher@0.5.2
 	clang-sys@1.9.1
 	clipboard-win@5.4.3
+	cmake@0.1.58
 	cmov@0.5.4
 	codespan-reporting@0.13.1
 	color@0.3.3
@@ -121,6 +126,7 @@ CRATES="
 	crypto-common@0.2.2
 	crypto-primes@0.7.2
 	cstr@0.2.12
+	ctr@0.10.1
 	ctutils@0.4.8
 	cursor-icon@1.2.0
 	data-encoding@2.11.1
@@ -134,6 +140,7 @@ CRATES="
 	derive_more@2.1.1
 	digest@0.10.7
 	digest@0.11.3
+	dimpl@0.9.0
 	dirs-sys@0.4.1
 	dirs@5.0.1
 	dispatch2@0.3.1
@@ -144,6 +151,7 @@ CRATES="
 	downcast-rs@1.2.1
 	downcast-rs@2.0.2
 	dpi@0.1.2
+	dunce@1.0.5
 	dwrote@0.11.5
 	dyn-clone@1.0.20
 	dyn-hash@1.0.0
@@ -221,6 +229,8 @@ CRATES="
 	hkdf@0.13.0
 	hmac@0.12.1
 	hmac@0.13.0
+	http@1.6.0
+	httparse@1.10.1
 	hybrid-array@0.4.15
 	image@0.25.10
 	indexmap@2.14.2
@@ -434,6 +444,7 @@ CRATES="
 	scoped-tls@1.0.1
 	scopeguard@1.2.0
 	sctk-adwaita@0.10.1
+	sec1@0.8.1
 	seccompiler@0.5.0
 	security-framework-sys@2.17.0
 	security-framework@3.7.0
@@ -526,6 +537,7 @@ CRATES="
 	tract-transformers@0.23.10
 	transpose@0.2.3
 	tree_magic_mini@3.2.2
+	tungstenite@0.30.0
 	type-map@0.5.1
 	typeid@1.0.3
 	typenum@1.20.1
@@ -536,6 +548,7 @@ CRATES="
 	unicode-segmentation@1.13.3
 	unicode-width@0.2.3
 	unicode-xid@0.2.6
+	untrusted@0.7.1
 	untrusted@0.9.0
 	uuid@1.29.2
 	vcpkg@0.2.15
@@ -669,12 +682,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="34da9452b79edced4d7264dd40395f1668529bb0"
+COMMSCRAFT_COMMIT="0dfcead9945d2dfee27ad1feac388896ba878a6d"
 SRC_URI="
 	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-34da9452b79edced4d7264dd40395f1668529bb0"
+S="${WORKDIR}/CommSCraft-0dfcead9945d2dfee27ad1feac388896ba878a6d"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -742,4 +755,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: 83d19e6059166f425b008c5cbb988b939e885c64906678007c0f6629e338853d
+# Generator-identity: 584c39e306719d3356485f53d459b32bb0e059a8356922ea067226f4e2151739

@@ -9,7 +9,7 @@ DISTUTILS_USE_PEP517="setuptools"
 
 inherit distutils-r1 optfeature
 
-COMMIT="aaeac5096300a215fe73f46fa3578a71964723af"
+COMMIT="f99f1cca7ed9bcdab3c0409c44d395c0884e37d6"
 
 DESCRIPTION="Download image galleries and collections from several image hosting sites"
 HOMEPAGE="https://codeberg.org/mikf/gallery-dl/"

@@ -3,5 +3,5 @@
 <pkgmetadata>
   <maintainer type="person"><email>ingo.bowe@wg-zuhause.de</email><name>Ingo Bowe</name></maintainer>
   <use><flag name="spell">Install a system Hunspell dictionary for spell checking</flag></use>
-  <upstream><remote-id type="github">NelvinBHV/CommSCraft</remote-id></upstream>
+  <upstream><remote-id type="github">CommSCraft-org/CommSCraft-Connect</remote-id></upstream>
 </pkgmetadata>

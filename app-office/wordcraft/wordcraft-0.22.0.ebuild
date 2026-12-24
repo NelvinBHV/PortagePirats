@@ -2,7 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # Generator recipe: 89b9e13e5cdbd8ce7768071f44e51fcf6f48a6b9fb562fcccb824d4809893209
-# Release commit: 261c6192c03d90fe6de6ca2ccd4beae37f865159
+# Release commit: e059dd7ec2d5477a367195d7789ad085a39a8368
 EAPI=8
 
 CRATES="
@@ -28,6 +28,10 @@ CRATES="
 	android-properties@0.2.2
 	android_system_properties@0.1.6
 	annotate-snippets@0.11.5
+	anstream@1.0.0
+	anstyle-parse@1.0.0
+	anstyle-query@1.1.5
+	anstyle-wincon@3.0.11
 	anstyle@1.0.14
 	anyhow@1.0.104
 	arbitrary@1.5.0
@@ -62,6 +66,7 @@ CRATES="
 	bit_field@0.10.4
 	bitflags@1.3.2
 	bitflags@2.13.2
+	blake3@1.8.9
 	block-buffer@0.10.4
 	block-buffer@0.12.1
 	block2@0.5.1
@@ -96,16 +101,24 @@ CRATES="
 	chrono@0.4.45
 	cipher@0.5.2
 	clang-sys@1.9.1
+	clap@4.6.7
+	clap_builder@4.6.7
+	clap_complete@4.6.12
+	clap_derive@4.6.7
+	clap_lex@1.1.2
+	clap_mangen@0.2.33
 	clipboard-win@5.4.3
 	cmov@0.5.4
 	cobs@0.3.0
 	codespan-reporting@0.13.1
 	color@0.3.3
 	color_quant@1.1.0
+	colorchoice@1.0.5
 	colored@2.2.0
 	combine@4.6.8
 	concurrent-queue@2.5.0
 	const-oid@0.10.2
+	constant_time_eq@0.6.2
 	cookie-factory@0.3.3
 	core-foundation-sys@0.8.7
 	core-foundation@0.10.1
@@ -275,6 +288,7 @@ CRATES="
 	ipnet@2.12.2
 	is-docker@0.2.0
 	is-wsl@0.4.0
+	is_terminal_polyfill@1.70.2
 	itertools@0.13.0
 	itertools@0.15.0
 	itoa@1.0.18
@@ -331,7 +345,7 @@ CRATES="
 	ndk-context@0.1.1
 	ndk-sys@0.6.0+11769913
 	ndk@0.9.0
-	nix@0.31.3
+	nix@0.32.0
 	nohash-hasher@0.2.0
 	nom@7.1.3
 	nom@8.0.0
@@ -383,6 +397,7 @@ CRATES="
 	objc2@0.5.3
 	objc2@0.6.5
 	once_cell@1.21.4
+	once_cell_polyfill@1.70.2
 	open@5.4.5
 	openssl-probe@0.2.1
 	option-ext@0.2.0
@@ -435,6 +450,7 @@ CRATES="
 	proc-macro-error-attr@1.0.4
 	proc-macro-error@1.0.4
 	proc-macro2@1.0.107
+	process-wrap@11.0.0
 	profiling@1.0.18
 	proptest@1.12.0
 	pxfm@0.1.30
@@ -471,6 +487,7 @@ CRATES="
 	rfd@0.17.2
 	rgb@0.8.53
 	ring@0.17.14
+	roff@1.1.1
 	roxmltree@0.21.2
 	rustc-hash@1.1.0
 	rustc-hash@2.1.3
@@ -534,6 +551,7 @@ CRATES="
 	static_assertions@1.1.0
 	strict-num@0.1.1
 	stringprep@0.1.5
+	strsim@0.11.1
 	strum@0.28.0
 	strum_macros@0.28.0
 	subsetter@0.2.6
@@ -600,6 +618,7 @@ CRATES="
 	utf16_iter@1.0.5
 	utf8-zero@0.8.1
 	utf8_iter@1.0.4
+	utf8parse@0.2.2
 	uuid@1.27.0
 	vello_common@0.2.0
 	vello_cpu@0.2.0
@@ -709,11 +728,12 @@ CRATES="
 	zerofrom-derive@0.1.8
 	zerofrom@0.1.8
 	zeroize@1.9.1
+	zeroize_derive@1.5.0
 	zerotrie@0.2.5
 	zerovec-derive@0.11.7
 	zerovec@0.11.9
 	zip@3.0.0
-	zip@9.1.0
+	zip@9.8.2
 	zlib-rs@0.6.8
 	zmij@1.0.23
 	zopfli@0.8.4
@@ -736,18 +756,18 @@ DESCRIPTION="Native word processor with DOCX support and command-line tools"
 HOMEPAGE="https://github.com/storytold/${PN}"
 SRC_URI="
 	https://github.com/storytold/craft-ai-integrations/archive/d94a3593adcff504eaaad9e5aee4c84fd2f07a72.tar.gz -> craft-ai-integrations-d94a3593adcff504eaaad9e5aee4c84fd2f07a72.gh.tar.gz
-	https://github.com/storytold/craft-libs/archive/21804e1e7e523b7d17d6ad6b80d401eee3e14320.tar.gz -> craft-libs-21804e1e7e523b7d17d6ad6b80d401eee3e14320.gh.tar.gz
-	https://github.com/storytold/egui/archive/c4550042e06a4bb43b2c453464b21e247e295dff.tar.gz -> egui-c4550042e06a4bb43b2c453464b21e247e295dff.gh.tar.gz
+	https://github.com/storytold/craft-libs/archive/c09cc994ba803972cbf7ae7f0c911035a6f43ce4.tar.gz -> craft-libs-c09cc994ba803972cbf7ae7f0c911035a6f43ce4.gh.tar.gz
+	https://github.com/storytold/egui/archive/dab3e05b3ee4636814834c5d846e12ebcf133dc6.tar.gz -> egui-dab3e05b3ee4636814834c5d846e12ebcf133dc6.gh.tar.gz
 	https://github.com/storytold/harfbuzz/archive/f32ed1e548eaa8852bff47e49a90629a013a2faa.tar.gz -> harfbuzz-f32ed1e548eaa8852bff47e49a90629a013a2faa.gh.tar.gz
-	https://github.com/storytold/winit/archive/3fd7ae64762f82a73b78bd24f453f82c4291067d.tar.gz -> winit-3fd7ae64762f82a73b78bd24f453f82c4291067d.gh.tar.gz
-	https://github.com/storytold/winprint.rs/archive/64e7afd4d1483512385012c340ecaaaf0f3beb7f.tar.gz -> winprint.rs-64e7afd4d1483512385012c340ecaaaf0f3beb7f.gh.tar.gz
-	https://github.com/storytold/winprint.rs/archive/96e4a323c54622a05e907c27cb90feb36fb380c7.tar.gz -> winprint.rs-96e4a323c54622a05e907c27cb90feb36fb380c7.gh.tar.gz
-	https://github.com/storytold/${PN}/archive/261c6192c03d90fe6de6ca2ccd4beae37f865159.tar.gz -> ${P}.tar.gz
+	https://github.com/storytold/winit/archive/60d49bec0ab21a0f085dd0f89587771d42fdeda4.tar.gz -> winit-60d49bec0ab21a0f085dd0f89587771d42fdeda4.gh.tar.gz
+	https://github.com/storytold/winprint.rs/archive/74f630be45b711594abf990c76f9c5fac0d61b00.tar.gz -> winprint.rs-74f630be45b711594abf990c76f9c5fac0d61b00.gh.tar.gz
+	https://github.com/storytold/winprint.rs/archive/ec99944368d268c88e65fa9372312e7d89b3db2a.tar.gz -> winprint.rs-ec99944368d268c88e65fa9372312e7d89b3db2a.gh.tar.gz
+	https://github.com/storytold/${PN}/archive/e059dd7ec2d5477a367195d7789ad085a39a8368.tar.gz -> ${P}.tar.gz
 https://github.com/storytold/craft-fonts/archive/b076417b5880bd4154bd22f00695b1d28c6bea83.tar.gz -> craft-fonts-b076417b5880bd4154bd22f00695b1d28c6bea83.tar.gz
 
 	${CARGO_CRATE_URIS}
 "
-S="${WORKDIR}/${PN}-261c6192c03d90fe6de6ca2ccd4beae37f865159"
+S="${WORKDIR}/${PN}-e059dd7ec2d5477a367195d7789ad085a39a8368"
 
 LICENSE="
 	MIT Apache-2.0 OFL-1.1 BitstreamVera
@@ -800,8 +820,8 @@ src_configure() {
 	RUSTFLAGS+=" -C no-vectorize-slp"
 	export CRAFT_FONTS_DIR="${WORKDIR}/craft-fonts-b076417b5880bd4154bd22f00695b1d28c6bea83"
 	export CRAFT_FONTS_REQUIRED=1
-	export WORDCRAFT_BUILD_SHA="261c6192c03d90fe6de6ca2ccd4beae37f865159"
-	export WORDCRAFT_BUILD_DATE="2026-12-09"
+	export WORDCRAFT_BUILD_SHA="e059dd7ec2d5477a367195d7789ad085a39a8368"
+	export WORDCRAFT_BUILD_DATE="2026-12-23"
 	cargo_src_configure --frozen -p ${PN} -p ${PN}-cli 
 }
 
@@ -813,7 +833,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins packaging/linux/ai.storyteller.${PN}.mime.xml ai.storyteller.${PN}.xml
 	insinto /usr/share/metainfo
-	sed -e "s/@VERSION@/${PV}/g" -e "s/2026-12-09/2026-12-09/g" \\
+	sed -e "s/@VERSION@/${PV}/g" -e "s/2026-12-23/2026-12-23/g" \\
 		packaging/linux/ai.storyteller.${PN}.metainfo.xml.in \\
 		> "${T}/ai.storyteller.${PN}.metainfo.xml" || die
 	doins "${T}/ai.storyteller.${PN}.metainfo.xml"

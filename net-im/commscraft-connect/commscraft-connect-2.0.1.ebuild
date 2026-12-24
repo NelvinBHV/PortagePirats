@@ -26,12 +26,16 @@ CRATES="
 	android-properties@0.2.2
 	android_system_properties@0.1.7
 	annotate-snippets@0.11.5
+	anstream@1.0.1
+	anstyle-parse@1.0.1
+	anstyle-query@1.1.6
+	anstyle-wincon@3.0.12
 	anstyle@1.0.14
 	anyhow@1.0.105
 	anymap3@1.1.0
 	arboard@3.7.0
 	arrayref@0.3.9
-	arrayvec@0.7.8
+	arrayvec@0.7.9
 	ash@0.38.0+1.3.281
 	ashpd@0.14.3
 	asn1-rs-derive@0.6.0
@@ -102,6 +106,7 @@ CRATES="
 	cmov@0.5.4
 	codespan-reporting@0.13.1
 	color@0.3.3
+	colorchoice@1.0.6
 	combine@4.6.9
 	concurrent-queue@2.5.0
 	const-oid@0.10.2
@@ -112,10 +117,13 @@ CRATES="
 	core-foundation@0.9.4
 	core-graphics-types@0.1.3
 	core-graphics@0.23.2
+	core-models@0.0.7
 	core-text@20.1.0
 	cpubits@0.1.1
 	cpufeatures@0.3.1
+	crabgrind@0.4.0
 	crc32fast@1.5.5
+	critical-section@1.2.0
 	crossbeam-deque@0.8.8
 	crossbeam-epoch@0.9.21
 	crossbeam-utils@0.8.23
@@ -129,7 +137,11 @@ CRATES="
 	ctr@0.10.1
 	ctutils@0.4.8
 	cursor-icon@1.2.0
+	darling@0.20.11
+	darling_core@0.20.11
+	darling_macro@0.20.11
 	data-encoding@2.11.1
+	debug_tree@0.4.0
 	der-parser@10.0.0
 	der@0.7.10
 	der@0.8.3
@@ -140,7 +152,6 @@ CRATES="
 	derive_more@2.1.1
 	digest@0.10.7
 	digest@0.11.3
-	dimpl@0.9.0
 	dirs-sys@0.4.1
 	dirs@5.0.1
 	dispatch2@0.3.1
@@ -155,18 +166,20 @@ CRATES="
 	dwrote@0.11.5
 	dyn-clone@1.0.20
 	dyn-hash@1.0.0
-	ecolor@0.38.0
+	ecolor@0.38.1
 	egui-wgpu@0.38.0
-	egui@0.38.0
+	egui@0.38.1
 	egui_glow@0.38.0
-	egui_kittest@0.38.0
+	egui_kittest@0.38.1
 	either@1.19.0
-	emath@0.38.0
+	emath@0.38.1
 	endi@1.1.1
 	enumflags2@0.7.12
 	enumflags2_derive@0.7.12
-	epaint@0.38.0
-	epaint_default_fonts@0.38.0
+	env_filter@2.1.0
+	env_logger@0.11.13
+	epaint@0.38.1
+	epaint_default_fonts@0.38.1
 	equivalent@1.0.3
 	erased-serde@0.4.11
 	errno@0.3.14
@@ -187,6 +200,7 @@ CRATES="
 	flagset@0.4.7
 	flate2@1.1.11
 	float-ord@0.3.2
+	fnv@1.0.7
 	foldhash@0.1.5
 	foldhash@0.2.0
 	font-types@0.12.7
@@ -196,12 +210,15 @@ CRATES="
 	freetype-rs@0.36.0
 	freetype-sys@0.20.1
 	funty@2.0.0
+	futures-channel@0.3.34
 	futures-core@0.3.34
 	futures-io@0.3.34
 	futures-lite@2.7.0
 	futures-macro@0.3.34
+	futures-sink@0.3.34
 	futures-task@0.3.34
 	futures-util@0.3.34
+	futures@0.3.34
 	generic-array@0.14.7
 	gethostname@1.1.0
 	getrandom@0.2.17
@@ -223,6 +240,12 @@ CRATES="
 	hashbrown@0.15.5
 	hashbrown@0.16.1
 	hashbrown@0.17.1
+	hax-lib-macros-types@0.3.7
+	hax-lib-macros-types@0.4.2
+	hax-lib-macros@0.3.7
+	hax-lib-macros@0.4.2
+	hax-lib@0.3.7
+	hax-lib@0.4.2
 	heck@0.5.0
 	hermit-abi@0.5.3
 	hex@0.4.3
@@ -232,6 +255,7 @@ CRATES="
 	http@1.6.0
 	httparse@1.10.1
 	hybrid-array@0.4.15
+	ident_case@1.0.1
 	image@0.25.10
 	indexmap@2.14.2
 	indoc@2.0.8
@@ -248,9 +272,14 @@ CRATES="
 	ironrdp-rdpei@0.3.0
 	ironrdp-session@0.13.0
 	ironrdp-svc@0.10.0
+	is_terminal_polyfill@1.70.2
 	itertools@0.13.0
+	itertools@0.14.0
 	itertools@0.15.0
 	itoa@1.0.19
+	jiff-core@1.1.1
+	jiff-static@1.1.1
+	jiff@1.1.1
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
 	jni-sys@0.3.1
@@ -263,7 +292,13 @@ CRATES="
 	kurbo@0.13.1
 	landlock@0.4.8
 	lazy_static@1.5.1
-	libc@0.2.191
+	libc@0.2.192
+	libcrux-intrinsics@0.0.11
+	libcrux-ml-kem@0.0.13
+	libcrux-platform@0.0.5
+	libcrux-secrets@0.0.9
+	libcrux-sha3@0.0.13
+	libcrux-traits@0.0.11
 	libgssapi-sys@0.3.4
 	libgssapi@0.11.0
 	libloading@0.8.9
@@ -281,6 +316,7 @@ CRATES="
 	macro_rules_attribute@0.2.3
 	maplit@1.0.2
 	matrixmultiply@0.3.11
+	maybe-async@0.2.11
 	md-5@0.10.6
 	md-5@0.11.0
 	md4@0.11.0
@@ -293,6 +329,13 @@ CRATES="
 	miniz_oxide@0.8.9
 	miniz_oxide@0.9.1
 	mio@1.2.5
+	mls-rs-codec-derive@0.2.0
+	mls-rs-codec@0.7.1
+	mls-rs-core@0.27.0
+	mls-rs-crypto-hpke@0.22.1
+	mls-rs-crypto-traits@0.22.1
+	mls-rs-identity-x509@0.23.0
+	mls-rs@0.58.2
 	moxcms@0.8.1
 	naga-types@30.0.2
 	naga-types@31.0.1
@@ -347,6 +390,7 @@ CRATES="
 	objc2@0.6.5
 	oid-registry@0.8.1
 	once_cell@1.21.4
+	once_cell_polyfill@1.70.2
 	oo7@0.7.3
 	openssl-probe@0.2.1
 	option-ext@0.2.0
@@ -391,6 +435,8 @@ CRATES="
 	prettyplease@0.2.37
 	primal-check@0.3.4
 	proc-macro-crate@3.5.0
+	proc-macro-error-attr2@2.0.0
+	proc-macro-error2@2.0.1
 	proc-macro2@1.0.107
 	profiling@1.0.18
 	prost-derive@0.14.6
@@ -402,7 +448,7 @@ CRATES="
 	r-efi@5.3.0
 	r-efi@7.2.0
 	radium@0.7.0
-	rand@0.10.4
+	rand@0.10.5
 	rand@0.9.5
 	rand_chacha@0.9.0
 	rand_core@0.10.1
@@ -485,6 +531,7 @@ CRATES="
 	sonora-ns@0.3.0
 	sonora-simd@0.3.0
 	sonora@0.3.0
+	spin@0.10.1
 	spirv@0.4.0+sdk-1.4.341.0
 	spki@0.7.3
 	spki@0.8.1
@@ -494,6 +541,7 @@ CRATES="
 	strict-num@0.1.1
 	string-interner@0.20.0
 	stringmetrics@2.2.2
+	strsim@0.11.1
 	subtle@2.6.1
 	syn@2.0.119
 	syn@3.0.9
@@ -516,7 +564,9 @@ CRATES="
 	tiny-skia-path@0.11.4
 	tiny-skia@0.11.4
 	tls_codec@0.4.2
+	tls_codec@0.5.0
 	tls_codec_derive@0.4.2
+	tls_codec_derive@0.5.0
 	tokio@1.54.1
 	toml@1.2.1+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
@@ -550,6 +600,7 @@ CRATES="
 	unicode-xid@0.2.6
 	untrusted@0.7.1
 	untrusted@0.9.0
+	utf8parse@0.2.2
 	uuid@1.29.2
 	vcpkg@0.2.15
 	vello_common@0.4.0
@@ -603,10 +654,12 @@ CRATES="
 	windows-future@0.3.2
 	windows-implement@0.60.2
 	windows-interface@0.59.3
+	windows-link@0.101.0
 	windows-link@0.2.1
 	windows-numerics@0.3.1
 	windows-result@0.4.1
 	windows-strings@0.5.1
+	windows-sys@0.101.0
 	windows-sys@0.48.0
 	windows-sys@0.52.0
 	windows-sys@0.61.2
@@ -637,7 +690,7 @@ CRATES="
 	wyz@0.5.1
 	x11rb-protocol@0.13.2
 	x11rb@0.13.2
-	x509-cert@0.3.0
+	x509-cert@0.3.2
 	x509-parser@0.18.1
 	xattr@1.7.0
 	xcursor@0.3.11
@@ -653,9 +706,9 @@ CRATES="
 	zbus-lockstep-macros@0.5.2
 	zbus-lockstep@0.5.2
 	zbus@5.19.0
-	zbus@6.6.0
+	zbus@6.8.0
 	zbus_macros@5.19.0
-	zbus_macros@6.6.0
+	zbus_macros@6.8.0
 	zbus_names@4.3.5
 	zbus_utils@6.2.0
 	zbus_xml@5.2.1
@@ -670,10 +723,12 @@ CRATES="
 	zgvariant_derive@2.0.0
 	zlib-rs@0.6.8
 	zmij@1.0.23
-	zruntime@0.2.3
+	zocket@0.2.1
+	zoter@0.3.0
+	zruntime@0.2.5
 	zspell@0.5.5
-	zune-core@0.5.3
-	zune-jpeg@0.5.15
+	zune-core@0.5.5
+	zune-jpeg@0.5.17
 	zvariant@5.15.1
 	zvariant_derive@5.15.1
 	zvariant_utils@4.2.0
@@ -681,13 +736,13 @@ CRATES="
 inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
-HOMEPAGE="https://github.com/NelvinBHV/CommSCraft"
-COMMSCRAFT_COMMIT="71a63c69de6b9e9ea6a37b8402fc74838c99718d"
+HOMEPAGE="https://github.com/CommSCraft-org/CommSCraft-Connect"
+COMMSCRAFT_COMMIT="336486f3c4db9596e9402cc818269b02713d45fd"
 SRC_URI="
-	https://github.com/NelvinBHV/CommSCraft/archive/${COMMSCRAFT_COMMIT}.tar.gz
-	-> commscraft-${COMMSCRAFT_COMMIT}.tar.gz
+	https://github.com/CommSCraft-org/CommSCraft-Connect/archive/${COMMSCRAFT_COMMIT}.tar.gz
+	-> commscraft-connect-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-71a63c69de6b9e9ea6a37b8402fc74838c99718d"
+S="${WORKDIR}/CommSCraft-Connect-336486f3c4db9596e9402cc818269b02713d45fd"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -739,13 +794,13 @@ src_configure() {
 	# Use system fonts, without downloading or embedding craft-fonts.
 	unset CRAFT_FONTS_DIR CRAFT_FONTS_REQUIRED
 	export LIBCLANG_PATH="$(get_llvm_prefix)/$(get_libdir)"
-	cargo_src_configure --frozen -p commscraft -p commscraft-cli
+	cargo_src_configure --frozen -p commscraft-connect -p commscraft-connect-cli
 }
 
 src_install() {
-	dobin "$(cargo_target_dir)/commscraft" "$(cargo_target_dir)/commscraft-cli"
+	dobin "$(cargo_target_dir)/commscraft-connect" "$(cargo_target_dir)/commscraft-connect-cli"
 	local SIZE
-	local APP_ID=io.github.NelvinBHV.CommSCraft
+	local APP_ID=io.github.CommSCraft_org.Connect
 	for SIZE in 16 32 64 128 256 512; do
 		# The desktop file uses the upstream reverse-DNS icon name.
 		newicon -s "${SIZE}" "assets/branding/CommSCraft-icon-${SIZE}.png" "${APP_ID}.png"
@@ -755,4 +810,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: 211299a019693f5ee0ae60770e32ef34fa364268004818f0b51515cf0f898762
+# Generator-identity: 55423a2cf1447ea1221cfd87dd9341c0b93bc5d811f161c820561ea83bed6a42

@@ -15,7 +15,7 @@ SRC_URI="
 	${AMIGAPORTS}/clib2/archive/61ed33b6ae0203b85b173a655172b40d1c84fbf6.tar.gz -> ${PN}-${PV}-clib2-61ed33b6ae0203b85b173a655172b40d1c84fbf6.tar.gz
 	${AMIGAPORTS}/fd2pragma/archive/351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz -> ${PN}-${PV}-fd2pragma-351b3b9d6eb3afeac9cc28343c08643324770f54.tar.gz
 	${AMIGAPORTS}/flexcat/archive/ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz -> ${PN}-${PV}-flexcat-ef1598d734fe73bc4e1d8be6b273263567b1b33c.tar.gz
-	${AMIGAPORTS}/gcc/archive/9b46496e58c7d0777e03a35a34ceb656a2fd3beb.tar.gz -> ${PN}-${PV}-gcc-9b46496e58c7d0777e03a35a34ceb656a2fd3beb.tar.gz
+	${AMIGAPORTS}/gcc/archive/b5c7c8feaf394ab8fdbdd8a359a7ffe43e40575c.tar.gz -> ${PN}-${PV}-gcc-b5c7c8feaf394ab8fdbdd8a359a7ffe43e40575c.tar.gz
 	${AMIGAPORTS}/ira/archive/bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz -> ${PN}-${PV}-ira-bb7c11384a32c409341fdb0d16d715b7959a0290.tar.gz
 	${AMIGAPORTS}/lha/archive/979815dc8699a9c5018de067946737c83ec6f697.tar.gz -> ${PN}-${PV}-lha-979815dc8699a9c5018de067946737c83ec6f697.tar.gz
 	${AMIGAPORTS}/libc-test/archive/f171934890caaccdb93b6afe0f7362488e09029b.tar.gz -> ${PN}-${PV}-libc-test-f171934890caaccdb93b6afe0f7362488e09029b.tar.gz
@@ -79,7 +79,7 @@ MODULE_SOURCES=(
 	"clib2|clib2|61ed33b6ae0203b85b173a655172b40d1c84fbf6"
 	"fd2pragma|fd2pragma|351b3b9d6eb3afeac9cc28343c08643324770f54"
 	"flexcat|flexcat|ef1598d734fe73bc4e1d8be6b273263567b1b33c"
-	"gcc|gcc|9b46496e58c7d0777e03a35a34ceb656a2fd3beb"
+	"gcc|gcc|b5c7c8feaf394ab8fdbdd8a359a7ffe43e40575c"
 	"ira|ira|bb7c11384a32c409341fdb0d16d715b7959a0290"
 	"lha|lha|979815dc8699a9c5018de067946737c83ec6f697"
 	"libc-test|libc-test|f171934890caaccdb93b6afe0f7362488e09029b"

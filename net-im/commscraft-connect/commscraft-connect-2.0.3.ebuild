@@ -737,12 +737,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/CommSCraft-org/CommSCraft-Connect"
-COMMSCRAFT_COMMIT="336486f3c4db9596e9402cc818269b02713d45fd"
+COMMSCRAFT_COMMIT="5fe506d79c9b08135b25cf23ad17d16d8bee36e5"
 SRC_URI="
 	https://github.com/CommSCraft-org/CommSCraft-Connect/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-connect-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-Connect-336486f3c4db9596e9402cc818269b02713d45fd"
+S="${WORKDIR}/CommSCraft-Connect-5fe506d79c9b08135b25cf23ad17d16d8bee36e5"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -810,4 +810,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: 55423a2cf1447ea1221cfd87dd9341c0b93bc5d811f161c820561ea83bed6a42
+# Generator-identity: 80851f275a978b505fc3ee58f4f4b7d7174971584e4f58326fc2dbebc5af2363

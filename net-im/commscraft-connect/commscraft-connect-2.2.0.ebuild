@@ -86,6 +86,7 @@ CRATES="
 	byteorder-lite@0.1.0
 	byteorder@1.5.0
 	bytes@1.12.1
+	bzip2@0.6.1
 	calloop-wayland-source@0.3.0
 	calloop-wayland-source@0.4.1
 	calloop@0.13.0
@@ -292,6 +293,7 @@ CRATES="
 	kurbo@0.13.1
 	landlock@0.4.8
 	lazy_static@1.5.1
+	libbz2-rs-sys@0.2.8
 	libc@0.2.192
 	libcrux-intrinsics@0.0.11
 	libcrux-ml-kem@0.0.13
@@ -737,18 +739,19 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/CommSCraft-org/CommSCraft-Connect"
-COMMSCRAFT_COMMIT="b76ae6398f10a67d5a301ee7cbb6aa1f9b1bcfcd"
+COMMSCRAFT_COMMIT="95ea62e6ea7e606799a064f3e383265ea1b90192"
 SRC_URI="
 	https://github.com/CommSCraft-org/CommSCraft-Connect/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-connect-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-Connect-b76ae6398f10a67d5a301ee7cbb6aa1f9b1bcfcd"
+S="${WORKDIR}/CommSCraft-Connect-95ea62e6ea7e606799a064f3e383265ea1b90192"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
 LICENSE+="
 	Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD Boost-1.0 ISC
 	MIT MPL-2.0 OFL-1.1 UbuntuFontLicense-1.0 Unicode-3.0 WTFPL-2 ZLIB
+	BZIP2
 "
 SLOT="0"
 KEYWORDS="~amd64"
@@ -810,4 +813,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: 46b9471cf5bc43f525211e370747634449c1912e4bb03caabba7006605cbd7b8
+# Generator-identity: 40615ada34453a935742126c9c2024e4dae7ea0baed516fedf67bd804faab95a

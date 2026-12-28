@@ -20,8 +20,8 @@ CRATES="
 	ahash@0.8.12
 	aho-corasick@1.1.5
 	allocator-api2@0.2.21
-	alsa-sys@0.6.1
-	alsa@0.12.2
+	alsa-sys@0.4.0
+	alsa@0.11.0
 	android-activity@0.6.1
 	android-properties@0.2.2
 	android_system_properties@0.1.7
@@ -120,6 +120,8 @@ CRATES="
 	core-graphics@0.23.2
 	core-models@0.0.7
 	core-text@20.1.0
+	coreaudio-rs@0.14.2
+	cpal@0.18.2
 	cpubits@0.1.1
 	cpufeatures@0.3.1
 	crabgrind@0.4.0
@@ -141,6 +143,7 @@ CRATES="
 	darling@0.20.11
 	darling_core@0.20.11
 	darling_macro@0.20.11
+	dasp_sample@0.11.0
 	data-encoding@2.11.1
 	debug_tree@0.4.0
 	der-parser@10.0.0
@@ -210,6 +213,7 @@ CRATES="
 	foreign-types@0.5.0
 	freetype-rs@0.36.0
 	freetype-sys@0.20.1
+	fs4@1.1.1
 	funty@2.0.0
 	futures-channel@0.3.34
 	futures-core@0.3.34
@@ -314,6 +318,7 @@ CRATES="
 	litrs@1.0.1
 	lock_api@0.4.14
 	log@0.4.35
+	mach2@0.6.0
 	macro_rules_attribute-proc_macro@0.2.3
 	macro_rules_attribute@0.2.3
 	maplit@1.0.2
@@ -355,6 +360,7 @@ CRATES="
 	num-bigint@0.4.8
 	num-complex@0.4.6
 	num-conv@0.2.2
+	num-derive@0.4.2
 	num-derive@0.5.1
 	num-integer@0.1.47
 	num-iter@0.1.46
@@ -367,8 +373,12 @@ CRATES="
 	objc-sys@0.3.5
 	objc2-app-kit@0.2.2
 	objc2-app-kit@0.3.2
+	objc2-audio-toolbox@0.3.2
+	objc2-avf-audio@0.3.2
 	objc2-cloud-kit@0.2.2
 	objc2-contacts@0.2.2
+	objc2-core-audio-types@0.3.2
+	objc2-core-audio@0.3.2
 	objc2-core-data@0.2.2
 	objc2-core-foundation@0.3.2
 	objc2-core-graphics@0.3.2
@@ -707,10 +717,9 @@ CRATES="
 	yuv@0.8.20
 	zbus-lockstep-macros@0.5.2
 	zbus-lockstep@0.5.2
-	zbus@5.19.0
-	zbus@6.8.0
+	zbus@6.9.0
 	zbus_macros@5.19.0
-	zbus_macros@6.8.0
+	zbus_macros@6.9.0
 	zbus_names@4.3.5
 	zbus_utils@6.2.0
 	zbus_xml@5.2.1
@@ -739,12 +748,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/CommSCraft-org/CommSCraft-Connect"
-COMMSCRAFT_COMMIT="95ea62e6ea7e606799a064f3e383265ea1b90192"
+COMMSCRAFT_COMMIT="c9e32375ef91258e6028e84529595fcf1c927f07"
 SRC_URI="
 	https://github.com/CommSCraft-org/CommSCraft-Connect/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-connect-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-Connect-95ea62e6ea7e606799a064f3e383265ea1b90192"
+S="${WORKDIR}/CommSCraft-Connect-c9e32375ef91258e6028e84529595fcf1c927f07"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -813,4 +822,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: 40615ada34453a935742126c9c2024e4dae7ea0baed516fedf67bd804faab95a
+# Generator-identity: e2fb654fb27f9769e5ec13dfc69c1284b937d0d8721d56b748c6ed0d2b95aefe

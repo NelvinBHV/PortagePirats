@@ -3,7 +3,7 @@
 
 EAPI=8
 
-COMMIT="c579e46732af7398a09360dce4a6fb8d91d3f447"
+COMMIT="abef6e20f04d7a41ca985eb31b1d8dfe00fa317c"
 
 DESCRIPTION="CMake cross-toolchain files for Amiga-like systems"
 HOMEPAGE="https://github.com/AmigaPorts/AmigaCMakeCrossToolchains"

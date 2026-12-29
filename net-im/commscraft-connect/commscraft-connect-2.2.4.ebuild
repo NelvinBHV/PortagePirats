@@ -483,7 +483,9 @@ CRATES="
 	regex@1.13.2
 	renderdoc-sys@1.1.0
 	ring@0.17.14
+	rpassword@8.0.0
 	rsa@0.10.0
+	rtoolbox@0.0.8
 	rustc-hash@1.1.0
 	rustc-hash@2.1.3
 	rustc_version@0.4.1
@@ -748,12 +750,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/CommSCraft-org/CommSCraft-Connect"
-COMMSCRAFT_COMMIT="c9e32375ef91258e6028e84529595fcf1c927f07"
+COMMSCRAFT_COMMIT="48baf6fca3b50704c93c4630c88c50d862059846"
 SRC_URI="
 	https://github.com/CommSCraft-org/CommSCraft-Connect/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-connect-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-Connect-c9e32375ef91258e6028e84529595fcf1c927f07"
+S="${WORKDIR}/CommSCraft-Connect-48baf6fca3b50704c93c4630c88c50d862059846"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -822,4 +824,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: e2fb654fb27f9769e5ec13dfc69c1284b937d0d8721d56b748c6ed0d2b95aefe
+# Generator-identity: b0fe2ce8daac0a4f065f5f7c8ea3267a8b92acd69e8aa08fada66ac24ffe67a2

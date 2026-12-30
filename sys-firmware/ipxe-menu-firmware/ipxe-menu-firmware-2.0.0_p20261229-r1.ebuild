@@ -5,7 +5,7 @@ EAPI=8
 
 inherit toolchain-funcs
 
-COMMIT="8a310fe62dba99269ce4e73e4f4b2f2ae9f8e83b"
+COMMIT="280c195e4c592a4445d3f5d96b6465da7b5d03a4"
 
 DESCRIPTION="iPXE BIOS and x86_64 UEFI firmware with graphical PNG menu support"
 HOMEPAGE="https://ipxe.org/ https://github.com/ipxe/ipxe"

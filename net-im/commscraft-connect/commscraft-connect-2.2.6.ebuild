@@ -284,6 +284,8 @@ CRATES="
 	itoa@1.0.19
 	jiff-core@1.1.1
 	jiff-static@1.1.1
+	jiff-tzdb-platform@1.0.0
+	jiff-tzdb@1.0.0
 	jiff@1.1.1
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
@@ -397,6 +399,7 @@ CRATES="
 	objc2-ui-kit@0.2.2
 	objc2-ui-kit@0.3.2
 	objc2-uniform-type-identifiers@0.2.2
+	objc2-uniform-type-identifiers@0.3.2
 	objc2-user-notifications@0.2.2
 	objc2@0.5.3
 	objc2@0.6.5
@@ -466,6 +469,7 @@ CRATES="
 	rand_core@0.10.1
 	rand_core@0.9.5
 	rand_distr@0.6.0
+	range-alloc@0.1.5
 	rapidhash@4.5.1
 	raw-window-handle@0.6.2
 	raw-window-metal@1.1.0
@@ -482,6 +486,7 @@ CRATES="
 	regex-syntax@0.8.12
 	regex@1.13.2
 	renderdoc-sys@1.1.0
+	rfd@0.18.0
 	ring@0.17.14
 	rpassword@8.0.0
 	rsa@0.10.0
@@ -750,12 +755,12 @@ inherit cargo desktop llvm-r2 xdg
 
 DESCRIPTION="Linux desktop and command-line client for Skype for Business Server"
 HOMEPAGE="https://github.com/CommSCraft-org/CommSCraft-Connect"
-COMMSCRAFT_COMMIT="48baf6fca3b50704c93c4630c88c50d862059846"
+COMMSCRAFT_COMMIT="5657a6c3849485f8f8d95b76b60c8299df2d5219"
 SRC_URI="
 	https://github.com/CommSCraft-org/CommSCraft-Connect/archive/${COMMSCRAFT_COMMIT}.tar.gz
 	-> commscraft-connect-${COMMSCRAFT_COMMIT}.tar.gz
 	${CARGO_CRATE_URIS}"
-S="${WORKDIR}/CommSCraft-Connect-48baf6fca3b50704c93c4630c88c50d862059846"
+S="${WORKDIR}/CommSCraft-Connect-5657a6c3849485f8f8d95b76b60c8299df2d5219"
 
 LICENSE="MIT Apache-2.0"
 # Dependent crate licenses
@@ -824,4 +829,4 @@ src_install() {
 	doins "packaging/flatpak/${APP_ID}.metainfo.xml"
 	dodoc README.md ATTRIBUTION.md LICENSE-MIT LICENSE-APACHE
 }
-# Generator-identity: b0fe2ce8daac0a4f065f5f7c8ea3267a8b92acd69e8aa08fada66ac24ffe67a2
+# Generator-identity: e00c614777faeee6daa449dba17e83ab19f255ea30ab9d2152649d7949fe0865
